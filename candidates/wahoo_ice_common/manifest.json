@@ -1,0 +1,109 @@
+{
+  "package": "wahoo_ice_common",
+  "status": "local_candidate_not_approved_for_release",
+  "date": "2026-12-13",
+  "dictionary_data_sources": [
+    "iDvel/rime-ice"
+  ],
+  "comparison_only_sources": [
+    "amzxyz/rime-wanxiang"
+  ],
+  "selection": "Include each original Ice row whose NFC+t2s text key occurs in the pinned Wanxiang files. Wanxiang codes and weights are not used, exported or substituted.",
+  "opencc_version": "1.4.2",
+  "opencc_config": "t2s",
+  "inputs": [
+    {
+      "source": "ice",
+      "repository": "iDvel/rime-ice",
+      "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+      "path": "cn_dicts/base.dict.yaml",
+      "cache_path": "ice/cn_dicts/base.dict.yaml",
+      "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+      "expected_records": 543424,
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+      "license_scope": "GPL-3.0-only; review underlying sources",
+      "role": "dictionary_data"
+    },
+    {
+      "source": "ice",
+      "repository": "iDvel/rime-ice",
+      "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+      "path": "cn_dicts/ext.dict.yaml",
+      "cache_path": "ice/cn_dicts/ext.dict.yaml",
+      "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+      "expected_records": 339221,
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+      "license_scope": "GPL-3.0-only; review underlying sources",
+      "role": "dictionary_data"
+    },
+    {
+      "source": "wanxiang",
+      "repository": "amzxyz/rime-wanxiang",
+      "commit": "215a022b42ed1da481efa172458bc27559182088",
+      "path": "dicts/jichu.dict.yaml",
+      "cache_path": "wanxiang/dicts/jichu.dict.yaml",
+      "sha256": "97fbfcbd6c6c9d0bfa3fd0b8a19f9319700d669ad4fad0a469c2bff34de83560",
+      "expected_records": 1555324,
+      "url": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang/215a022b42ed1da481efa172458bc27559182088/dicts/jichu.dict.yaml",
+      "license_scope": "CC-BY-4.0; review file-specific notices",
+      "role": "text_membership_only"
+    },
+    {
+      "source": "wanxiang",
+      "repository": "amzxyz/rime-wanxiang",
+      "commit": "215a022b42ed1da481efa172458bc27559182088",
+      "path": "dicts/duoyin.dict.yaml",
+      "cache_path": "wanxiang/dicts/duoyin.dict.yaml",
+      "sha256": "b1a4ecf0ce2d9cb047b186f5bc1c1c48e21cd22537d0104bc0a4390736331222",
+      "expected_records": 4445,
+      "url": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang/215a022b42ed1da481efa172458bc27559182088/dicts/duoyin.dict.yaml",
+      "license_scope": "CC-BY-4.0; review file-specific notices",
+      "role": "text_membership_only"
+    }
+  ],
+  "baseline_inputs": [
+    {
+      "id": "luna-pinyin",
+      "repository": "https://github.com/rime/rime-luna-pinyin",
+      "commit": "84685a7e7793e43278ca29368977b79d74d37a03",
+      "file": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "sha256": "a44e6061c776cdf5cd79be76613c7b3b6393c96d6897f4d03a6d247384a918b0",
+      "license": "LGPL-3.0 (upstream declaration; retain AUTHORS and original notices)",
+      "upstream_file_url": "https://github.com/rime/rime-luna-pinyin/blob/84685a7e7793e43278ca29368977b79d74d37a03/luna_pinyin.dict.yaml"
+    },
+    {
+      "id": "essay",
+      "repository": "https://github.com/rime/rime-essay",
+      "commit": "d66bbe56e9a48dc54032fc6bbb514fb9a805b603",
+      "file": "data/upstream/essay/essay.txt",
+      "sha256": "4a98ecb5eb6e1ca4d8fdb13c13610679f6993af0fbc02e98e1a05b4e8b7653b8",
+      "license": "LGPL-3.0 (upstream declaration; retain AUTHORS and original notices)",
+      "upstream_file_url": "https://github.com/rime/rime-essay/blob/d66bbe56e9a48dc54032fc6bbb514fb9a805b603/essay.txt"
+    }
+  ],
+  "builder_sha256": "f6d795db8e534cdaa9f9c0ac43563211a8ac69bf2d98b439c36038b418cb0ff3",
+  "parser_sha256": "1cf0baaa6ef28d2cfbaa7b10b3c472232c45c4981d534018e90e23c135d5de93",
+  "candidate_lock_sha256": "964e03d1a1c83772ab405ef8f29b341293d3e1fbeb81774306c4db41e478beba",
+  "artifacts": {
+    "LICENSE": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    "upstream_base.dict_header.txt": {
+      "sha256": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+      "bytes": 151305
+    },
+    "upstream_ext.dict_header.txt": {
+      "sha256": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+      "bytes": 412
+    },
+    "wahoo_ice_common.dict.yaml": {
+      "sha256": "fba7d4fefdc7eefcb35943402cc2845a99ca461f528d2b2c665ed66f506e9c70",
+      "bytes": 13988367
+    },
+    "wahoo_ice_common.provenance.tsv": {
+      "sha256": "bd93365d38a855ea2c15dd548d0435588bdd2fc99cb21e00c816b636f788fdab",
+      "bytes": 44046761
+    }
+  }
+}

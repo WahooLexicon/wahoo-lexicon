@@ -20,7 +20,13 @@ Wahoo Lexicon 的初始版本创建于 2026-12-13。
 - dist/essay.txt 与锁定的上游文件逐字节一致。
 - 新增可复现构建、校验、报告、CI 和文档。
 
-本项目新增内容按根 LICENSE 中的 LGPL 第 3 版发布。LGPL 引用的 GPL 第 3 版全文随附于 licenses/GPL-3.0.txt。分发导出词库时应同时提供本文件、许可文件、上游作者声明，以及对应源数据和构建材料的获取方式；本仓库公开提供这些材料。此说明不替代完整许可条款。
+本项目原创工具、说明及朙月基线修改按根 LICENSE 中的 LGPL 第 3 版发布；第三方候选数据另依其适用许可，不受此统一声明替代。LGPL 引用的 GPL 第 3 版全文随附于 licenses/GPL-3.0.txt。分发导出词库时应同时提供本文件、许可文件、上游作者声明，以及对应源数据和构建材料的获取方式；本仓库公开提供这些材料。此说明不替代完整许可条款。
 
 Copyright (c) 2026 Wahoo Lexicon contributors, for original contributions only.
 上游著作权仍属于原作者，详见各 AUTHORS 及原始文件声明。
+
+## 雾凇交集候选数据
+
+candidates/wahoo_ice_common中的词典记录和逐条来源表仅提取自iDvel/rime-ice，沿用其GPL-3.0-only声明。候选目录随附GPL全文、完整上游词典头部、来源与修改说明。详见[candidates/wahoo_ice_common/NOTICE.md](candidates/wahoo_ice_common/NOTICE.md)。该包没有合入dist。
+
+万象仅作为文本存在性比较输入；未将其词条、读音或权重加入候选词典。比较输入版本及角色保存在候选manifest.json中。

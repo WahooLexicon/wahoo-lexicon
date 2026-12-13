@@ -2,7 +2,7 @@
 
 面向中文输入法的开放词库。仓库名称：**wahoo-lexicon**。
 
-当前阶段：**0.1.0 基线建设**。以官方朙月拼音 `luna_pinyin.dict.yaml` 为基础，保留原始词条、读音、比例权重和字形，配套固定版本的 Rime essay 数据。当前没有进行简体化、合并其他词库或输入体验优化；结构校验通过不代表首选命中率或整句效果已经达标。
+当前阶段：**0.1.0 基线建设**。以官方朙月拼音 `luna_pinyin.dict.yaml` 为基础，保留原始词条、读音、比例权重和字形，配套固定版本的 Rime essay 数据。正式dist尚未进行简体化、合并其他词库或输入体验优化；结构校验通过不代表首选命中率或整句效果已经达标。
 
 An open Chinese input-method lexicon based on a pinned Luna Pinyin snapshot, with provenance, reproducible builds, and structural validation.
 
@@ -65,6 +65,23 @@ ROADMAP.md           后续质量建设计划
 
 词典来自 [rime/rime-luna-pinyin](https://github.com/rime/rime-luna-pinyin)，配套词频来自 [rime/rime-essay](https://github.com/rime/rime-essay)。上游 LICENSE 为 LGPL 第 3 版；本项目保留原始 AUTHORS、LICENSE 和文件内致谢。详见 [NOTICE.md](NOTICE.md)。
 
-本仓库新增代码、说明及数据修改同样按 LGPL 第 3 版发布。根 [LICENSE](LICENSE) 是 LGPL 全文，其引用的 GPL 第 3 版全文位于 [licenses/GPL-3.0.txt](licenses/GPL-3.0.txt)。本项目不会把第三方数据重新声明为无条件授权，也不对任意闭源集成方式作合规保证。
+本仓库原创代码、说明及朙月基线修改按 LGPL 第 3 版发布；第三方候选数据遵循各自声明，雾凇候选包的许可及来源见其NOTICE。根 [LICENSE](LICENSE) 是 LGPL 全文，其引用的 GPL 第 3 版全文位于 [licenses/GPL-3.0.txt](licenses/GPL-3.0.txt)。本项目不会把第三方数据重新声明为无条件授权，也不对任意闭源集成方式作合规保证。
 
 Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也不代表 Rime 官方项目。
+
+## 80万简繁基础词库建设
+
+- [核心数据标准 v0.1](docs/core-data-standard-v0.1.md)：计数口径、简繁地区规则、来源与审核字段。
+- [分析流程](analysis/README.md)：固定输入、独立缓存及复现说明。
+
+当前是候选研究阶段，尚未筛出80万词成品，现有 dist 仍为朙月原始基线。
+
+## 雾凇交集候选包
+
+已建立独立的 [wahoo_ice_common候选包](candidates/wahoo_ice_common/NOTICE.md)。词条、拼音和权重仅提取自固定版本雾凇base/ext；万象仅用于文本存在性筛选。保留全部匹配的雾凇原始记录及逐行来源，不采用万象读音、权重或词形。
+
+- [候选词典](candidates/wahoo_ice_common/wahoo_ice_common.dict.yaml)
+- [完整来源表](candidates/wahoo_ice_common/wahoo_ice_common.provenance.tsv)
+- [构建清单](candidates/wahoo_ice_common/manifest.json)
+
+安装requirements-analysis.txt并缓存锁定输入后，运行`python tools/build_ice_common.py`生成；加`--check`可重建比较。候选包尚未合入dist，也不代表已通过简繁、读音或输入效果验收。

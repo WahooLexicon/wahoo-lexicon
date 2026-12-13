@@ -1,0 +1,26 @@
+# 候选数据构建与分析工具
+
+来源版本、文件路径、角色和预期行数由[candidates.lock.json](candidates.lock.json)固定。数据结构约定见[核心数据标准](../docs/core-data-standard-v0.1.md)。
+
+## 环境与命令
+
+使用Python 3.12，在仓库根目录运行：
+
+```sh
+python -m pip install -r requirements-analysis.txt
+python -m unittest discover -s tests -v
+python tools/analyze_candidates.py --fetch
+python tools/build_ice_common.py
+python tools/build_ice_common.py --check
+python tools/build.py --check
+```
+
+`--fetch`下载缺失输入到忽略目录`.cache/candidates/`，校验SHA-256，不覆盖校验失败的文件。OpenCC固定为1.4.2；完整分析包含百万级转换。已有锁定缓存时可直接构建候选包。
+
+## 数据边界
+
+`build_ice_common.py`仅从雾凇base/ext提取词形、拼音和权重；万象jichu/duoyin只用于文本存在性筛选。候选词典、逐条来源表、许可声明和构建清单保存到`candidates/wahoo_ice_common/`。该工具不会修改正式dist。
+
+分析和增量统计仅输出到本地`reports/`，不得提交或上传GitHub。构建清单保存输入及输出的追溯元数据，不包含分析统计。`--check`在临时目录重建候选并比较文件，不要求本地报告存在。
+
+默认CI只运行小型规则测试及朙月基线校验，不下载全量候选，不上传报告。
