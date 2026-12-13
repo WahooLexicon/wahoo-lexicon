@@ -1,0 +1,60 @@
+{
+  "format_version": 1,
+  "snapshot_date": "2026-12-13",
+  "package": "wahoo_ice_frost_extra",
+  "files": [
+    {
+      "source": "ice",
+      "repository": "iDvel/rime-ice",
+      "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+      "path": "cn_dicts/base.dict.yaml",
+      "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+      "expected_records": 543424,
+      "cache_path": "ice/cn_dicts/base.dict.yaml",
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+      "role": "dictionary_data",
+      "license_scope": "GPL-3.0-only; retain upstream notices"
+    },
+    {
+      "source": "ice",
+      "repository": "iDvel/rime-ice",
+      "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+      "path": "cn_dicts/ext.dict.yaml",
+      "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+      "expected_records": 339221,
+      "cache_path": "ice/cn_dicts/ext.dict.yaml",
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+      "role": "dictionary_data",
+      "license_scope": "GPL-3.0-only; retain upstream notices"
+    },
+    {
+      "source": "frost",
+      "repository": "gaboolic/rime-frost",
+      "commit": "173f3f6fdeb3ac0dde102339b161cd15ec301d0c",
+      "path": "cn_dicts/base.dict.yaml",
+      "sha256": "db5825b653107eb349627d39ae74833208e06d52eb0231ce10c3bb59b94e4f86",
+      "expected_records": 365756,
+      "cache_path": "frost/cn_dicts/base.dict.yaml",
+      "url": "https://raw.githubusercontent.com/gaboolic/rime-frost/173f3f6fdeb3ac0dde102339b161cd15ec301d0c/cn_dicts/base.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "frost",
+      "repository": "gaboolic/rime-frost",
+      "commit": "173f3f6fdeb3ac0dde102339b161cd15ec301d0c",
+      "path": "cn_dicts/ext.dict.yaml",
+      "sha256": "be99d72f2155e45ef57aeb7936a58d44f90e7d4000925e949934f9d7b334ab5e",
+      "expected_records": 235580,
+      "cache_path": "frost/cn_dicts/ext.dict.yaml",
+      "url": "https://raw.githubusercontent.com/gaboolic/rime-frost/173f3f6fdeb3ac0dde102339b161cd15ec301d0c/cn_dicts/ext.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    }
+  ],
+  "exclude_package": {
+    "file": "candidates/wahoo_ice_common/wahoo_ice_common.dict.yaml",
+    "sha256": "fba7d4fefdc7eefcb35943402cc2845a99ca461f528d2b2c665ed66f506e9c70",
+    "rule": "Exclude every NFC+t2s key already present in the first candidate package, including all readings and original forms."
+  }
+}

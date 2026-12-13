@@ -24,3 +24,9 @@ python tools/build.py --check
 分析和增量统计仅输出到本地`reports/`，不得提交或上传GitHub。构建清单保存输入及输出的追溯元数据，不包含分析统计。`--check`在临时目录重建候选并比较文件，不要求本地报告存在。
 
 默认CI只运行小型规则测试及朙月基线校验，不下载全量候选，不上传报告。
+
+## 第二批候选构建
+
+`python tools/build_ice_frost_extra.py --fetch`从[ice-frost.lock.json](ice-frost.lock.json)锁定的雾凇与白霜输入构建第二批。仅输出雾凇记录，并按NFC＋t2s文本键排除锁定的第一批词典内容。不会从白霜复制词形、拼音或权重。修改第一批词典后必须显式审核并更新排除文件哈希。
+
+输出为candidates/wahoo_ice_frost_extra中的词典、逐条来源、许可和构建清单。`--check`重建比较全部产物；统计仅写入忽略目录reports/，CI不依赖报告文件。

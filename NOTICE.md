@@ -30,3 +30,7 @@ Copyright (c) 2026 Wahoo Lexicon contributors, for original contributions only.
 candidates/wahoo_ice_common中的词典记录和逐条来源表仅提取自iDvel/rime-ice，沿用其GPL-3.0-only声明。候选目录随附GPL全文、完整上游词典头部、来源与修改说明。详见[candidates/wahoo_ice_common/NOTICE.md](candidates/wahoo_ice_common/NOTICE.md)。该包没有合入dist。
 
 万象仅作为文本存在性比较输入；未将其词条、读音或权重加入候选词典。比较输入版本及角色保存在候选manifest.json中。
+
+## 第二批雾凇候选数据
+
+candidates/wahoo_ice_frost_extra中的词典记录及逐条来源仅来自固定版本雾凇base/ext，沿用GPL-3.0-only声明并随附许可全文和完整上游词典头部。白霜仅提供文本存在性比较，第一批候选提供排除文本键；两者均不提供第二批词典字段。固定输入和排除版本见analysis/ice-frost.lock.json；修改说明见[第二批NOTICE](candidates/wahoo_ice_frost_extra/NOTICE.md)。本包未合入正式dist。
