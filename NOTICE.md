@@ -34,3 +34,7 @@ candidates/wahoo_ice_common中的词典记录和逐条来源表仅提取自iDvel
 ## 第二批雾凇候选数据
 
 candidates/wahoo_ice_frost_extra中的词典记录及逐条来源仅来自固定版本雾凇base/ext，沿用GPL-3.0-only声明并随附许可全文和完整上游词典头部。白霜仅提供文本存在性比较，第一批候选提供排除文本键；两者均不提供第二批词典字段。固定输入和排除版本见analysis/ice-frost.lock.json；修改说明见[第二批NOTICE](candidates/wahoo_ice_frost_extra/NOTICE.md)。本包未合入正式dist。
+
+## 第三批雾凇候选数据
+
+candidates/wahoo_ice_clover_extra中的词典记录及逐条来源仅来自固定版本雾凇base/ext，沿用GPL-3.0-only声明并随附许可全文及完整上游词典头部。四叶草1.1.4全部默认词典仅提供文本存在性比较，前两批候选提供排除文本键；均不提供本批词典字段。固定输入、发布归档和排除版本见analysis/ice-clover.lock.json；修改说明见[第三批NOTICE](candidates/wahoo_ice_clover_extra/NOTICE.md)。本包未合入正式dist。

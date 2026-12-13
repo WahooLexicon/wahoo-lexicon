@@ -96,3 +96,14 @@ Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也
 - [固定输入与第一批排除版本](analysis/ice-frost.lock.json)
 
 安装requirements-analysis.txt后运行`python tools/build_ice_frost_extra.py --fetch`；已有缓存可省略`--fetch`。使用`--check`重建比较。与朙月的重复、字形差异和新增读音仅做标记，尚未正式合入dist。统计报告仅在本地reports/保存。
+
+## 第三批雾凇候选成果
+
+[wahoo_ice_clover_extra](candidates/wahoo_ice_clover_extra/NOTICE.md)取雾凇base/ext与四叶草1.1.4全部默认词典的文本交集，再排除前两批的全部NFC＋t2s比较键。词形、拼音及权重仅来自雾凇；四叶草仅作文本存在性筛选。
+
+- [第三批词典](candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.dict.yaml)
+- [逐条来源表](candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.provenance.tsv)
+- [构建清单](candidates/wahoo_ice_clover_extra/manifest.json)
+- [固定输入与前两批排除版本](analysis/ice-clover.lock.json)
+
+来源表区分基础词典匹配与仅扩展词典匹配，保留与朙月的重复、字形和新增读音标记。安装requirements-analysis.txt后运行`python tools/build_ice_clover_extra.py --fetch`；已有缓存可省略`--fetch`，`--check`可重建比较。候选包尚未合入正式dist，统计报告仅在本地reports/保存。

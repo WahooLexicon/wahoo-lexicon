@@ -30,3 +30,11 @@ python tools/build.py --check
 `python tools/build_ice_frost_extra.py --fetch`从[ice-frost.lock.json](ice-frost.lock.json)锁定的雾凇与白霜输入构建第二批。仅输出雾凇记录，并按NFC＋t2s文本键排除锁定的第一批词典内容。不会从白霜复制词形、拼音或权重。修改第一批词典后必须显式审核并更新排除文件哈希。
 
 输出为candidates/wahoo_ice_frost_extra中的词典、逐条来源、许可和构建清单。`--check`重建比较全部产物；统计仅写入忽略目录reports/，CI不依赖报告文件。
+
+## 第三批候选构建
+
+`python tools/build_ice_clover_extra.py --fetch`从[ice-clover.lock.json](ice-clover.lock.json)锁定的雾凇base/ext和四叶草1.1.4全部默认词典构建第三批。四叶草包含clover.base、clover.phrase、默认THUOCL系列及sogou_new_words；仅使用文本存在性，不根据四叶草读音合法性过滤，也不复制其读音或权重。
+
+按NFC＋OpenCC 1.4.2 t2s文本键排除前两批所有已有键，保留剩余雾凇原始记录。前两批词典和朙月基线均验证哈希，修改排除输入后必须显式审核并更新锁。来源表comparison_scope取base_phrase或additional_default_only；同时匹配两组时标为base_phrase。
+
+缺少四叶草缓存时，`--fetch`下载锁定发布归档，核验归档、默认入口及各词典哈希，仅读取指定文件。已有缓存校验失败时不会覆盖。输出为candidates/wahoo_ice_clover_extra中的词典、逐条来源、许可和构建清单；`--check`重建比较全部产物。统计只在本地reports/生成，不提交GitHub，CI不依赖报告。

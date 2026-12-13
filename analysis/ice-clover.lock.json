@@ -1,0 +1,231 @@
+{
+  "format_version": 1,
+  "snapshot_date": "2026-12-13",
+  "package": "wahoo_ice_clover_extra",
+  "files": [
+    {
+      "source": "ice",
+      "repository": "iDvel/rime-ice",
+      "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+      "path": "cn_dicts/base.dict.yaml",
+      "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+      "expected_records": 543424,
+      "cache_path": "ice/cn_dicts/base.dict.yaml",
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+      "role": "dictionary_data",
+      "license_scope": "GPL-3.0-only; retain upstream notices"
+    },
+    {
+      "source": "ice",
+      "repository": "iDvel/rime-ice",
+      "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+      "path": "cn_dicts/ext.dict.yaml",
+      "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+      "expected_records": 339221,
+      "cache_path": "ice/cn_dicts/ext.dict.yaml",
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+      "role": "dictionary_data",
+      "license_scope": "GPL-3.0-only; retain upstream notices"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "clover.base.dict.yaml",
+      "sha256": "a47b404fdc3867a5910d9d4e8a26e6e4588cec038984e1775874049cd490bc06",
+      "expected_records": 50045,
+      "scope": "base_phrase",
+      "cache_path": "clover/clover.base.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "clover.phrase.dict.yaml",
+      "sha256": "7f0cc75775200f5e25ba0e3b842b23dfc3826b2d0619e4715aa8d72c825a2729",
+      "expected_records": 799572,
+      "scope": "base_phrase",
+      "cache_path": "clover/clover.phrase.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "THUOCL_animal.dict.yaml",
+      "sha256": "8a4af08448fe73689e6e0b479d3b34bbccbbbee5a10d9c1cfcd8700a7912697e",
+      "expected_records": 17285,
+      "scope": "additional_default",
+      "cache_path": "clover/THUOCL_animal.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "THUOCL_caijing.dict.yaml",
+      "sha256": "d62fdbaf4631265a707c0966cc3b5b81271935b6207a3685d5ae7191abf34ce4",
+      "expected_records": 3830,
+      "scope": "additional_default",
+      "cache_path": "clover/THUOCL_caijing.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "THUOCL_car.dict.yaml",
+      "sha256": "ef33c8421a8d4ad75de19a0e734f2b4dde210ceb22b78844465c4617f9a59d50",
+      "expected_records": 1752,
+      "scope": "additional_default",
+      "cache_path": "clover/THUOCL_car.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "THUOCL_chengyu.dict.yaml",
+      "sha256": "994d75d07946ad8ce5bae327c91b21ada1fc3479b459f433740457eb9becea63",
+      "expected_records": 8519,
+      "scope": "additional_default",
+      "cache_path": "clover/THUOCL_chengyu.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "THUOCL_diming.dict.yaml",
+      "sha256": "bc90321311af1039e892ef00315f766ff1d8712f073c8a715e0b5d68ed89acea",
+      "expected_records": 44803,
+      "scope": "additional_default",
+      "cache_path": "clover/THUOCL_diming.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "THUOCL_food.dict.yaml",
+      "sha256": "a59d60cbc877f99750d10186e2beedb78a0b0fa5dad9feb41b2e015692d2151c",
+      "expected_records": 8974,
+      "scope": "additional_default",
+      "cache_path": "clover/THUOCL_food.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "THUOCL_IT.dict.yaml",
+      "sha256": "61a513dd6794c0ebdb3665532d3e03f4d9427843a08206b8bdb9cb2bbf71133b",
+      "expected_records": 12855,
+      "scope": "additional_default",
+      "cache_path": "clover/THUOCL_IT.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "THUOCL_law.dict.yaml",
+      "sha256": "9079c03e8c7d64d029ccdc783b935adcd1f7d8787fd5d0f6084b24a62de39c21",
+      "expected_records": 9895,
+      "scope": "additional_default",
+      "cache_path": "clover/THUOCL_law.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "THUOCL_lishimingren.dict.yaml",
+      "sha256": "88869b2d18c86380ad740fd2043bd25f8d0a17b23dee20891be86297dd961b76",
+      "expected_records": 13658,
+      "scope": "additional_default",
+      "cache_path": "clover/THUOCL_lishimingren.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "THUOCL_medical.dict.yaml",
+      "sha256": "a43d34f7979b5950cfd1afc5b91f5df760d5d51131575b085763a7c4a212f222",
+      "expected_records": 18749,
+      "scope": "additional_default",
+      "cache_path": "clover/THUOCL_medical.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "THUOCL_poem.dict.yaml",
+      "sha256": "d976901ad94c4061ba25287b4741965b1473c4a45915e98989d95339a42c51a7",
+      "expected_records": 13703,
+      "scope": "additional_default",
+      "cache_path": "clover/THUOCL_poem.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "clover",
+      "repository": "fkxxyz/rime-cloverpinyin",
+      "release": "1.1.4",
+      "asset_url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+      "path": "sogou_new_words.dict.yaml",
+      "sha256": "bf02ea90f25a7895d9b7d28420a32c5435037e27bbeb6c481a5243eeea908865",
+      "expected_records": 38556,
+      "scope": "additional_default",
+      "cache_path": "clover/sogou_new_words.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    }
+  ],
+  "comparison_archive": {
+    "url": "https://github.com/fkxxyz/rime-cloverpinyin/releases/download/1.1.4/clover.schema-1.1.4.zip",
+    "sha256": "327d6a6f9a67772440199ce4961ddae0aba40078285122d327584ff116fd478b",
+    "entry_path": "clover.dict.yaml",
+    "entry_sha256": "e84177228f2adeb9fa7b0aa0aaca2eaf7f3ac241d752032ac01ec5546ab49142"
+  },
+  "exclude_packages": [
+    {
+      "file": "candidates/wahoo_ice_common/wahoo_ice_common.dict.yaml",
+      "sha256": "fba7d4fefdc7eefcb35943402cc2845a99ca461f528d2b2c665ed66f506e9c70",
+      "rule": "Exclude every NFC+t2s key, including all readings and original forms."
+    },
+    {
+      "file": "candidates/wahoo_ice_frost_extra/wahoo_ice_frost_extra.dict.yaml",
+      "sha256": "27f0ea3e182e792bda50166e37d7b30df13fd086ec2fa5c70dd90f0e78d3c325",
+      "rule": "Exclude every NFC+t2s key, including all readings and original forms."
+    }
+  ]
+}
