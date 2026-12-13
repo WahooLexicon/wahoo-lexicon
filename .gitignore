@@ -3,3 +3,12 @@ __pycache__/
 .venv/
 .DS_Store
 Thumbs.db
+.cache/
+
+# Reports are local only; never commit or upload them.
+reports/
+**/reports/
+docs/*-comparison-*.md
+docs/*-counts-*.md
+docs/*-analysis-*.md
+docs/ice-common-candidate-*.md

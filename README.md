@@ -15,7 +15,7 @@ An open Chinese input-method lexicon based on a pinned Luna Pinyin snapshot, wit
 | 重复词语＋读音组合 | 0 |
 | essay 预设词汇／频次记录 | 442,532 |
 
-这些数量属于不同数据集，不能相加作为“独立词条总量”。精确版本和 SHA-256 见 [sources.lock.json](sources.lock.json)，统计见 [reports/baseline.json](reports/baseline.json)。
+这些数量属于不同数据集，不能相加作为“独立词条总量”。精确版本和 SHA-256 见 [sources.lock.json](sources.lock.json)。统计报告仅在本地生成，不提交GitHub。
 
 ## 构建与检查
 
@@ -30,7 +30,7 @@ python tools/build.py --check
 
 - `dist/wahoo_core.dict.yaml`：字典名改为 `wahoo_core`，增加来源说明；词条内容不变，文本行尾统一为 LF。
 - `dist/essay.txt`：配套上游预设词汇和频次数据，逐字节保留。
-- `reports/baseline.json`：统计、输出哈希及已知限制。
+- `reports/baseline.json`：统计、输出哈希及已知限制，仅本地保存。
 
 CI 使用 `--check` 检查提交的产物是否与固定输入完全一致。
 
@@ -54,7 +54,7 @@ data/upstream/       原样上游数据、许可和作者声明
 sources.lock.json    上游提交号、路径、校验值
 tools/build.py       可重复构建与结构校验
 dist/                供试验使用的生成数据
-reports/             可复现统计报告
+reports/             本地统计报告（Git忽略）
 licenses/            GPL 补充许可全文
 NOTICE.md            来源、修改与许可范围
 CONTRIBUTING.md      数据贡献和纠错规则

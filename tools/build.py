@@ -77,7 +77,6 @@ def build(check=False):
     outputs = {
         'dist/wahoo_core.dict.yaml': generated,
         'dist/essay.txt': essay_bytes,
-        'reports/baseline.json': (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode('utf-8'),
     }
     for path, data in outputs.items():
         target = ROOT / path
@@ -87,6 +86,10 @@ def build(check=False):
         else:
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(data)
+    if not check:
+        report_path = ROOT / 'reports/baseline.json'
+        report_path.parent.mkdir(parents=True, exist_ok=True)
+        report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
 
