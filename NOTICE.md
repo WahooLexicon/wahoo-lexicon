@@ -1,0 +1,26 @@
+# 来源与许可声明
+
+Wahoo Lexicon 的初始版本创建于 2026-12-13。
+
+## 上游数据
+
+| 内容 | 上游 | 固定提交 | 上游根许可 |
+| --- | --- | --- | --- |
+| luna_pinyin.dict.yaml | https://github.com/rime/rime-luna-pinyin | 84685a7e7793e43278ca29368977b79d74d37a03 | LGPL 第 3 版 |
+| essay.txt | https://github.com/rime/rime-essay | d66bbe56e9a48dc54032fc6bbb514fb9a805b603 | LGPL 第 3 版 |
+
+上游文件以原始字节保存于 data/upstream/，同目录包含原始 AUTHORS 和 LICENSE。上游提交号及文件 SHA-256 存放于 sources.lock.json。
+
+上游 AUTHORS 说明包含来自 Chewing、OpenCC、Android Pinyin IME、萌典等来源的数据；词典文件头还列有 CC-CEDICT、三拼简繁词库等致谢。我们完整保留这些声明，不对其中任一来源进行重新授权。essay 的 AUTHORS 还记录了 rime-ice 和 rime-frost 的启发来源。后续新增来源必须逐项核实，不能用仓库的统一标签覆盖单独条款。
+
+## 本项目的修改
+
+- 原始词典、essay.txt、上游 AUTHORS 和 LICENSE 均未修改。
+- dist/wahoo_core.dict.yaml 在生成时仅增加项目来源说明、把词典 name 改为 wahoo_core，并统一行尾为 LF；词条、读音和权重保持不变。
+- dist/essay.txt 与锁定的上游文件逐字节一致。
+- 新增可复现构建、校验、报告、CI 和文档。
+
+本项目新增内容按根 LICENSE 中的 LGPL 第 3 版发布。LGPL 引用的 GPL 第 3 版全文随附于 licenses/GPL-3.0.txt。分发导出词库时应同时提供本文件、许可文件、上游作者声明，以及对应源数据和构建材料的获取方式；本仓库公开提供这些材料。此说明不替代完整许可条款。
+
+Copyright (c) 2026 Wahoo Lexicon contributors, for original contributions only.
+上游著作权仍属于原作者，详见各 AUTHORS 及原始文件声明。

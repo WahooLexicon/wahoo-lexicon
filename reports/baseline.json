@@ -1,0 +1,16 @@
+{
+  "stage": "upstream-baseline",
+  "dictionary_entries": 70740,
+  "unique_texts": 62077,
+  "unique_text_reading_pairs": 70740,
+  "duplicate_pair_extra_rows": 0,
+  "essay_rows": 442532,
+  "generated_dictionary_sha256": "9016940fc303c3eaf5d93a90feec502436de0bede29aa34fd0d21d8a9f2a5719",
+  "essay_sha256": "4a98ecb5eb6e1ca4d8fdb13c13610679f6993af0fbc02e98e1a05b4e8b7653b8",
+  "entry_changes": 0,
+  "limitations": [
+    "Structural validation only; no typing-quality benchmark yet.",
+    "Original traditional/mixed forms and readings preserved.",
+    "User learning and sentence ranking are outside this baseline."
+  ]
+}
