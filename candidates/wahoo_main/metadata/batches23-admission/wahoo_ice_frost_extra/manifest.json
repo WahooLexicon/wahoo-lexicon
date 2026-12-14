@@ -1,0 +1,111 @@
+{
+  "package": "wahoo_ice_frost_extra",
+  "batch": 2,
+  "date": "2026-12-13",
+  "status": "candidate_not_approved_for_production",
+  "dictionary_data_sources": [
+    "iDvel/rime-ice"
+  ],
+  "comparison_only_sources": [
+    "gaboolic/rime-frost"
+  ],
+  "selection": "Ice rows whose NFC+t2s keys occur in Frost, excluding all keys in the pinned first batch. Output fields come from Ice only.",
+  "opencc_version": "1.4.2",
+  "opencc_config": "t2s",
+  "inputs": [
+    {
+      "source": "ice",
+      "repository": "iDvel/rime-ice",
+      "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+      "path": "cn_dicts/base.dict.yaml",
+      "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+      "expected_records": 543424,
+      "cache_path": "ice/cn_dicts/base.dict.yaml",
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+      "role": "dictionary_data",
+      "license_scope": "GPL-3.0-only; retain upstream notices"
+    },
+    {
+      "source": "ice",
+      "repository": "iDvel/rime-ice",
+      "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+      "path": "cn_dicts/ext.dict.yaml",
+      "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+      "expected_records": 339221,
+      "cache_path": "ice/cn_dicts/ext.dict.yaml",
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+      "role": "dictionary_data",
+      "license_scope": "GPL-3.0-only; retain upstream notices"
+    },
+    {
+      "source": "frost",
+      "repository": "gaboolic/rime-frost",
+      "commit": "173f3f6fdeb3ac0dde102339b161cd15ec301d0c",
+      "path": "cn_dicts/base.dict.yaml",
+      "sha256": "db5825b653107eb349627d39ae74833208e06d52eb0231ce10c3bb59b94e4f86",
+      "expected_records": 365756,
+      "cache_path": "frost/cn_dicts/base.dict.yaml",
+      "url": "https://raw.githubusercontent.com/gaboolic/rime-frost/173f3f6fdeb3ac0dde102339b161cd15ec301d0c/cn_dicts/base.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    },
+    {
+      "source": "frost",
+      "repository": "gaboolic/rime-frost",
+      "commit": "173f3f6fdeb3ac0dde102339b161cd15ec301d0c",
+      "path": "cn_dicts/ext.dict.yaml",
+      "sha256": "be99d72f2155e45ef57aeb7936a58d44f90e7d4000925e949934f9d7b334ab5e",
+      "expected_records": 235580,
+      "cache_path": "frost/cn_dicts/ext.dict.yaml",
+      "url": "https://raw.githubusercontent.com/gaboolic/rime-frost/173f3f6fdeb3ac0dde102339b161cd15ec301d0c/cn_dicts/ext.dict.yaml",
+      "role": "text_membership_only",
+      "license_scope": "Comparison input only; no records exported"
+    }
+  ],
+  "exclude_package": {
+    "file": "candidates/wahoo_ice_common/wahoo_ice_common.dict.yaml",
+    "sha256": "fba7d4fefdc7eefcb35943402cc2845a99ca461f528d2b2c665ed66f506e9c70",
+    "rule": "Exclude every NFC+t2s key already present in the first candidate package, including all readings and original forms."
+  },
+  "baseline_input": {
+    "id": "luna-pinyin",
+    "repository": "https://github.com/rime/rime-luna-pinyin",
+    "commit": "84685a7e7793e43278ca29368977b79d74d37a03",
+    "file": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+    "sha256": "a44e6061c776cdf5cd79be76613c7b3b6393c96d6897f4d03a6d247384a918b0",
+    "license": "LGPL-3.0 (upstream declaration; retain AUTHORS and original notices)",
+    "upstream_file_url": "https://github.com/rime/rime-luna-pinyin/blob/84685a7e7793e43278ca29368977b79d74d37a03/luna_pinyin.dict.yaml"
+  },
+  "lock_sha256": "ad212c0ebe7a2351ce8f865e0fdeaa66849cfc5048f89a674905b7b88ac2e140",
+  "tools": {
+    "tools/build_ice_frost_extra.py": "dc0de0fbb644768296e5b13f41f8495ecfbb7df3ec8c7c1a862b3c68540d7954",
+    "tools/build_ice_common.py": "f6d795db8e534cdaa9f9c0ac43563211a8ac69bf2d98b439c36038b418cb0ff3",
+    "tools/analyze_candidates.py": "1cf0baaa6ef28d2cfbaa7b10b3c472232c45c4981d534018e90e23c135d5de93"
+  },
+  "artifacts": {
+    "LICENSE": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    "NOTICE.md": {
+      "sha256": "a0cbb174b178403802df4e05c1fda3378087ac4e7290fe46925a9e5745b4f5c0",
+      "bytes": 1691
+    },
+    "upstream_base.dict_header.txt": {
+      "sha256": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+      "bytes": 151305
+    },
+    "upstream_ext.dict_header.txt": {
+      "sha256": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+      "bytes": 412
+    },
+    "wahoo_ice_frost_extra.dict.yaml": {
+      "sha256": "27f0ea3e182e792bda50166e37d7b30df13fd086ec2fa5c70dd90f0e78d3c325",
+      "bytes": 6160064
+    },
+    "wahoo_ice_frost_extra.provenance.tsv": {
+      "sha256": "55cd2aa28cac2e9ec452e1e3ad03a2ed1a0c85c26938749ce2511fdbc2a63139",
+      "bytes": 17049404
+    }
+  }
+}

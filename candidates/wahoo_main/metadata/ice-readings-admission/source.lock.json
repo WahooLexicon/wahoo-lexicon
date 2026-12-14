@@ -1,0 +1,36 @@
+{
+  "schema": "wahoo-main-ice-readings-v1",
+  "baseline": "simplified",
+  "source_package": "rime_ice_original_readings",
+  "working_input_sha256": "afa92328344b476094370f07d7ea9c807604362398d0c34cb3c48e67092c3713",
+  "source_files": [
+    {
+      "source": "ice",
+      "repository": "iDvel/rime-ice",
+      "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+      "path": "cn_dicts/base.dict.yaml",
+      "cache_path": "ice/cn_dicts/base.dict.yaml",
+      "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+      "expected_records": 543424,
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+      "license_scope": "GPL-3.0-only; review underlying sources"
+    },
+    {
+      "source": "ice",
+      "repository": "iDvel/rime-ice",
+      "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+      "path": "cn_dicts/ext.dict.yaml",
+      "cache_path": "ice/cn_dicts/ext.dict.yaml",
+      "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+      "expected_records": 339221,
+      "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+      "license_scope": "GPL-3.0-only; review underlying sources"
+    }
+  ],
+  "adjusted_weights": {
+    "path": "quality/wahoo-batch6-weights.tsv",
+    "sha256": "0821e24ce524a85f9f42f03d60419a47e36c3b15116afa326953f104863ed95b"
+  },
+  "selection": "Only missing Ice pronunciations of words in the filtered sixth batch. Use the edited weight when present, otherwise copy an existing same-text main weight. For 谁先谁后 match the first syllable.",
+  "batch6_sha256": "7ab15f857a406ae26379e3e32607b946d55fd4a97f40f0602ef6880687290008"
+}

@@ -12,3 +12,7 @@ docs/*-comparison-*.md
 docs/*-counts-*.md
 docs/*-analysis-*.md
 docs/ice-common-candidate-*.md
+
+# Local working copies of the compressed main dictionary metadata.
+/candidates/wahoo_main/changes.json
+/candidates/wahoo_main/provenance.tsv

@@ -1,0 +1,55 @@
+{
+  "package": "wahoo_ice_batch5",
+  "version": "2026.12.14",
+  "status": "candidate_not_loaded",
+  "baseline": "simplified",
+  "parent_package": "wahoo_ice_common",
+  "excluded_text_package": "wahoo_ice_batch4",
+  "dictionary_data_sources": [
+    "iDvel/rime-ice"
+  ],
+  "comparison_only_sources": [
+    "rime/rime-luna-pinyin",
+    "rime/rime-essay"
+  ],
+  "inherited_comparison_only_sources": [
+    "amzxyz/rime-wanxiang"
+  ],
+  "selection": "Keep every reviewed first-batch record whose exact unchanged text is absent from the pinned fourth-batch text set. Remove all readings of those excluded texts; preserve remaining text, pronunciation, weight, order and provenance. No change to source packages or default loading.",
+  "source_lock_sha256": "8f340b46b52b8e3763162d92afdbf726076d62fb4a982167acb33fdd33a9dd40",
+  "builder_sha256": "393e3f53c1afcef6c761c1b49e76dc80e557fa97ee6b20ce51eab284c20c3cbb",
+  "artifacts": {
+    "LICENSE": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    "NOTICE.md": {
+      "sha256": "3be819ccd6ef9db226866e6135bd13ceaffdd38ba516a30ed1abe712d851f138",
+      "bytes": 1671
+    },
+    "provenance.tsv": {
+      "sha256": "4e36a62d317f1d4e5a2bba2aa928ca253ebd6a5e55b64b64d884cb178936bfe2",
+      "bytes": 39904948
+    },
+    "sources-batch4.lock.json": {
+      "sha256": "97e021ebc33d3dd86c8db60be60e7500f1451ea6b7052c6206e85ba0d4262f87",
+      "bytes": 3062
+    },
+    "sources-batch5.lock.json": {
+      "sha256": "8f340b46b52b8e3763162d92afdbf726076d62fb4a982167acb33fdd33a9dd40",
+      "bytes": 2516
+    },
+    "upstream_base.dict_header.txt": {
+      "sha256": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+      "bytes": 151305
+    },
+    "upstream_ext.dict_header.txt": {
+      "sha256": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+      "bytes": 412
+    },
+    "wahoo_ice_batch5.dict.yaml": {
+      "sha256": "19ae80c64e2d55f743a11c0fd6da356c37778b87131cb5c9c9e57b8d9ac2736c",
+      "bytes": 6560523
+    }
+  }
+}

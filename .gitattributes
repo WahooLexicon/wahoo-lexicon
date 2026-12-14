@@ -2,3 +2,8 @@
 data/upstream/** -text
 dist/essay.txt -text
 quality/wahoo-user-exclusions-v1.json -text whitespace=cr-at-eol
+
+# Preserve original bytes for hashed source snapshots.
+candidates/wahoo_main/parent-snapshot.lock.json -text whitespace=cr-at-eol
+candidates/wahoo_main/metadata/batch5-admission/source.lock.json -text whitespace=cr-at-eol
+candidates/wahoo_main/*.gz binary

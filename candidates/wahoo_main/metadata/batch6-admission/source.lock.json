@@ -1,0 +1,39 @@
+{
+  "schema": "wahoo-main-batch6-admission-v1",
+  "source_package": "wahoo_ice_batch6",
+  "source_directory": "candidates/wahoo_ice_batch6",
+  "source_files_sha256": {
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "NOTICE.md": "c66c4272791ab3f04c3ffcc8fed18034a23a94c0e9c018a4d964a92449567c13",
+    "metadata/excluded-de-prefix.txt": "03457b2845a5d7f56d90730688d033d15d14b1b53585aa560e9514d9dfdf7df1",
+    "metadata/wahoo_ice_batch5/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "metadata/wahoo_ice_batch5/NOTICE.md": "3be819ccd6ef9db226866e6135bd13ceaffdd38ba516a30ed1abe712d851f138",
+    "metadata/wahoo_ice_batch5/manifest.json": "7b69cd3e175e382ca4a6251ebf078521ee1d5e0da7d81a90e2ce40999a188cbe",
+    "metadata/wahoo_ice_batch5/sources-batch4.lock.json": "97e021ebc33d3dd86c8db60be60e7500f1451ea6b7052c6206e85ba0d4262f87",
+    "metadata/wahoo_ice_batch5/sources-batch5.lock.json": "8f340b46b52b8e3763162d92afdbf726076d62fb4a982167acb33fdd33a9dd40",
+    "metadata/wahoo_ice_batch5/upstream_base.dict_header.txt": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+    "metadata/wahoo_ice_batch5/upstream_ext.dict_header.txt": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+    "metadata/wahoo_ice_clover_extra/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "metadata/wahoo_ice_clover_extra/NOTICE.md": "60d7c58d9a13ecc1be1fb637b007c2b7ac4d590b0b94cd50f987b79f2fed8c52",
+    "metadata/wahoo_ice_clover_extra/manifest.json": "c942ac9daf98c0640d3e3eceb2ab6eff161631d8ecd6fae4dd110c805725dc1a",
+    "metadata/wahoo_ice_clover_extra/upstream_base.dict_header.txt": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+    "metadata/wahoo_ice_clover_extra/upstream_ext.dict_header.txt": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+    "metadata/wahoo_ice_frost_extra/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "metadata/wahoo_ice_frost_extra/NOTICE.md": "a0cbb174b178403802df4e05c1fda3378087ac4e7290fe46925a9e5745b4f5c0",
+    "metadata/wahoo_ice_frost_extra/manifest.json": "5589b63e21eca5bbd2fa9fe5d0a5083ea2fcfa7619213d060e3e3a0731813375",
+    "metadata/wahoo_ice_frost_extra/upstream_base.dict_header.txt": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+    "metadata/wahoo_ice_frost_extra/upstream_ext.dict_header.txt": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+    "provenance.tsv": "67594e6d17faa7f77d00f05c9ed15afcc320b85d91d78aa1a9039b91520ec64a",
+    "sources-batch6.lock.json": "3ae113ad34ef3bf4b1bd8e07c5328f99b0822eddcc752dcf9a23eed295a9e379",
+    "wahoo_ice_batch6.dict.yaml": "7ab15f857a406ae26379e3e32607b946d55fd4a97f40f0602ef6880687290008",
+    "manifest.json": "e240f955c4d2991031ccd8b51092fbdcc62c7bfdbfedca5150352bb507bb9ee3"
+  },
+  "working_input_sha256": "44fe503039ff7f97dc9c28aebda4de99f627ea0d44c865f6d57e77dbe107fdac",
+  "selection": "Append all surviving reviewed readings from batch six in source order with their user-edited output weights. Use the sixth batch output line to locate the exact admission record.",
+  "weight_source": {
+    "type": "user_edited_column",
+    "column": "第六批权重",
+    "snapshot_sha256": "2c5e05c9bcea8e4c5ee4f3eb9a414206b5d5d4c75e3a404a6d0e826eaaac7085",
+    "empty": "exclude_record"
+  }
+}

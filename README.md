@@ -146,3 +146,7 @@ Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也
 简体包导入独立的[wahoo_ice_8105单字表](candidates/wahoo_ice_8105/NOTICE.md)。以Unicode 17.0.0的kTGH序号映射限定《通用规范汉字表》8105个字，保留固定雾凇版本的拼音、权重和多音记录；不从朙月转换或借用。呣m来自同一雾凇版本的custom_phrase.txt，保留空权重，迁入普通词典，不带入短语置顶优先级。
 
 [来源锁](sources-8105.lock.json)与[逐条来源](candidates/wahoo_ice_8105/provenance.tsv)可核验每个字的规范序号、层级和原始行。运行`python tools/build_ice_8105.py --check`检查已生成字表；发布构建自动核验。表内覆盖不等于所有多音读法均完成审校，现有词库的表外多字词仍保留。
+
+## 万豪简体主词库工作副本
+
+[主词库](candidates/wahoo_main/wahoo_main.dict.yaml)保留雾凇来源的词语和审校读音，并采用整理后的权重。该工作副本独立保存，尚未接入默认加载或版本构建。请参阅[来源和使用说明](candidates/wahoo_main/NOTICE.md)。

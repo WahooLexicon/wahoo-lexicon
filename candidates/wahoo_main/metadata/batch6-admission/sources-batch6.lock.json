@@ -1,0 +1,78 @@
+{
+  "schema": "wahoo-batch6-selection-v5",
+  "package": "wahoo_ice_batch6",
+  "version": "2026.12.14",
+  "baseline": "simplified",
+  "status": "candidate_not_loaded",
+  "parent_packages": [
+    "wahoo_ice_batch5",
+    "wahoo_ice_frost_extra",
+    "wahoo_ice_clover_extra"
+  ],
+  "weight_equals": "100",
+  "authorization": "第六批词库删除，重新把第五批、第二批、第三批中权重100的词单独复制出来生成第六批词库",
+  "selection": "Copy only records with numeric weight exactly 100 from pinned reviewed batches 5, 2, 3, in that order and original row order. Preserve text, reviewed pronunciation, weight and provenance. Do not copy other readings unless their own weight equals 100. Replace the former batch six; keep parents, main working copy and default loading unchanged. Then exclude every reading of exact texts in excluded_texts_file. Apply user-specified output weights by exact text and reviewed pronunciation. Exclude each reading with an empty output weight or an output weight of 9 or less. Keep all remaining readings in source order.",
+  "dictionary_data_sources": [
+    "iDvel/rime-ice"
+  ],
+  "inherited_comparison_only_sources": [
+    "amzxyz/rime-wanxiang",
+    "gaboolic/rime-frost",
+    "fkxxyz/rime-cloverpinyin",
+    "rime/rime-luna-pinyin",
+    "rime/rime-essay"
+  ],
+  "reviewed_parent_payload_sha256": {
+    "wahoo_ice_frost_extra": "5d7aa830363dc19150457a1e15fd03782d5c03f38b1ec34e589b07d7265b5ad0",
+    "wahoo_ice_clover_extra": "f7e51db8d654408d5f7c534c75620180b3e77c4536eb98752f2c01a02206a248",
+    "wahoo_ice_batch5": "6fd40b5c53535cea48c035c032192e6b6a1caa4d708969ef934e070aec4ff878"
+  },
+  "files": {
+    "candidates/wahoo_ice_batch5/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "candidates/wahoo_ice_batch5/NOTICE.md": "3be819ccd6ef9db226866e6135bd13ceaffdd38ba516a30ed1abe712d851f138",
+    "candidates/wahoo_ice_batch5/manifest.json": "7b69cd3e175e382ca4a6251ebf078521ee1d5e0da7d81a90e2ce40999a188cbe",
+    "candidates/wahoo_ice_batch5/provenance.tsv": "4e36a62d317f1d4e5a2bba2aa928ca253ebd6a5e55b64b64d884cb178936bfe2",
+    "candidates/wahoo_ice_batch5/sources-batch4.lock.json": "97e021ebc33d3dd86c8db60be60e7500f1451ea6b7052c6206e85ba0d4262f87",
+    "candidates/wahoo_ice_batch5/sources-batch5.lock.json": "8f340b46b52b8e3763162d92afdbf726076d62fb4a982167acb33fdd33a9dd40",
+    "candidates/wahoo_ice_batch5/upstream_base.dict_header.txt": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+    "candidates/wahoo_ice_batch5/upstream_ext.dict_header.txt": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+    "candidates/wahoo_ice_batch5/wahoo_ice_batch5.dict.yaml": "19ae80c64e2d55f743a11c0fd6da356c37778b87131cb5c9c9e57b8d9ac2736c",
+    "candidates/wahoo_ice_clover_extra/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "candidates/wahoo_ice_clover_extra/NOTICE.md": "60d7c58d9a13ecc1be1fb637b007c2b7ac4d590b0b94cd50f987b79f2fed8c52",
+    "candidates/wahoo_ice_clover_extra/manifest.json": "c942ac9daf98c0640d3e3eceb2ab6eff161631d8ecd6fae4dd110c805725dc1a",
+    "candidates/wahoo_ice_clover_extra/upstream_base.dict_header.txt": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+    "candidates/wahoo_ice_clover_extra/upstream_ext.dict_header.txt": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+    "candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.dict.yaml": "5005017fbb74e1415a691427678a0fba42f19975f969b036114b8419a567e865",
+    "candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.provenance.tsv": "77a45efb46f6588cdf6bef421238e4b3c120ee0cb7e0ceeb9d293687992e1b43",
+    "candidates/wahoo_ice_common/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "candidates/wahoo_ice_common/NOTICE.md": "92a8bb185ad0cacc95022252643e73b23383f852d5f0e5d9eb4165b79b76be8e",
+    "candidates/wahoo_ice_common/manifest.json": "7b0030320527e7b9db8d3ee7e61528ca0651f8efab717183a5e55e2c86bf01b3",
+    "candidates/wahoo_ice_common/upstream_base.dict_header.txt": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+    "candidates/wahoo_ice_common/upstream_ext.dict_header.txt": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+    "candidates/wahoo_ice_common/wahoo_ice_common.dict.yaml": "fba7d4fefdc7eefcb35943402cc2845a99ca461f528d2b2c665ed66f506e9c70",
+    "candidates/wahoo_ice_common/wahoo_ice_common.provenance.tsv": "bd93365d38a855ea2c15dd548d0435588bdd2fc99cb21e00c816b636f788fdab",
+    "candidates/wahoo_ice_frost_extra/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "candidates/wahoo_ice_frost_extra/NOTICE.md": "a0cbb174b178403802df4e05c1fda3378087ac4e7290fe46925a9e5745b4f5c0",
+    "candidates/wahoo_ice_frost_extra/manifest.json": "5589b63e21eca5bbd2fa9fe5d0a5083ea2fcfa7619213d060e3e3a0731813375",
+    "candidates/wahoo_ice_frost_extra/upstream_base.dict_header.txt": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+    "candidates/wahoo_ice_frost_extra/upstream_ext.dict_header.txt": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+    "candidates/wahoo_ice_frost_extra/wahoo_ice_frost_extra.dict.yaml": "27f0ea3e182e792bda50166e37d7b30df13fd086ec2fa5c70dd90f0e78d3c325",
+    "candidates/wahoo_ice_frost_extra/wahoo_ice_frost_extra.provenance.tsv": "55cd2aa28cac2e9ec452e1e3ad03a2ed1a0c85c26938749ce2511fdbc2a63139",
+    "quality/wahoo-release-overrides-v0.2.0.json": "1e195cf1f8b7d316806b7ff749e33196da6ce28ce751585acb500000991b8453",
+    "quality/wahoo-user-exclusions-v1.json": "2a07466de88dda3eccc06fc48e2212f652dbf4d9cce3ceac1cda5b616db66319",
+    "tools/build_ice_batch4.py": "0805656404a480e1391d0985931ba57ceea478cb3f70095fb44c2e5ea20094f5",
+    "tools/build_reviewed_trial.py": "bbf60044f5d9411bd915b130c8449e596a9741f5f424fc2c5df22c1a1673051d",
+    "quality/wahoo-batch6-excluded-de-prefix.txt": "03457b2845a5d7f56d90730688d033d15d14b1b53585aa560e9514d9dfdf7df1",
+    "quality/wahoo-batch6-weights.tsv": "0821e24ce524a85f9f42f03d60419a47e36c3b15116afa326953f104863ed95b"
+  },
+  "excluded_texts_file": "quality/wahoo-batch6-excluded-de-prefix.txt",
+  "exclusion_policy": "Exclude all readings whose exact unchanged word text is listed in the user-provided 的开头.txt. Scope: batch six only; retain unlisted words even if they begin with 的. User correction: retain 的士车, 的士高, 的士司机, 的士速递, 的一确二; these were removed from the effective exclusion list.",
+  "weight_overrides_file": "quality/wahoo-batch6-weights.tsv",
+  "weight_source": {
+    "type": "user_edited_column",
+    "column": "第六批权重",
+    "snapshot_sha256": "2c5e05c9bcea8e4c5ee4f3eb9a414206b5d5d4c75e3a404a6d0e826eaaac7085",
+    "empty": "exclude_record"
+  },
+  "minimum_output_weight": 10
+}

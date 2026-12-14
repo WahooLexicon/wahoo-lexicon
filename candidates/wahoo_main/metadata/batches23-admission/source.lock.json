@@ -1,0 +1,30 @@
+{
+  "schema": "wahoo-main-batches23-admission-v1",
+  "source_packages": [
+    "wahoo_ice_frost_extra",
+    "wahoo_ice_clover_extra"
+  ],
+  "working_input_sha256": "d531269e9e061a4b54b40fc65cf6ed9a088ee74114fc00963f59700eaf0e75e1",
+  "selection": "Select words having any reviewed source record of numeric weight >9 and !=100, then copy all readings of those exact words from their own source package. Preserve source values and order.",
+  "authorization": "全部加到主词库工作副本；沿用此前确认同词其他读音一并加入的规则",
+  "source_files_sha256": {
+    "wahoo-lexicon-0.2.1-simplified/rime/wahoo_ice_frost_extra.dict.yaml": "398750dd44b5688c29632a4c4e5a26b7b3ab2022d4875509b0efd2158819e0a4",
+    "wahoo-lexicon-0.2.1-simplified/metadata/wahoo_ice_frost_extra/record-map.tsv": "782fb39d37a550deaaf8d1a8e9706e651d637730aeaf92f2ebf77bedfb51f080",
+    "wahoo-lexicon-0.2.1-simplified/metadata/wahoo_ice_frost_extra/source-provenance.tsv": "55cd2aa28cac2e9ec452e1e3ad03a2ed1a0c85c26938749ce2511fdbc2a63139",
+    "wahoo-lexicon-0.2.1-simplified/metadata/overrides.json": "77742baaa291beda4d473302cdb9172ddfeffd2696dc67e58c5b9b34c30706d9",
+    "wahoo-lexicon-0.2.1-simplified/metadata/exclusions.json": "cb1d24475defdb5dcad39a108d496152de4a4a193b93207a4aa5f4a0ebe0a2b9",
+    "candidates/wahoo_ice_frost_extra/NOTICE.md": "a0cbb174b178403802df4e05c1fda3378087ac4e7290fe46925a9e5745b4f5c0",
+    "candidates/wahoo_ice_frost_extra/manifest.json": "5589b63e21eca5bbd2fa9fe5d0a5083ea2fcfa7619213d060e3e3a0731813375",
+    "candidates/wahoo_ice_frost_extra/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "candidates/wahoo_ice_frost_extra/upstream_base.dict_header.txt": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+    "candidates/wahoo_ice_frost_extra/upstream_ext.dict_header.txt": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+    "wahoo-lexicon-0.2.1-simplified/rime/wahoo_ice_clover_extra.dict.yaml": "58365e24227048dcaf74142f98de600e8d85df6f9041e6b0578e94be5463ebda",
+    "wahoo-lexicon-0.2.1-simplified/metadata/wahoo_ice_clover_extra/record-map.tsv": "fdfb87fcb5927264eac6a4039c18d19e7293f4fe0b854633e27ea810d684384b",
+    "wahoo-lexicon-0.2.1-simplified/metadata/wahoo_ice_clover_extra/source-provenance.tsv": "77a45efb46f6588cdf6bef421238e4b3c120ee0cb7e0ceeb9d293687992e1b43",
+    "candidates/wahoo_ice_clover_extra/NOTICE.md": "60d7c58d9a13ecc1be1fb637b007c2b7ac4d590b0b94cd50f987b79f2fed8c52",
+    "candidates/wahoo_ice_clover_extra/manifest.json": "c942ac9daf98c0640d3e3eceb2ab6eff161631d8ecd6fae4dd110c805725dc1a",
+    "candidates/wahoo_ice_clover_extra/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "candidates/wahoo_ice_clover_extra/upstream_base.dict_header.txt": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+    "candidates/wahoo_ice_clover_extra/upstream_ext.dict_header.txt": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "wahoo-exact-user-exclusions-v1",
+  "authorization": {
+    "date": "2026-12-14",
+    "instruction": "三条鱼名删除",
+    "scope": "the three pending fish-name records in the simplified Rime Ice baseline"
+  },
+  "baseline_policy": "independent systems; no conversion, replacement, cross-system deduplication or weight transfer",
+  "changes": [
+    {
+      "record_id": "wahoo_ice_clover_extra:14952",
+      "baseline": "simplified",
+      "source": "ice",
+      "package": "wahoo_ice_clover_extra",
+      "source_dictionary": "candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.dict.yaml",
+      "source_dictionary_sha256": "5005017fbb74e1415a691427678a0fba42f19975f969b036114b8419a567e865",
+      "source_line": 14952,
+      "expected": {
+        "text": "分叉氏瓢鰕虎鱼",
+        "code": "fen cha shi piao xia hu yu",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 117059,
+      "operation": "exclude_by_user_decision",
+      "reason": "User explicitly requested deletion of these three fish names. No linguistic error or taxonomic identity is asserted."
+    },
+    {
+      "record_id": "wahoo_ice_clover_extra:36584",
+      "baseline": "simplified",
+      "source": "ice",
+      "package": "wahoo_ice_clover_extra",
+      "source_dictionary": "candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.dict.yaml",
+      "source_dictionary_sha256": "5005017fbb74e1415a691427678a0fba42f19975f969b036114b8419a567e865",
+      "source_line": 36584,
+      "expected": {
+        "text": "路伊斯鰕海龙",
+        "code": "lu yi si xia hai long",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 258030,
+      "operation": "exclude_by_user_decision",
+      "reason": "User explicitly requested deletion of these three fish names. No linguistic error or taxonomic identity is asserted."
+    },
+    {
+      "record_id": "wahoo_ice_clover_extra:42949",
+      "baseline": "simplified",
+      "source": "ice",
+      "package": "wahoo_ice_clover_extra",
+      "source_dictionary": "candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.dict.yaml",
+      "source_dictionary_sha256": "5005017fbb74e1415a691427678a0fba42f19975f969b036114b8419a567e865",
+      "source_line": 42949,
+      "expected": {
+        "text": "帕尔默鰕虎鱼",
+        "code": "pa er mo xia hu yu",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 295039,
+      "operation": "exclude_by_user_decision",
+      "reason": "User explicitly requested deletion of these three fish names. No linguistic error or taxonomic identity is asserted."
+    }
+  ]
+}

@@ -1,0 +1,771 @@
+{
+  "schema_version": 2,
+  "version": "0.2.1",
+  "baseline_policy": {
+    "traditional": "luna",
+    "simplified": "ice",
+    "cross_baseline_replacement": false,
+    "comparison_use": "review_only",
+    "automatic_script_conversion": false,
+    "cross_baseline_weight_merge": false
+  },
+  "inputs": [
+    {
+      "package": "wahoo_ice_common",
+      "source": "ice",
+      "dictionary": "candidates/wahoo_ice_common/wahoo_ice_common.dict.yaml",
+      "sha256": "fba7d4fefdc7eefcb35943402cc2845a99ca461f528d2b2c665ed66f506e9c70",
+      "upstream": [
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/base.dict.yaml",
+          "cache_path": "ice/cn_dicts/base.dict.yaml",
+          "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+          "expected_records": 543424,
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+          "license_scope": "GPL-3.0-only; review underlying sources",
+          "role": "dictionary_data"
+        },
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/ext.dict.yaml",
+          "cache_path": "ice/cn_dicts/ext.dict.yaml",
+          "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+          "expected_records": 339221,
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+          "license_scope": "GPL-3.0-only; review underlying sources",
+          "role": "dictionary_data"
+        }
+      ],
+      "provenance": "candidates/wahoo_ice_common/wahoo_ice_common.provenance.tsv",
+      "provenance_sha256": "bd93365d38a855ea2c15dd548d0435588bdd2fc99cb21e00c816b636f788fdab",
+      "manifest_sha256": "7b0030320527e7b9db8d3ee7e61528ca0651f8efab717183a5e55e2c86bf01b3",
+      "manifest": "candidates/wahoo_ice_common/manifest.json",
+      "baseline": "simplified"
+    },
+    {
+      "package": "wahoo_ice_frost_extra",
+      "source": "ice",
+      "dictionary": "candidates/wahoo_ice_frost_extra/wahoo_ice_frost_extra.dict.yaml",
+      "sha256": "27f0ea3e182e792bda50166e37d7b30df13fd086ec2fa5c70dd90f0e78d3c325",
+      "upstream": [
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/base.dict.yaml",
+          "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+          "expected_records": 543424,
+          "cache_path": "ice/cn_dicts/base.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        },
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/ext.dict.yaml",
+          "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+          "expected_records": 339221,
+          "cache_path": "ice/cn_dicts/ext.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        }
+      ],
+      "provenance": "candidates/wahoo_ice_frost_extra/wahoo_ice_frost_extra.provenance.tsv",
+      "provenance_sha256": "55cd2aa28cac2e9ec452e1e3ad03a2ed1a0c85c26938749ce2511fdbc2a63139",
+      "manifest_sha256": "5589b63e21eca5bbd2fa9fe5d0a5083ea2fcfa7619213d060e3e3a0731813375",
+      "manifest": "candidates/wahoo_ice_frost_extra/manifest.json",
+      "baseline": "simplified"
+    },
+    {
+      "package": "wahoo_ice_clover_extra",
+      "source": "ice",
+      "dictionary": "candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.dict.yaml",
+      "sha256": "5005017fbb74e1415a691427678a0fba42f19975f969b036114b8419a567e865",
+      "upstream": [
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/base.dict.yaml",
+          "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+          "expected_records": 543424,
+          "cache_path": "ice/cn_dicts/base.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        },
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/ext.dict.yaml",
+          "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+          "expected_records": 339221,
+          "cache_path": "ice/cn_dicts/ext.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        }
+      ],
+      "provenance": "candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.provenance.tsv",
+      "provenance_sha256": "77a45efb46f6588cdf6bef421238e4b3c120ee0cb7e0ceeb9d293687992e1b43",
+      "manifest_sha256": "c942ac9daf98c0640d3e3eceb2ab6eff161631d8ecd6fae4dd110c805725dc1a",
+      "manifest": "candidates/wahoo_ice_clover_extra/manifest.json",
+      "baseline": "simplified"
+    }
+  ],
+  "changes": [
+    {
+      "id": "wrp-20261213-113",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:219248",
+      "input_line": 219248,
+      "expected": {
+        "text": "是造物者之无尽藏也",
+        "code": "shi zao wu zhe zhi wu jin cang ye",
+        "weight": "20"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 361939,
+      "operation": "replace_code",
+      "scope": "《赤壁赋》无尽藏语境",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "湘潭大学《基础写作》课程网站：赤壁赋",
+          "url": "https://wxyxz.xtu.edu.cn/info/1011/1058.htm",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ],
+      "new_code": "shi zao wu zhe zhi wu jin zang ye",
+      "baseline": "simplified"
+    },
+    {
+      "id": "wrp-20261213-116",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:179192",
+      "input_line": 179192,
+      "expected": {
+        "text": "沛公之参乘樊哙者也",
+        "code": "pei gong zhi can cheng fan kuai zhe ye",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 297839,
+      "operation": "replace_code",
+      "scope": "《鸿门宴》参乘语境",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "教育部重編國語辭典：驂乘",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=141744",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "title": "安徽师范大学《学语文》：文言文教学中的文字问题",
+          "url": "https://wxy.ahnu.edu.cn/__local/A/E6/44/B52D105D8C10DFD1495A24BE016_49EC37C6_D27D6.pdf",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ],
+      "new_code": "pei gong zhi can sheng fan kuai zhe ye",
+      "baseline": "simplified"
+    },
+    {
+      "id": "wrp-20261213-p1-qianan",
+      "package": "wahoo_ice_frost_extra",
+      "record_id": "wahoo_ice_frost_extra:94621",
+      "input_line": 94621,
+      "expected": {
+        "text": "干安县",
+        "code": "gan an xian",
+        "weight": "100"
+      },
+      "upstream_path": "cn_dicts/ext.dict.yaml",
+      "upstream_line": 81274,
+      "operation": "quarantine_suspect_form",
+      "baseline": "simplified",
+      "scope": "已确认错误：干安县 gan an xian；现代吉林县名在基础试验中保留乾安县 qian an xian。错误记录仅作溯源，不视作异读或待定别形。",
+      "retained_records": [
+        {
+          "record_id": "wahoo_ice_frost_extra:38723",
+          "expected": {
+            "text": "乾安县",
+            "code": "qian an xian",
+            "weight": "89"
+          }
+        }
+      ],
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI primary-source review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": true,
+        "finding": "confirmed_error",
+        "user_confirmation": "用户明确确认：`干安县 gan an xian` 也是错的。"
+      },
+      "evidence": [
+        {
+          "title": "乾安地名探源与研究",
+          "url": "https://dfz.jl.gov.cn/zsjl/201611/t20161103_5216546.html",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "title": "吉林统计年鉴：全省常住人口（2024年末）",
+          "url": "https://tjj.jl.gov.cn/tjsj/tjnj/2025/html/20-4.html",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "title": "Jilin fever clinics treating the NCP",
+          "url": "https://www.gojilin.gov.cn/2020/02/18/c_5649_2.htm",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wrp-20261213-p1-xuankun",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:463904",
+      "input_line": 463904,
+      "expected": {
+        "text": "旋干转坤",
+        "code": "xuan gan zhuan kun",
+        "weight": "100"
+      },
+      "upstream_path": "cn_dicts/ext.dict.yaml",
+      "upstream_line": 280866,
+      "operation": "quarantine_suspect_form",
+      "baseline": "simplified",
+      "scope": "已确认错误：旋干转坤 xuan gan zhuan kun；基础试验仅保留旋乾转坤 xuan qian zhuan kun。原错误记录仅作溯源，不视作异读。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI contextual evidence synthesis",
+        "date": "2026-12-13",
+        "user_confirmed_scope": true,
+        "finding": "confirmed_error",
+        "user_confirmation": "用户明确确认旋干转坤 xuan gan zhuan kun是错的。"
+      },
+      "evidence": [
+        {
+          "title": "北京师范大学出版科学研究院",
+          "url": "https://pub.bnu.edu.cn/jzyg1/97006520112a4331b58a53eac0367317.html",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "evidence_scope": "乾在干燥义读gan，乾坤义读qian；不直接给出三个目标词的完整拼音。"
+        },
+        {
+          "title": "英语典故词典",
+          "url": "https://www.cp.com.cn/book/7-100-02788-8_02.html",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "evidence_scope": "出版社前言使用旋乾转坤并连用回天撼地，支持字形与词义，未标整词拼音。"
+        },
+        {
+          "title": "冯友兰先生与西南联大纪念碑-清华大学",
+          "url": "https://www.tsinghua.edu.cn/info/1661/56243.htm",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "evidence_scope": "原碑文记载旋乾转坤，支持字形与语境，未使用录音判断读音。"
+        }
+      ],
+      "evidence_method": "结合大陆原文用例与字义读音作语境推断；非整词直接注音，不借用朙月值。",
+      "retained_records": [
+        {
+          "record_id": "wahoo_ice_common:463954",
+          "expected": {
+            "text": "旋乾转坤",
+            "code": "xuan qian zhuan kun",
+            "weight": "100"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrp-20261213-p1-ganbei",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:278050",
+      "input_line": 278050,
+      "expected": {
+        "text": "绣球乾贝",
+        "code": "xiu qiu qian bei",
+        "weight": "16"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 457622,
+      "operation": "replace_code",
+      "baseline": "simplified",
+      "scope": "菜名中的干贝食材义；仅修正乾的音节，原字形与权重保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI contextual evidence synthesis",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "北京师范大学出版科学研究院",
+          "url": "https://pub.bnu.edu.cn/jzyg1/97006520112a4331b58a53eac0367317.html",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "evidence_scope": "乾在干燥义读gan，乾坤义读qian；不直接给出三个目标词的完整拼音。"
+        },
+        {
+          "title": "Eight-treasure duck_Local Flavors",
+          "url": "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260522/856556bbb50a4f25bb5c6be935de932e.html",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "evidence_scope": "正文将干贝标注为gan bei并释为dried scallops；不是绣球乾贝整菜名注音。"
+        }
+      ],
+      "evidence_method": "结合大陆原文用例与字义读音作语境推断；非整词直接注音，不借用朙月值。",
+      "new_code": "xiu qiu gan bei"
+    },
+    {
+      "id": "local-p1-r12-simplified-175",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:98984",
+      "input_line": 98984,
+      "expected": {
+        "text": "爪哇尖鰕虎鱼",
+        "code": "zhua wa jian xia hu yu",
+        "weight": "100"
+      },
+      "upstream_path": "cn_dicts/ext.dict.yaml",
+      "upstream_line": 331433,
+      "operation": "exclude_from_modern_core",
+      "scope": "爪哇為Java地名，完整地名詞典明示zhao wa，魚名按此地名構成。相同詞形已有zhao正確記錄；將錯誤zhua記錄隔離，保留原正確記錄及其權重，不合併加權。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record evidence review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "漢典完整地名爪哇 zhǎo wā",
+          "url": "https://www.zdic.net/hans/%E7%88%AA%E5%93%87",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "title": "爪哇尖鰕虎鱼完整名稱及Stigmatogobius javanicus",
+          "url": "https://baike.baidu.com/item/%E7%88%AA%E5%93%87%E5%B0%96%E9%B0%95%E8%99%8E%E9%B1%BC",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "wahoo_ice_clover_extra:98117"
+      ]
+    },
+    {
+      "id": "local-p1-r12-simplified-176",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:98983",
+      "input_line": 98983,
+      "expected": {
+        "text": "爪哇点鰕虎鱼",
+        "code": "zhua wa dian xia hu yu",
+        "weight": "100"
+      },
+      "upstream_path": "cn_dicts/ext.dict.yaml",
+      "upstream_line": 331432,
+      "operation": "exclude_from_modern_core",
+      "scope": "爪哇為Java地名，完整地名詞典明示zhao wa，魚名按此地名構成。相同詞形已有zhao正確記錄；將錯誤zhua記錄隔離，保留原正確記錄及其權重，不合併加權。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record evidence review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "漢典完整地名爪哇 zhǎo wā",
+          "url": "https://www.zdic.net/hans/%E7%88%AA%E5%93%87",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "wahoo_ice_clover_extra:98116"
+      ]
+    },
+    {
+      "id": "local-p1-r12-simplified-194",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:75086",
+      "input_line": 75086,
+      "expected": {
+        "text": "粘皮鲻鰕虎鱼",
+        "code": "zhan pi zi xia hu yu",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 518101,
+      "operation": "replace_code",
+      "scope": "物種名粘皮鲻鰕虎鱼在FishBase明列Nian pi zi xia hu yu；粘皮為黏性皮膚的形態構件，與字典nián義相符，非黏貼動作zhān。只改此記錄首音。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record evidence review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "漢典粘nián黏性形容詞與zhān黏附動詞區別",
+          "url": "https://www.zdic.net/hans/%E7%B2%98",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "title": "粘皮鲻鰕虎鱼精確同義詞名稱",
+          "url": "https://baike.baidu.com/item/%E7%B2%98%E7%9A%AE%E9%B2%BB%E9%B0%95%E8%99%8E%E9%B1%BC",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ],
+      "new_code": "nian pi zi xia hu yu"
+    },
+    {
+      "id": "local-p1-r53-simplified-74",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:21045",
+      "input_line": 21045,
+      "expected": {
+        "text": "好将沈醉酬佳节",
+        "code": "hao jiang shen zui chou jia jie",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 158217,
+      "operation": "replace_code",
+      "new_code": "hao jiang chen zui chou jia jie",
+      "scope": "蘇軾少年遊端午贈黃守徐君猷原文好將沈醉酬佳節，下接十分酒、十分歌，沈醉明指飲酒沉醉，非沈姓。教育部沈chen同沉、shen姓氏，醉飲酒義；漢典沈醉頁含shen/chen衝突，不採其錯置的姓氏音。只把原shen改chen，原沈字及其餘原碼權重保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected source page",
+          "url": "https://zh.wikisource.org/wiki/%E5%B0%91%E5%B9%B4%E9%81%8A%EF%BC%88%E7%AB%AF%E5%8D%88%E8%B4%88%E9%BB%83%E5%AE%88%E5%BE%90%E5%90%9B%E7%8C%B7%EF%BC%89",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "source": "inspected source page",
+          "url": "https://zdic.net/hant/%E6%B2%88%E9%86%89",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-p1-r76-simplified-7",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:11741",
+      "input_line": 11741,
+      "expected": {
+        "text": "东大西洋莱苏尔鰕",
+        "code": "dong da xi yang lai su er xia",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 94714,
+      "operation": "quarantine_confirmed_malformed",
+      "verified_reference_form": "东大西洋莱苏尔鰕虎鱼",
+      "scope": "原詞為完整魚名的前8字，切斷鰕虎魚類名，缺虎鱼；FishBase同前綴完整名稱與拼音相符。 2013年魚名列表同樣將多個長名截為8字，作傳播鏈旁證；錯誤判定以完整名稱對照為主，非以查無結果判錯。 僅在本地試驗隔離原記錄，不自動補字，不新增名稱，不變權重。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record full-name comparison",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "FishBase pinned common-name records",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "source_lock": {
+            "id": "FishBase-26.06-comnames",
+            "sha256": "58039940493ffa8eb9865a56ba74a40dfcacc2cf81ec1e4f952958607a7e02bd",
+            "url": "https://s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop/cboettig/fishbase/fb/v26.06/parquet/comnames.parquet"
+          }
+        },
+        {
+          "source": "inspected exact form context",
+          "url": "https://blog.sina.com.cn/s/blog_4a46ace70101cmxg.html",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-p1-r76-simplified-214",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:14772",
+      "input_line": 14772,
+      "expected": {
+        "text": "菲律宾海氏小带鰕",
+        "code": "fei lv bin hai shi xiao dai xia",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 115681,
+      "operation": "quarantine_confirmed_malformed",
+      "verified_reference_form": "菲律宾海氏小带鰕虎",
+      "scope": "原詞為完整魚名的前8字，切斷小帶鰕虎類名，缺虎；FishBase精確完整名稱及拼音佐證。 2013年魚名列表同樣將多個長名截為8字，作傳播鏈旁證；錯誤判定以完整名稱對照為主，非以查無結果判錯。 僅在本地試驗隔離原記錄，不自動補字，不新增名稱，不變權重。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record full-name comparison",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "FishBase pinned common-name records",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "source_lock": {
+            "id": "FishBase-26.06-comnames",
+            "sha256": "58039940493ffa8eb9865a56ba74a40dfcacc2cf81ec1e4f952958607a7e02bd",
+            "url": "https://s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop/cboettig/fishbase/fb/v26.06/parquet/comnames.parquet"
+          }
+        },
+        {
+          "source": "inspected exact form context",
+          "url": "https://blog.sina.com.cn/s/blog_4a46ace70101cmxg.html",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-p1-r76-simplified-249",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:37548",
+      "input_line": 37548,
+      "expected": {
+        "text": "马尔马拉湖奈波鰕",
+        "code": "ma er ma la hu nai bo xia",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 262337,
+      "operation": "quarantine_confirmed_malformed",
+      "verified_reference_form": "马尔马拉湖奈波鰕虎鱼",
+      "scope": "原詞為完整魚名的前8字，切斷奈波鰕虎魚類名，缺虎鱼。FishBase完整中文形可證截尾；其轉寫po與波bo不合，故不採整行轉寫作正確讀音，也不匯入新詞。 2013年魚名列表同樣將多個長名截為8字，作傳播鏈旁證；錯誤判定以完整名稱對照為主，非以查無結果判錯。 僅在本地試驗隔離原記錄，不自動補字，不新增名稱，不變權重。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record full-name comparison",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "FishBase pinned common-name records",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "source_lock": {
+            "id": "FishBase-26.06-comnames",
+            "sha256": "58039940493ffa8eb9865a56ba74a40dfcacc2cf81ec1e4f952958607a7e02bd",
+            "url": "https://s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop/cboettig/fishbase/fb/v26.06/parquet/comnames.parquet"
+          }
+        },
+        {
+          "source": "inspected exact form context",
+          "url": "https://blog.sina.com.cn/s/blog_4a46ace70101cmxg.html",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-p1-r76-simplified-128",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:22326",
+      "input_line": 22326,
+      "expected": {
+        "text": "恒春吻鰕虎鱼鱼",
+        "code": "heng chun wen xia hu yu yu",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 164824,
+      "operation": "quarantine_confirmed_malformed",
+      "verified_reference_form": "恒春吻鰕虎鱼",
+      "scope": "原詞尾部重複鱼；FishBase同一物種27218雖也誤載魚魚，但轉寫只有一個yu，並另有恒春吻鰕虎；簡體物種條目明列恒春吻鰕虎鱼及同學名。不能因資料庫也有錯字而認可雙魚。 僅在本地試驗隔離原記錄，不自動補字，不新增名稱，不變權重。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record full-name comparison",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "FishBase pinned common-name records",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "source_lock": {
+            "id": "FishBase-26.06-comnames",
+            "sha256": "58039940493ffa8eb9865a56ba74a40dfcacc2cf81ec1e4f952958607a7e02bd",
+            "url": "https://s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop/cboettig/fishbase/fb/v26.06/parquet/comnames.parquet"
+          }
+        },
+        {
+          "source": "inspected exact form context",
+          "url": "https://baike.baidu.com/item/%E6%81%92%E6%98%A5%E5%90%BB%E9%B0%95%E8%99%8E%E9%B1%BC/15664687",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1-20261213-guo-zi-qian-round137",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:86142",
+      "input_line": 86142,
+      "upstream_path": "cn_dicts/ext.dict.yaml",
+      "upstream_line": 95969,
+      "expected": {
+        "text": "郭子干",
+        "code": "guo zi gan",
+        "weight": "100"
+      },
+      "operation": "replace_code",
+      "new_code": "guo zi qian",
+      "scope": "已核实《全民最大党》演员郭子干姓名用例；仅此精确来源记录",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-context review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact source context",
+          "url": "https://www.chinanews.com.cn/tw/kong/news/2008/10-22/1421435.shtml",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "source": "inspected exact source context",
+          "url": "https://www.iq.com/actor-info/%E9%83%AD%E5%AD%90%E4%B9%BE-guo-zi-qian-214941105?lang=zh_cn",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "source": "inspected exact source context",
+          "url": "https://news.pts.org.tw/article/331942",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1-20261213-gan-gou-zhi-da-wen-round271",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:44996",
+      "input_line": 44996,
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 310417,
+      "expected": {
+        "text": "乾沟栉大蚊",
+        "code": "qian gou zhi da wen",
+        "weight": "1"
+      },
+      "operation": "replace_code",
+      "new_code": "gan gou zhi da wen",
+      "scope": "仅此雾凇简体来源精确记录；词形乾沟栉大蚊、权重1及来源不变。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "explicit user confirmation",
+        "date": "2026-12-13",
+        "user_confirmed_scope": true
+      },
+      "evidence": [
+        {
+          "source": "explicit user confirmation in current chat",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "scope": "用户确认，仅用于此基线精确记录的项目审校；非独立辞书核验。",
+          "quote": "乾沟栉大蚊 gan gou zhi da wen",
+          "date": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

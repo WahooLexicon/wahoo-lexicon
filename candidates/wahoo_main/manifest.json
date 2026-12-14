@@ -1,0 +1,181 @@
+{
+  "package": "wahoo_main",
+  "version": "2026.12.14",
+  "status": "working_copy_not_loaded",
+  "baseline": "simplified",
+  "parent_package": "wahoo_ice_batch4",
+  "dictionary_data_sources": [
+    "iDvel/rime-ice"
+  ],
+  "comparison_only_sources": [
+    "rime/rime-luna-pinyin",
+    "rime/rime-essay"
+  ],
+  "inherited_comparison_only_sources": [
+    "amzxyz/rime-wanxiang",
+    "gaboolic/rime-frost",
+    "fkxxyz/rime-cloverpinyin"
+  ],
+  "initialization": "Exact fourth-batch payload copy with independent dictionary name; subsequent edits belong to this package.",
+  "parent_snapshot_lock_sha256": "7376a0465b749fba10fc5c3c4acc80402133adffafa754cda6f8986dee78ab9b",
+  "artifacts": {
+    "LICENSE": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    "metadata/batch4-manifest.json": {
+      "sha256": "8d634c662ddbd1ef78dbad5ea9e31ed03e2b16d9d03f4d81ab72f4f6ca30711f",
+      "bytes": 2062
+    },
+    "metadata/batch4-NOTICE.md": {
+      "sha256": "3722dc4894264626356f6364d91c9d35d65b2f7c8d4f52b18baeb64f0a2b2e57",
+      "bytes": 1788
+    },
+    "metadata/batch5-admission/manifest.json": {
+      "sha256": "7b69cd3e175e382ca4a6251ebf078521ee1d5e0da7d81a90e2ce40999a188cbe",
+      "bytes": 2067
+    },
+    "metadata/batch5-admission/NOTICE.md": {
+      "sha256": "3be819ccd6ef9db226866e6135bd13ceaffdd38ba516a30ed1abe712d851f138",
+      "bytes": 1671
+    },
+    "metadata/batch5-admission/source.lock.json": {
+      "sha256": "fa7828fac3d67b0ac34dfecee27e837a88957a14d5058e7c1b1022d39aa1a4f0",
+      "bytes": 1458
+    },
+    "metadata/batch5-admission/sources-batch5.lock.json": {
+      "sha256": "8f340b46b52b8e3763162d92afdbf726076d62fb4a982167acb33fdd33a9dd40",
+      "bytes": 2516
+    },
+    "metadata/batches23-admission/reviewed-exclusions.json": {
+      "sha256": "cb1d24475defdb5dcad39a108d496152de4a4a193b93207a4aa5f4a0ebe0a2b9",
+      "bytes": 2718
+    },
+    "metadata/batches23-admission/reviewed-overrides.json": {
+      "sha256": "77742baaa291beda4d473302cdb9172ddfeffd2696dc67e58c5b9b34c30706d9",
+      "bytes": 30381
+    },
+    "metadata/batches23-admission/source.lock.json": {
+      "sha256": "c393615d948b59ea51d9776a234f55f661f178f6d36c9f7c245597e78f2babf5",
+      "bytes": 3024
+    },
+    "metadata/batches23-admission/wahoo_ice_clover_extra/LICENSE": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    "metadata/batches23-admission/wahoo_ice_clover_extra/manifest.json": {
+      "sha256": "c942ac9daf98c0640d3e3eceb2ab6eff161631d8ecd6fae4dd110c805725dc1a",
+      "bytes": 12514
+    },
+    "metadata/batches23-admission/wahoo_ice_clover_extra/NOTICE.md": {
+      "sha256": "60d7c58d9a13ecc1be1fb637b007c2b7ac4d590b0b94cd50f987b79f2fed8c52",
+      "bytes": 2058
+    },
+    "metadata/batches23-admission/wahoo_ice_clover_extra/upstream_base.dict_header.txt": {
+      "sha256": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+      "bytes": 151305
+    },
+    "metadata/batches23-admission/wahoo_ice_clover_extra/upstream_ext.dict_header.txt": {
+      "sha256": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+      "bytes": 412
+    },
+    "metadata/batches23-admission/wahoo_ice_frost_extra/LICENSE": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    "metadata/batches23-admission/wahoo_ice_frost_extra/manifest.json": {
+      "sha256": "5589b63e21eca5bbd2fa9fe5d0a5083ea2fcfa7619213d060e3e3a0731813375",
+      "bytes": 4947
+    },
+    "metadata/batches23-admission/wahoo_ice_frost_extra/NOTICE.md": {
+      "sha256": "a0cbb174b178403802df4e05c1fda3378087ac4e7290fe46925a9e5745b4f5c0",
+      "bytes": 1691
+    },
+    "metadata/batches23-admission/wahoo_ice_frost_extra/upstream_base.dict_header.txt": {
+      "sha256": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+      "bytes": 151305
+    },
+    "metadata/batches23-admission/wahoo_ice_frost_extra/upstream_ext.dict_header.txt": {
+      "sha256": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+      "bytes": 412
+    },
+    "NOTICE.md": {
+      "sha256": "96b4706cd57e1efca521a146e0e3cb3a78e9ac47518e4cf36f642c57e5d4dc66",
+      "bytes": 3997
+    },
+    "parent-snapshot.lock.json": {
+      "sha256": "7376a0465b749fba10fc5c3c4acc80402133adffafa754cda6f8986dee78ab9b",
+      "bytes": 1418
+    },
+    "sources-batch4.lock.json": {
+      "sha256": "97e021ebc33d3dd86c8db60be60e7500f1451ea6b7052c6206e85ba0d4262f87",
+      "bytes": 3062
+    },
+    "sources.lock.json": {
+      "sha256": "956516af376758f9982cdb36e894f9fd8bf116eea5620731e6d4ffcc82bd4795",
+      "bytes": 1110
+    },
+    "upstream_base.dict_header.txt": {
+      "sha256": "e9be25721ebe4d669a9a5cbfeb441918163aba0016cecedf3b4e9438784fb348",
+      "bytes": 151305
+    },
+    "upstream_ext.dict_header.txt": {
+      "sha256": "0da1e647637901f9e25e6bce6c22e8067e0a3318fbe9539d5ab1bb66b6aaae57",
+      "bytes": 412
+    },
+    "wahoo_main.dict.yaml": {
+      "sha256": "5bd26d382411cc7eb12d2c325af7d277eb97064a9df906717ac1f03a06da4d39",
+      "bytes": 18206288
+    },
+    "metadata/batch6-admission/LICENSE": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    "metadata/batch6-admission/manifest.json": {
+      "sha256": "e240f955c4d2991031ccd8b51092fbdcc62c7bfdbfedca5150352bb507bb9ee3",
+      "bytes": 5270
+    },
+    "metadata/batch6-admission/NOTICE.md": {
+      "sha256": "c66c4272791ab3f04c3ffcc8fed18034a23a94c0e9c018a4d964a92449567c13",
+      "bytes": 2611
+    },
+    "metadata/batch6-admission/source.lock.json": {
+      "sha256": "17ea49ff9b0abe349aa927772b26f93243e07a0fe8666a9c570686316cb26b3f",
+      "bytes": 3429
+    },
+    "metadata/batch6-admission/sources-batch6.lock.json": {
+      "sha256": "3ae113ad34ef3bf4b1bd8e07c5328f99b0822eddcc752dcf9a23eed295a9e379",
+      "bytes": 6878
+    },
+    "metadata/ice-readings-admission/source.lock.json": {
+      "sha256": "8737dc3400cbc89a81b6320417f5857fb155ebd7f540068aa057cc069a4b76a5",
+      "bytes": 1778
+    },
+    "changes.json.gz": {
+      "sha256": "0b55abd2ef5fb641868666c7772cc5aaff55d93d40ba857631b2e8fdef3da074",
+      "bytes": 12819186
+    },
+    "provenance.tsv.gz": {
+      "sha256": "d58ccf13e80d98ff18176a9fa91a3487e88f71421c53e1db4afb916af5e075ee",
+      "bytes": 19829832
+    }
+  },
+  "admission_sources": [
+    "wahoo_ice_batch4",
+    "wahoo_ice_batch5",
+    "wahoo_ice_frost_extra",
+    "wahoo_ice_clover_extra",
+    "wahoo_ice_batch6",
+    "rime_ice_original_readings"
+  ],
+  "uncompressed": {
+    "changes.json": {
+      "sha256": "d54276ce79090925aac22e4126c230a0b5383b176a872b706cb3acbfa516b6c1",
+      "bytes": 267238873
+    },
+    "provenance.tsv": {
+      "sha256": "e6804aca38de4467ead553c071670708fa428fbe466b960d79fd0cc0097f0743",
+      "bytes": 123901501
+    }
+  }
+}
