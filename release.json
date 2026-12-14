@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "channel": "release",
+  "date": "2026-12-14",
+  "inputs": {
+    "quality/wahoo-user-exclusions-v1.json": "2a07466de88dda3eccc06fc48e2212f652dbf4d9cce3ceac1cda5b616db66319",
+    "sources.lock.json": "956516af376758f9982cdb36e894f9fd8bf116eea5620731e6d4ffcc82bd4795",
+    "quality/wahoo-release-overrides-v0.2.0.json": "1e195cf1f8b7d316806b7ff749e33196da6ce28ce751585acb500000991b8453"
+  },
+  "dictionary_payload_sha256": {
+    "luna": "d236cff5d44d3ef638c2c3656d421c2e7db8b90aad17cbf170a35bb2c2f342f9",
+    "wahoo_ice_common": "08af5c617026812f672a5a1940055bef2000ab00c691cea4b2a2521c68d5be8c",
+    "wahoo_ice_frost_extra": "5d7aa830363dc19150457a1e15fd03782d5c03f38b1ec34e589b07d7265b5ad0",
+    "wahoo_ice_clover_extra": "f7e51db8d654408d5f7c534c75620180b3e77c4536eb98752f2c01a02206a248"
+  },
+  "baseline_policy": {
+    "traditional": "luna",
+    "simplified": "ice",
+    "cross_baseline_replacement": false,
+    "comparison_use": "review_only",
+    "automatic_script_conversion": false,
+    "cross_baseline_weight_merge": false
+  }
+}

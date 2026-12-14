@@ -38,3 +38,8 @@ candidates/wahoo_ice_frost_extra中的词典记录及逐条来源仅来自固定
 ## 第三批雾凇候选数据
 
 candidates/wahoo_ice_clover_extra中的词典记录及逐条来源仅来自固定版本雾凇base/ext，沿用GPL-3.0-only声明并随附许可全文及完整上游词典头部。四叶草1.1.4全部默认词典仅提供文本存在性比较，前两批候选提供排除文本键；均不提供本批词典字段。固定输入、发布归档和排除版本见analysis/ice-clover.lock.json；修改说明见[第三批NOTICE](candidates/wahoo_ice_clover_extra/NOTICE.md)。本包未合入正式dist。
+
+
+## v0.2.0 版本包
+
+两个版本包分别输出朙月繁体与雾凇简体。精确修改、隔离与用户不收录操作由quality/wahoo-release-overrides-v0.2.0.json及quality/wahoo-user-exclusions-v1.json定义；权重不变。发布词典仅调整版本及名称头部，并随附逐条来源映射、原作者声明及许可全文。旧dist及原始候选文件保留；版本构建不加入可选补充草案、不进行繁简转换或跨体系合并。

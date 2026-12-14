@@ -38,3 +38,7 @@ python tools/build.py --check
 按NFC＋OpenCC 1.4.2 t2s文本键排除前两批所有已有键，保留剩余雾凇原始记录。前两批词典和朙月基线均验证哈希，修改排除输入后必须显式审核并更新锁。来源表comparison_scope取base_phrase或additional_default_only；同时匹配两组时标为base_phrase。
 
 缺少四叶草缓存时，`--fetch`下载锁定发布归档，核验归档、默认入口及各词典哈希，仅读取指定文件。已有缓存校验失败时不会覆盖。输出为candidates/wahoo_ice_clover_extra中的词典、逐条来源、许可和构建清单；`--check`重建比较全部产物。统计只在本地reports/生成，不提交GitHub，CI不依赖报告。
+
+## 候选质量扫描
+
+安装分析依赖并缓存锁定雾凇base/ext后，运行`python tools/scan_quality.py`检查朙月及三批候选。工具逐条验证雾凇原始字段与来源行号，生成P0/P1/P2复核队列及未标记组的分层样本；全部输出只在本地reports/下。规则和数据结构见[质量扫描说明](../quality/README.md)。扫描不批准或删除词条，不调整权重，也不修改正式dist。

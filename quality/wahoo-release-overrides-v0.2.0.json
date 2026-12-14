@@ -1,0 +1,1941 @@
+{
+  "schema_version": 2,
+  "version": "0.2.0",
+  "purpose": "Exact source-record transformations for the independent traditional and simplified release dictionaries.",
+  "inputs": [
+    {
+      "package": "luna",
+      "source": "luna",
+      "dictionary": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "sha256": "a44e6061c776cdf5cd79be76613c7b3b6393c96d6897f4d03a6d247384a918b0",
+      "upstream": [
+        {
+          "id": "luna-pinyin",
+          "repository": "https://github.com/rime/rime-luna-pinyin",
+          "commit": "84685a7e7793e43278ca29368977b79d74d37a03",
+          "file": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+          "sha256": "a44e6061c776cdf5cd79be76613c7b3b6393c96d6897f4d03a6d247384a918b0",
+          "license": "LGPL-3.0 (upstream declaration; retain AUTHORS and original notices)",
+          "upstream_file_url": "https://github.com/rime/rime-luna-pinyin/blob/84685a7e7793e43278ca29368977b79d74d37a03/luna_pinyin.dict.yaml"
+        }
+      ],
+      "baseline": "traditional"
+    },
+    {
+      "package": "wahoo_ice_common",
+      "source": "ice",
+      "dictionary": "candidates/wahoo_ice_common/wahoo_ice_common.dict.yaml",
+      "sha256": "fba7d4fefdc7eefcb35943402cc2845a99ca461f528d2b2c665ed66f506e9c70",
+      "upstream": [
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/base.dict.yaml",
+          "cache_path": "ice/cn_dicts/base.dict.yaml",
+          "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+          "expected_records": 543424,
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+          "license_scope": "GPL-3.0-only; review underlying sources",
+          "role": "dictionary_data"
+        },
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/ext.dict.yaml",
+          "cache_path": "ice/cn_dicts/ext.dict.yaml",
+          "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+          "expected_records": 339221,
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+          "license_scope": "GPL-3.0-only; review underlying sources",
+          "role": "dictionary_data"
+        }
+      ],
+      "provenance": "candidates/wahoo_ice_common/wahoo_ice_common.provenance.tsv",
+      "provenance_sha256": "bd93365d38a855ea2c15dd548d0435588bdd2fc99cb21e00c816b636f788fdab",
+      "manifest_sha256": "7b0030320527e7b9db8d3ee7e61528ca0651f8efab717183a5e55e2c86bf01b3",
+      "manifest": "candidates/wahoo_ice_common/manifest.json",
+      "baseline": "simplified"
+    },
+    {
+      "package": "wahoo_ice_frost_extra",
+      "source": "ice",
+      "dictionary": "candidates/wahoo_ice_frost_extra/wahoo_ice_frost_extra.dict.yaml",
+      "sha256": "27f0ea3e182e792bda50166e37d7b30df13fd086ec2fa5c70dd90f0e78d3c325",
+      "upstream": [
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/base.dict.yaml",
+          "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+          "expected_records": 543424,
+          "cache_path": "ice/cn_dicts/base.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        },
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/ext.dict.yaml",
+          "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+          "expected_records": 339221,
+          "cache_path": "ice/cn_dicts/ext.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        }
+      ],
+      "provenance": "candidates/wahoo_ice_frost_extra/wahoo_ice_frost_extra.provenance.tsv",
+      "provenance_sha256": "55cd2aa28cac2e9ec452e1e3ad03a2ed1a0c85c26938749ce2511fdbc2a63139",
+      "manifest_sha256": "5589b63e21eca5bbd2fa9fe5d0a5083ea2fcfa7619213d060e3e3a0731813375",
+      "manifest": "candidates/wahoo_ice_frost_extra/manifest.json",
+      "baseline": "simplified"
+    },
+    {
+      "package": "wahoo_ice_clover_extra",
+      "source": "ice",
+      "dictionary": "candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.dict.yaml",
+      "sha256": "5005017fbb74e1415a691427678a0fba42f19975f969b036114b8419a567e865",
+      "upstream": [
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/base.dict.yaml",
+          "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+          "expected_records": 543424,
+          "cache_path": "ice/cn_dicts/base.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        },
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/ext.dict.yaml",
+          "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+          "expected_records": 339221,
+          "cache_path": "ice/cn_dicts/ext.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        }
+      ],
+      "provenance": "candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.provenance.tsv",
+      "provenance_sha256": "77a45efb46f6588cdf6bef421238e4b3c120ee0cb7e0ceeb9d293687992e1b43",
+      "manifest_sha256": "c942ac9daf98c0640d3e3eceb2ab6eff161631d8ecd6fae4dd110c805725dc1a",
+      "manifest": "candidates/wahoo_ice_clover_extra/manifest.json",
+      "baseline": "simplified"
+    }
+  ],
+  "changes": [
+    {
+      "id": "wrp-20261213-056",
+      "package": "luna",
+      "record_id": "luna:53385",
+      "input_line": 53385,
+      "expected": {
+        "text": "埋怨",
+        "code": "mai yuan",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 53385,
+      "operation": "exclude_from_modern_core",
+      "scope": "现代通用埋怨；不否定所有历史方言用法",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "教育部重編國語辭典：埋怨",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=29664",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "title": "教育部：国际中文教育中文水平等级标准（2021发布文件）",
+          "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/W020210329527301787356.pdf",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:53386"
+      ],
+      "baseline": "traditional"
+    },
+    {
+      "id": "wrp-20261213-066",
+      "package": "luna",
+      "record_id": "luna:60055",
+      "input_line": 60055,
+      "expected": {
+        "text": "活着",
+        "code": "huo zhao",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 60055,
+      "operation": "route_to_extension_pending",
+      "scope": "基础库存活义仅huo zhe；妙着/策略义扩展待审",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": true
+      },
+      "evidence": [
+        {
+          "title": "教育部重編國語辭典：活著",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=84149",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:60056"
+      ],
+      "baseline": "traditional"
+    },
+    {
+      "id": "wrp-20261213-113",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:219248",
+      "input_line": 219248,
+      "expected": {
+        "text": "是造物者之无尽藏也",
+        "code": "shi zao wu zhe zhi wu jin cang ye",
+        "weight": "20"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 361939,
+      "operation": "replace_code",
+      "scope": "《赤壁赋》无尽藏语境",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "湘潭大学《基础写作》课程网站：赤壁赋",
+          "url": "https://wxyxz.xtu.edu.cn/info/1011/1058.htm",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ],
+      "new_code": "shi zao wu zhe zhi wu jin zang ye",
+      "baseline": "simplified"
+    },
+    {
+      "id": "wrp-20261213-116",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:179192",
+      "input_line": 179192,
+      "expected": {
+        "text": "沛公之参乘樊哙者也",
+        "code": "pei gong zhi can cheng fan kuai zhe ye",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 297839,
+      "operation": "replace_code",
+      "scope": "《鸿门宴》参乘语境",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "教育部重編國語辭典：驂乘",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=141744",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "title": "安徽师范大学《学语文》：文言文教学中的文字问题",
+          "url": "https://wxy.ahnu.edu.cn/__local/A/E6/44/B52D105D8C10DFD1495A24BE016_49EC37C6_D27D6.pdf",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ],
+      "new_code": "pei gong zhi can sheng fan kuai zhe ye",
+      "baseline": "simplified"
+    },
+    {
+      "id": "wrp-20261213-p1-qianan",
+      "package": "wahoo_ice_frost_extra",
+      "record_id": "wahoo_ice_frost_extra:94621",
+      "input_line": 94621,
+      "expected": {
+        "text": "干安县",
+        "code": "gan an xian",
+        "weight": "100"
+      },
+      "upstream_path": "cn_dicts/ext.dict.yaml",
+      "upstream_line": 81274,
+      "operation": "quarantine_suspect_form",
+      "baseline": "simplified",
+      "scope": "已确认错误：干安县 gan an xian；现代吉林县名在基础试验中保留乾安县 qian an xian。错误记录仅作溯源，不视作异读或待定别形。",
+      "retained_records": [
+        {
+          "record_id": "wahoo_ice_frost_extra:38723",
+          "expected": {
+            "text": "乾安县",
+            "code": "qian an xian",
+            "weight": "89"
+          }
+        }
+      ],
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI primary-source review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": true,
+        "finding": "confirmed_error",
+        "user_confirmation": "用户明确确认：`干安县 gan an xian` 也是错的。"
+      },
+      "evidence": [
+        {
+          "title": "乾安地名探源与研究",
+          "url": "https://dfz.jl.gov.cn/zsjl/201611/t20161103_5216546.html",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "title": "吉林统计年鉴：全省常住人口（2024年末）",
+          "url": "https://tjj.jl.gov.cn/tjsj/tjnj/2025/html/20-4.html",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "title": "Jilin fever clinics treating the NCP",
+          "url": "https://www.gojilin.gov.cn/2020/02/18/c_5649_2.htm",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wrp-20261213-p1-xuankun",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:463904",
+      "input_line": 463904,
+      "expected": {
+        "text": "旋干转坤",
+        "code": "xuan gan zhuan kun",
+        "weight": "100"
+      },
+      "upstream_path": "cn_dicts/ext.dict.yaml",
+      "upstream_line": 280866,
+      "operation": "quarantine_suspect_form",
+      "baseline": "simplified",
+      "scope": "已确认错误：旋干转坤 xuan gan zhuan kun；基础试验仅保留旋乾转坤 xuan qian zhuan kun。原错误记录仅作溯源，不视作异读。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI contextual evidence synthesis",
+        "date": "2026-12-13",
+        "user_confirmed_scope": true,
+        "finding": "confirmed_error",
+        "user_confirmation": "用户明确确认旋干转坤 xuan gan zhuan kun是错的。"
+      },
+      "evidence": [
+        {
+          "title": "北京师范大学出版科学研究院",
+          "url": "https://pub.bnu.edu.cn/jzyg1/97006520112a4331b58a53eac0367317.html",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "evidence_scope": "乾在干燥义读gan，乾坤义读qian；不直接给出三个目标词的完整拼音。"
+        },
+        {
+          "title": "英语典故词典",
+          "url": "https://www.cp.com.cn/book/7-100-02788-8_02.html",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "evidence_scope": "出版社前言使用旋乾转坤并连用回天撼地，支持字形与词义，未标整词拼音。"
+        },
+        {
+          "title": "冯友兰先生与西南联大纪念碑-清华大学",
+          "url": "https://www.tsinghua.edu.cn/info/1661/56243.htm",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "evidence_scope": "原碑文记载旋乾转坤，支持字形与语境，未使用录音判断读音。"
+        }
+      ],
+      "evidence_method": "结合大陆原文用例与字义读音作语境推断；非整词直接注音，不借用朙月值。",
+      "retained_records": [
+        {
+          "record_id": "wahoo_ice_common:463954",
+          "expected": {
+            "text": "旋乾转坤",
+            "code": "xuan qian zhuan kun",
+            "weight": "100"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrp-20261213-p1-ganbei",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:278050",
+      "input_line": 278050,
+      "expected": {
+        "text": "绣球乾贝",
+        "code": "xiu qiu qian bei",
+        "weight": "16"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 457622,
+      "operation": "replace_code",
+      "baseline": "simplified",
+      "scope": "菜名中的干贝食材义；仅修正乾的音节，原字形与权重保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI contextual evidence synthesis",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "北京师范大学出版科学研究院",
+          "url": "https://pub.bnu.edu.cn/jzyg1/97006520112a4331b58a53eac0367317.html",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "evidence_scope": "乾在干燥义读gan，乾坤义读qian；不直接给出三个目标词的完整拼音。"
+        },
+        {
+          "title": "Eight-treasure duck_Local Flavors",
+          "url": "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260522/856556bbb50a4f25bb5c6be935de932e.html",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "evidence_scope": "正文将干贝标注为gan bei并释为dried scallops；不是绣球乾贝整菜名注音。"
+        }
+      ],
+      "evidence_method": "结合大陆原文用例与字义读音作语境推断；非整词直接注音，不借用朙月值。",
+      "new_code": "xiu qiu gan bei"
+    },
+    {
+      "id": "local-p1-r12-traditional-117",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:48603",
+      "input_line": 48603,
+      "expected": {
+        "text": "𫐓",
+        "code": "bu",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 48603,
+      "operation": "replace_code",
+      "scope": "𫐓 U+2B413的通用規範漢字字典及現代漢語詞典索引均為róu，漢典字頭及輪輞義交叉支持；原bu無對應義項。只修本條碼，不把字形改為輮。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record evidence review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "漢典精確U+2B413字頭 róu 與車輪義",
+          "url": "https://www.zdic.net/hans/%F0%AB%90%93",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "new_code": "rou"
+    },
+    {
+      "id": "local-p1-r12-simplified-175",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:98984",
+      "input_line": 98984,
+      "expected": {
+        "text": "爪哇尖鰕虎鱼",
+        "code": "zhua wa jian xia hu yu",
+        "weight": "100"
+      },
+      "upstream_path": "cn_dicts/ext.dict.yaml",
+      "upstream_line": 331433,
+      "operation": "exclude_from_modern_core",
+      "scope": "爪哇為Java地名，完整地名詞典明示zhao wa，魚名按此地名構成。相同詞形已有zhao正確記錄；將錯誤zhua記錄隔離，保留原正確記錄及其權重，不合併加權。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record evidence review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "漢典完整地名爪哇 zhǎo wā",
+          "url": "https://www.zdic.net/hans/%E7%88%AA%E5%93%87",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "title": "爪哇尖鰕虎鱼完整名稱及Stigmatogobius javanicus",
+          "url": "https://baike.baidu.com/item/%E7%88%AA%E5%93%87%E5%B0%96%E9%B0%95%E8%99%8E%E9%B1%BC",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "wahoo_ice_clover_extra:98117"
+      ]
+    },
+    {
+      "id": "local-p1-r12-simplified-176",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:98983",
+      "input_line": 98983,
+      "expected": {
+        "text": "爪哇点鰕虎鱼",
+        "code": "zhua wa dian xia hu yu",
+        "weight": "100"
+      },
+      "upstream_path": "cn_dicts/ext.dict.yaml",
+      "upstream_line": 331432,
+      "operation": "exclude_from_modern_core",
+      "scope": "爪哇為Java地名，完整地名詞典明示zhao wa，魚名按此地名構成。相同詞形已有zhao正確記錄；將錯誤zhua記錄隔離，保留原正確記錄及其權重，不合併加權。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record evidence review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "漢典完整地名爪哇 zhǎo wā",
+          "url": "https://www.zdic.net/hans/%E7%88%AA%E5%93%87",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "wahoo_ice_clover_extra:98116"
+      ]
+    },
+    {
+      "id": "local-p1-r12-simplified-194",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:75086",
+      "input_line": 75086,
+      "expected": {
+        "text": "粘皮鲻鰕虎鱼",
+        "code": "zhan pi zi xia hu yu",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 518101,
+      "operation": "replace_code",
+      "scope": "物種名粘皮鲻鰕虎鱼在FishBase明列Nian pi zi xia hu yu；粘皮為黏性皮膚的形態構件，與字典nián義相符，非黏貼動作zhān。只改此記錄首音。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record evidence review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "漢典粘nián黏性形容詞與zhān黏附動詞區別",
+          "url": "https://www.zdic.net/hans/%E7%B2%98",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "title": "粘皮鲻鰕虎鱼精確同義詞名稱",
+          "url": "https://baike.baidu.com/item/%E7%B2%98%E7%9A%AE%E9%B2%BB%E9%B0%95%E8%99%8E%E9%B1%BC",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ],
+      "new_code": "nian pi zi xia hu yu"
+    },
+    {
+      "id": "local-p1-r25-traditional-22-xiong",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:8455",
+      "input_line": 8455,
+      "expected": {
+        "text": "勳",
+        "code": "xiong",
+        "weight": "0%"
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 8455,
+      "operation": "exclude_from_modern_core",
+      "scope": "勳的功勞、率領、古州名與姓氏義均標xun，教育部精確字頭明示勛異體，勛xun；CNS與CC-CEDICT同為xun。將誤碼xiong精確記錄隔離，原有勳xun及勛/勋各自保留，不移植權重。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record evidence review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "漢典精確字頭",
+          "url": "https://www.zdic.net/hans/勳",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:8456"
+      ]
+    },
+    {
+      "id": "local-p1-r25-traditional-67-jun",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:19417",
+      "input_line": 19417,
+      "expected": {
+        "text": "璿",
+        "code": "jun",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 19417,
+      "operation": "exclude_from_modern_core",
+      "scope": "璿精確字頭教育部/CNS/CC-CEDICT均xuán、美玉義；漢典完整條亦xuán，古音另載葵/睿而非jun/xun。隔離原jun與xun記錄，保留原璿xuan和璇xuan，各自字形權重不變。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record evidence review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "漢典精確字頭",
+          "url": "https://www.zdic.net/hans/璿",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:19418"
+      ]
+    },
+    {
+      "id": "local-p1-r25-traditional-67-xun",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:19419",
+      "input_line": 19419,
+      "expected": {
+        "text": "璿",
+        "code": "xun",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 19419,
+      "operation": "exclude_from_modern_core",
+      "scope": "璿精確字頭教育部/CNS/CC-CEDICT均xuán、美玉義；漢典完整條亦xuán，古音另載葵/睿而非jun/xun。隔離原jun與xun記錄，保留原璿xuan和璇xuan，各自字形權重不變。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record evidence review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "漢典精確字頭",
+          "url": "https://www.zdic.net/hans/璿",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:19418"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-15-鳧-ji",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:31966",
+      "input_line": 31966,
+      "expected": {
+        "text": "鳧",
+        "code": "ji",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 31966,
+      "operation": "exclude_from_modern_core",
+      "scope": "鳧精確字頭教育部/CNS/漢典/Unihan字典定位一致fu；鳬的ji僅有鳬精確CNS記錄，不能移植至鳧。原鳧ji排除於本地核心，鳬ji原樣保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/鳧",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/search.jsp?QTP=0&WORD=%E9%B3%A7",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:31965"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-27-塤-sun",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:10316",
+      "input_line": 10316,
+      "expected": {
+        "text": "塤",
+        "code": "sun",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 10316,
+      "operation": "exclude_from_modern_core",
+      "scope": "教育部異體字字典塤正字明列xun/xuan，與CNS相符；漢典列xun與古反切不構成sun/yun。確認塤sun/yun不屬所核字頭讀音，保留塤xuan/xun及各自埙/壎原碼。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/塤",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=56170&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=56036&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:10317",
+        "luna:10318"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-27-塤-yun",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:10319",
+      "input_line": 10319,
+      "expected": {
+        "text": "塤",
+        "code": "yun",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 10319,
+      "operation": "exclude_from_modern_core",
+      "scope": "教育部異體字字典塤正字明列xun/xuan，與CNS相符；漢典列xun與古反切不構成sun/yun。確認塤sun/yun不屬所核字頭讀音，保留塤xuan/xun及各自埙/壎原碼。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/塤",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=56170&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=56036&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:10317",
+        "luna:10318"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-29-袷-he",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:25704",
+      "input_line": 25704,
+      "expected": {
+        "text": "袷",
+        "code": "he",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 25704,
+      "operation": "exclude_from_modern_core",
+      "scope": "袷精確字頭教育部jiá/jié分別為夾衣與交領；漢典另列qiā，Unihan亦jia/jie/qia。he非上述字頭讀音，不把字形右旁合的he套入；保留袷jia/jie、夹/夾jia。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/袷",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/search.jsp?QTP=0&WORD=%E8%A2%B7",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:25705",
+        "luna:25706"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-30-媯-wei",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:11063",
+      "input_line": 11063,
+      "expected": {
+        "text": "媯",
+        "code": "wei",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 11063,
+      "operation": "exclude_from_modern_core",
+      "scope": "媯精確字頭教育部及CNS為gui，地名姓氏同讀；嬀另有CNSwei精確字頭依據，不能以異體關係全部傳遞讀音。本地排除媯wei，嬀wei保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/媯",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/search.jsp?QTP=0&WORD=%E5%AA%AF",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:11062"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-31-娘-nia",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:10861",
+      "input_line": 10861,
+      "expected": {
+        "text": "娘",
+        "code": "nia",
+        "weight": "0%"
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 10861,
+      "operation": "exclude_from_modern_core",
+      "scope": "教育部異體字字典娘niang；孃rang/niang，對應少女、母親、煩擾等義。兩者nia均非該國語音；已另外核過Wiktionary的niâ為閩南語，不是漢語拼音nia。原niang各自保留，nia不進普通話核心。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/娘",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=A00927",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:10862"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-31-孃-nia",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:11247",
+      "input_line": 11247,
+      "expected": {
+        "text": "孃",
+        "code": "nia",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 11247,
+      "operation": "exclude_from_modern_core",
+      "scope": "教育部異體字字典娘niang；孃rang/niang，對應少女、母親、煩擾等義。兩者nia均非該國語音；已另外核過Wiktionary的niâ為閩南語，不是漢語拼音nia。原niang各自保留，nia不進普通話核心。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/孃",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=B00725",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=A00927-005",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:11248"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-37-弦-xuan",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:12477",
+      "input_line": 12477,
+      "expected": {
+        "text": "弦",
+        "code": "xuan",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 12477,
+      "operation": "exclude_from_modern_core",
+      "scope": "弦精確字頭教育部/CNS/Unihan為xian；絃xuàn為繩索及同絢文彩義，漢典完整條與Unihan漢語大字典定位一致。只排除弦xuan，保留絃xuan歷史義，不跨字形移植。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=13803&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:12476"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-45-麴-ju",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:32499",
+      "input_line": 32499,
+      "expected": {
+        "text": "麴",
+        "code": "ju",
+        "weight": "0%"
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 32499,
+      "operation": "exclude_from_modern_core",
+      "scope": "麴精確字頭教育部為qu（有聲調地域差但無調相同）；CNS與Unihan均qu。麯另有CNSju精確字頭，保留；麴古音音鞠不能代替現代精確字頭注音。僅排除麴ju。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/麴",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=53025&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:32500"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-48-板-pan",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:15264",
+      "input_line": 15264,
+      "expected": {
+        "text": "板",
+        "code": "pan",
+        "weight": "0%"
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 15264,
+      "operation": "exclude_from_modern_core",
+      "scope": "板正字及板作闆異體兩條教育部研訂均ban；闆pan有漢典明載門中視義，僅該形成立。排除板pan，保留板ban、闆ban/pan。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/板",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=48142&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=20800&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:15263"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-50-覈-jiao",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:25976",
+      "input_line": 25976,
+      "expected": {
+        "text": "覈",
+        "code": "jiao",
+        "weight": "0.08%"
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 25976,
+      "operation": "exclude_from_modern_core",
+      "scope": "覈國語字頭he，古書另記詰弔切音竅（qiao）而非jiao，不能按聲旁敫誤讀。排除覈jiao；核hu有Unihan通用規範漢字字典與現代漢語詞典精確定位保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/覈",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/search.jsp?QTP=0&WORD=%E8%A6%88",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:25975"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-53-污-yu",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:16765",
+      "input_line": 16765,
+      "expected": {
+        "text": "污",
+        "code": "yu",
+        "weight": "0%"
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 16765,
+      "operation": "exclude_from_modern_core",
+      "scope": "教育部污正字及異體研訂明列wu；汙另有wa/wu/yu完整不同義讀。漢典污下跳轉汙古書資料不構成污yu的獨立字頭證據。此處按兩個精確字頭各自可核讀音處置，污yu排除，汙yu保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/污",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=23343&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=61542&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:16764"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-64-溯-suo",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:17508",
+      "input_line": 17508,
+      "expected": {
+        "text": "溯",
+        "code": "suo",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 17508,
+      "operation": "exclude_from_modern_core",
+      "scope": "教育部溯正字精確列su/shuo，與Unihan漢語大字典一致；suo並非shuo的無調碼。遡suo另有CNS精確支持，不連帶修改。只排除溯suo。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/溯",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=61692&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=90244&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=24494&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:17506",
+        "luna:17507"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-76-葯-yue",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:24320",
+      "input_line": 24320,
+      "expected": {
+        "text": "葯",
+        "code": "yue",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 24320,
+      "operation": "exclude_from_modern_core",
+      "scope": "葯教育部正字/異體研訂均yao，藥正字yao且漢典古義另許shuo/lüe；兩者yue不等於yao或lüe。核過字頭及古音後排除yue；同音字提示、音約等古音不得直接轉作現代yue。原各自yao保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/葯",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=B03973",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?educode=A03590-006",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:24319"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-76-藥-yue",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:24789",
+      "input_line": 24789,
+      "expected": {
+        "text": "藥",
+        "code": "yue",
+        "weight": "0%"
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 24789,
+      "operation": "exclude_from_modern_core",
+      "scope": "葯教育部正字/異體研訂均yao，藥正字yao且漢典古義另許shuo/lüe；兩者yue不等於yao或lüe。核過字頭及古音後排除yue；同音字提示、音約等古音不得直接轉作現代yue。原各自yao保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/藥",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=39086&q=1",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:24788"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-78-蓴-zhuan",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:24481",
+      "input_line": 24481,
+      "expected": {
+        "text": "蓴",
+        "code": "zhuan",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 24481,
+      "operation": "exclude_from_modern_core",
+      "scope": "蓴國語字頭chun，漢典與Unihan另tuán；無zhuan。蒓zhuan在CNS另有精確字頭支持，故保留蒓zhuan，不套給蓴。排除蓴zhuan，原chun各自保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/蓴",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/search.jsp?QTP=0&WORD=%E8%93%B4",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:24480"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-79-醟-ying",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:28547",
+      "input_line": 28547,
+      "expected": {
+        "text": "醟",
+        "code": "ying",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 28547,
+      "operation": "exclude_from_modern_core",
+      "scope": "醟教育部/CNS/Unihan為yong酗酒義，古籍另于營切音榮（rong）及休正切，不是ying；蒏you另有精確CNS支持。排除醟ying，保留醟yong、蒏you。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/醟",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/search.jsp?QTP=0&WORD=%E9%86%9F",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:28548"
+      ]
+    },
+    {
+      "id": "local-p1-r41-traditional-85-贗-ying",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:27131",
+      "input_line": 27131,
+      "expected": {
+        "text": "贗",
+        "code": "ying",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 27131,
+      "operation": "exclude_from_modern_core",
+      "scope": "贗教育部/CNS為yan假偽義，Unihan亦yan；贋ying僅在贋精確CNS字頭成立，保留但不傳給贗。排除贗ying，其餘各自原碼原權重保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record dictionary review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://www.zdic.net/hans/贗",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected exact dictionary page",
+          "url": "https://dict.variants.moe.edu.tw/search.jsp?QTP=0&WORD=%E8%B4%97",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ],
+      "retained_record_ids": [
+        "luna:27130"
+      ]
+    },
+    {
+      "id": "local-p1-r53-traditional-105",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:3136",
+      "input_line": 3136,
+      "expected": {
+        "text": "䀹",
+        "code": "shan",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 3136,
+      "operation": "quarantine_suspect_form",
+      "retained_records": [
+        {
+          "record_id": "luna:32820",
+          "expected": {
+            "text": "鿃",
+            "code": "shan",
+            "weight": ""
+          }
+        }
+      ],
+      "scope": "Unicode N3196R2原始提案第3-4頁字典影印分目夾/目㚒，第9頁4039讀jie/zha/jia/she/ya、第10頁新9FC3讀SHAN3；UTC111正式批准拆分。原䀹shan屬拆分前混同遺留，現碼點不應承載shan。隔離精確luna:3136，保留同包原鿃shan luna:32820及𥅴jie，不把䀹直接換成任意jie。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "Unicode official N3196R2 disunification proposal with dictionary facsimiles",
+          "url": "https://www.unicode.org/L2/L2007/07010r-n3196r.pdf",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "inspected source page",
+          "url": "https://www.unicode.org/L2/L2007/07119.htm",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-p1-r53-simplified-74",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:21045",
+      "input_line": 21045,
+      "expected": {
+        "text": "好将沈醉酬佳节",
+        "code": "hao jiang shen zui chou jia jie",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 158217,
+      "operation": "replace_code",
+      "new_code": "hao jiang chen zui chou jia jie",
+      "scope": "蘇軾少年遊端午贈黃守徐君猷原文好將沈醉酬佳節，下接十分酒、十分歌，沈醉明指飲酒沉醉，非沈姓。教育部沈chen同沉、shen姓氏，醉飲酒義；漢典沈醉頁含shen/chen衝突，不採其錯置的姓氏音。只把原shen改chen，原沈字及其餘原碼權重保留。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected source page",
+          "url": "https://zh.wikisource.org/wiki/%E5%B0%91%E5%B9%B4%E9%81%8A%EF%BC%88%E7%AB%AF%E5%8D%88%E8%B4%88%E9%BB%83%E5%AE%88%E5%BE%90%E5%90%9B%E7%8C%B7%EF%BC%89",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "source": "inspected source page",
+          "url": "https://zdic.net/hant/%E6%B2%88%E9%86%89",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-p1-r67-traditional-115",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:48575",
+      "input_line": 48575,
+      "expected": {
+        "text": "𪡏",
+        "code": "zhan",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 48575,
+      "operation": "replace_code",
+      "new_code": "lian",
+      "scope": "漢語大字典原書第677頁明列𪡏為嗹類推簡化字，第718頁嗹lian列三義；CNS精確U+2A84F亦lian2。舊Unihan zhan/gruel與該字形及原書義項不符，不能覆蓋原書字頭。將𪡏原zhan本地試改lian，原嗹lian不變。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record primary facsimile review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "漢語大字典原書圖像，白雲深處人家展示",
+          "url": "https://homeinmists.ilotus.org/hd/orgpage.php?page=0677",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "漢語大字典原書圖像，白雲深處人家展示",
+          "url": "https://homeinmists.ilotus.org/hd/orgpage.php?page=0718",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-p1-r67-traditional-116",
+      "baseline": "traditional",
+      "package": "luna",
+      "record_id": "luna:48600",
+      "input_line": 48600,
+      "expected": {
+        "text": "𫐆",
+        "code": "kuai",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 48600,
+      "operation": "replace_code",
+      "new_code": "li",
+      "scope": "漢語大字典原書第3750頁明列𫐆為轣類推簡化字，第3799頁轣li車輪/碾壓義；CNS精確U+2B406亦li4。舊Unihan kuai/gallop,mule與該字頭原書不符。𫐆原kuai本地試改li，原轣li不變。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record primary facsimile review",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "漢語大字典原書圖像，白雲深處人家展示",
+          "url": "https://homeinmists.ilotus.org/hd/orgpage.php?page=3750",
+          "supports_baselines": [
+            "traditional"
+          ]
+        },
+        {
+          "source": "漢語大字典原書圖像，白雲深處人家展示",
+          "url": "https://homeinmists.ilotus.org/hd/orgpage.php?page=3799",
+          "supports_baselines": [
+            "traditional"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-p1-r76-simplified-7",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:11741",
+      "input_line": 11741,
+      "expected": {
+        "text": "东大西洋莱苏尔鰕",
+        "code": "dong da xi yang lai su er xia",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 94714,
+      "operation": "quarantine_confirmed_malformed",
+      "verified_reference_form": "东大西洋莱苏尔鰕虎鱼",
+      "scope": "原詞為完整魚名的前8字，切斷鰕虎魚類名，缺虎鱼；FishBase同前綴完整名稱與拼音相符。 2013年魚名列表同樣將多個長名截為8字，作傳播鏈旁證；錯誤判定以完整名稱對照為主，非以查無結果判錯。 僅在本地試驗隔離原記錄，不自動補字，不新增名稱，不變權重。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record full-name comparison",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "FishBase pinned common-name records",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "source_lock": {
+            "id": "FishBase-26.06-comnames",
+            "sha256": "58039940493ffa8eb9865a56ba74a40dfcacc2cf81ec1e4f952958607a7e02bd",
+            "url": "https://s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop/cboettig/fishbase/fb/v26.06/parquet/comnames.parquet"
+          }
+        },
+        {
+          "source": "inspected exact form context",
+          "url": "https://blog.sina.com.cn/s/blog_4a46ace70101cmxg.html",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-p1-r76-simplified-214",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:14772",
+      "input_line": 14772,
+      "expected": {
+        "text": "菲律宾海氏小带鰕",
+        "code": "fei lv bin hai shi xiao dai xia",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 115681,
+      "operation": "quarantine_confirmed_malformed",
+      "verified_reference_form": "菲律宾海氏小带鰕虎",
+      "scope": "原詞為完整魚名的前8字，切斷小帶鰕虎類名，缺虎；FishBase精確完整名稱及拼音佐證。 2013年魚名列表同樣將多個長名截為8字，作傳播鏈旁證；錯誤判定以完整名稱對照為主，非以查無結果判錯。 僅在本地試驗隔離原記錄，不自動補字，不新增名稱，不變權重。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record full-name comparison",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "FishBase pinned common-name records",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "source_lock": {
+            "id": "FishBase-26.06-comnames",
+            "sha256": "58039940493ffa8eb9865a56ba74a40dfcacc2cf81ec1e4f952958607a7e02bd",
+            "url": "https://s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop/cboettig/fishbase/fb/v26.06/parquet/comnames.parquet"
+          }
+        },
+        {
+          "source": "inspected exact form context",
+          "url": "https://blog.sina.com.cn/s/blog_4a46ace70101cmxg.html",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-p1-r76-simplified-249",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:37548",
+      "input_line": 37548,
+      "expected": {
+        "text": "马尔马拉湖奈波鰕",
+        "code": "ma er ma la hu nai bo xia",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 262337,
+      "operation": "quarantine_confirmed_malformed",
+      "verified_reference_form": "马尔马拉湖奈波鰕虎鱼",
+      "scope": "原詞為完整魚名的前8字，切斷奈波鰕虎魚類名，缺虎鱼。FishBase完整中文形可證截尾；其轉寫po與波bo不合，故不採整行轉寫作正確讀音，也不匯入新詞。 2013年魚名列表同樣將多個長名截為8字，作傳播鏈旁證；錯誤判定以完整名稱對照為主，非以查無結果判錯。 僅在本地試驗隔離原記錄，不自動補字，不新增名稱，不變權重。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record full-name comparison",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "FishBase pinned common-name records",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "source_lock": {
+            "id": "FishBase-26.06-comnames",
+            "sha256": "58039940493ffa8eb9865a56ba74a40dfcacc2cf81ec1e4f952958607a7e02bd",
+            "url": "https://s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop/cboettig/fishbase/fb/v26.06/parquet/comnames.parquet"
+          }
+        },
+        {
+          "source": "inspected exact form context",
+          "url": "https://blog.sina.com.cn/s/blog_4a46ace70101cmxg.html",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-p1-r76-simplified-128",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:22326",
+      "input_line": 22326,
+      "expected": {
+        "text": "恒春吻鰕虎鱼鱼",
+        "code": "heng chun wen xia hu yu yu",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 164824,
+      "operation": "quarantine_confirmed_malformed",
+      "verified_reference_form": "恒春吻鰕虎鱼",
+      "scope": "原詞尾部重複鱼；FishBase同一物種27218雖也誤載魚魚，但轉寫只有一個yu，並另有恒春吻鰕虎；簡體物種條目明列恒春吻鰕虎鱼及同學名。不能因資料庫也有錯字而認可雙魚。 僅在本地試驗隔離原記錄，不自動補字，不新增名稱，不變權重。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-record full-name comparison",
+        "date": "2026-12-13",
+        "finding": "confirmed_error",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "FishBase pinned common-name records",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "source_lock": {
+            "id": "FishBase-26.06-comnames",
+            "sha256": "58039940493ffa8eb9865a56ba74a40dfcacc2cf81ec1e4f952958607a7e02bd",
+            "url": "https://s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop/cboettig/fishbase/fb/v26.06/parquet/comnames.parquet"
+          }
+        },
+        {
+          "source": "inspected exact form context",
+          "url": "https://baike.baidu.com/item/%E6%81%92%E6%98%A5%E5%90%BB%E9%B0%95%E8%99%8E%E9%B1%BC/15664687",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1-20261213-guo-zi-qian-round137",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:86142",
+      "input_line": 86142,
+      "upstream_path": "cn_dicts/ext.dict.yaml",
+      "upstream_line": 95969,
+      "expected": {
+        "text": "郭子干",
+        "code": "guo zi gan",
+        "weight": "100"
+      },
+      "operation": "replace_code",
+      "new_code": "guo zi qian",
+      "scope": "已核实《全民最大党》演员郭子干姓名用例；仅此精确来源记录",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex exact-context review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "source": "inspected exact source context",
+          "url": "https://www.chinanews.com.cn/tw/kong/news/2008/10-22/1421435.shtml",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "source": "inspected exact source context",
+          "url": "https://www.iq.com/actor-info/%E9%83%AD%E5%AD%90%E4%B9%BE-guo-zi-qian-214941105?lang=zh_cn",
+          "supports_baselines": [
+            "simplified"
+          ]
+        },
+        {
+          "source": "inspected exact source context",
+          "url": "https://news.pts.org.tw/article/331942",
+          "supports_baselines": [
+            "simplified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1-20261213-gan-gou-zhi-da-wen-round271",
+      "baseline": "simplified",
+      "package": "wahoo_ice_clover_extra",
+      "record_id": "wahoo_ice_clover_extra:44996",
+      "input_line": 44996,
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 310417,
+      "expected": {
+        "text": "乾沟栉大蚊",
+        "code": "qian gou zhi da wen",
+        "weight": "1"
+      },
+      "operation": "replace_code",
+      "new_code": "gan gou zhi da wen",
+      "scope": "仅此雾凇简体来源精确记录；词形乾沟栉大蚊、权重1及来源不变。",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "explicit user confirmation",
+        "date": "2026-12-13",
+        "user_confirmed_scope": true
+      },
+      "evidence": [
+        {
+          "source": "explicit user confirmation in current chat",
+          "supports_baselines": [
+            "simplified"
+          ],
+          "scope": "用户确认，仅用于此基线精确记录的项目审校；非独立辞书核验。",
+          "quote": "乾沟栉大蚊 gan gou zhi da wen",
+          "date": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "baseline_policy": {
+    "traditional": "luna",
+    "simplified": "ice",
+    "cross_baseline_replacement": false,
+    "comparison_use": "review_only",
+    "automatic_script_conversion": false,
+    "cross_baseline_weight_merge": false
+  }
+}

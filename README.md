@@ -2,7 +2,24 @@
 
 面向中文输入法的开放词库。仓库名称：**wahoo-lexicon**。
 
-当前阶段：**0.1.0 基线建设**。以官方朙月拼音 `luna_pinyin.dict.yaml` 为基础，保留原始词条、读音、比例权重和字形，配套固定版本的 Rime essay 数据。正式dist尚未进行简体化、合并其他词库或输入体验优化；结构校验通过不代表首选命中率或整句效果已经达标。
+当前版本：**v0.2.0 词库发布版**。朙月作为繁体基线、雾凇作为简体基线，分别构建和加载。版本构建应用精确记录修正及用户不收录决定；尚未接入万豪输入法，也尚未完成日常词句排序验收。旧 `dist/` 继续保留最初的朙月基线，不是本版本发布包。
+
+## 版本构建
+
+```sh
+python tools/build_release.py --output-dir reports/release-build
+```
+
+从仓库中锁定的源文件及修正元数据构建，无需任何历史报告。输出两个独立包：
+
+- `wahoo-lexicon-0.2.0-traditional.zip`：朙月繁体及原配 essay。
+- `wahoo-lexicon-0.2.0-simplified.zip`：三批雾凇来源数据。
+
+每个包包括带版本号的词典、最小 Rime 测试配置、逐记录映射、许可及构建文件哈希。请分别使用独立测试用户目录；不合并简繁、不自动转字形、不转移权重。未启用间隔号补充和混合文字原型；原有 essay 保持不变。数据源包含的不可编码记录可能产生继承警告。
+
+[版本锁](release.json)、[修正配置](quality/wahoo-release-overrides-v0.2.0.json)与[用户排除配置](quality/wahoo-user-exclusions-v1.json)可复现发布内容。仅两个词库 ZIP 及 `SHA256SUMS` 属于下载资产；审校、比较、统计和验证报告全部保留本地，不上传 GitHub。
+
+## 初始基线
 
 An open Chinese input-method lexicon based on a pinned Luna Pinyin snapshot, with provenance, reproducible builds, and structural validation.
 
@@ -45,7 +62,7 @@ translator:
 
 重新部署后测试。词典仍使用 `use_preset_vocabulary: true`，因此 essay 数据属于本基线的配套输入。字形沿用上游；简体输出需要测试方案配置相应 OpenCC 转换。方案规则、简拼、用户学习与上下文排序均会影响结果，本仓库暂不提供完整输入方案。
 
-本项目尚未接入万豪输入法，也尚未完成 Rime 运行时验收。
+本项目尚未接入万豪输入法。版本包用于独立 Rime 测试，完整输入体验仍需评估。
 
 ## 目录
 
@@ -68,6 +85,10 @@ ROADMAP.md           后续质量建设计划
 本仓库原创代码、说明及朙月基线修改按 LGPL 第 3 版发布；第三方候选数据遵循各自声明，雾凇候选包的许可及来源见其NOTICE。根 [LICENSE](LICENSE) 是 LGPL 全文，其引用的 GPL 第 3 版全文位于 [licenses/GPL-3.0.txt](licenses/GPL-3.0.txt)。本项目不会把第三方数据重新声明为无条件授权，也不对任意闭源集成方式作合规保证。
 
 Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也不代表 Rime 官方项目。
+
+## 简繁双基线原则
+
+**朙月作为繁体基线，雾凇作为简体基线，两条线独立维护，互不取代。** 比较键只用于差异复核与关联，不用于覆盖另一方的词形、读音或权重。每项修正必须对应本基线的具体记录和适用依据；跨基线不同不等于错误。基线名称是维护分工，不表示源文件每个字形都是纯繁或纯简。
 
 ## 80万简繁基础词库建设
 
@@ -107,3 +128,14 @@ Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也
 - [固定输入与前两批排除版本](analysis/ice-clover.lock.json)
 
 来源表区分基础词典匹配与仅扩展词典匹配，保留与朙月的重复、字形和新增读音标记。安装requirements-analysis.txt后运行`python tools/build_ice_clover_extra.py --fetch`；已有缓存可省略`--fetch`，`--check`可重建比较。候选包尚未合入正式dist，统计报告仅在本地reports/保存。
+
+## 质量扫描与审核队列
+
+简繁双体系必须独立：朙月作为繁体基线，雾凇作为简体基线，分别审校、构建和加载；不得合并为一个默认词库，不得跨体系去重、合并权重或互相替代。词条含有繁体字不代表自动迁入繁体体系，来源归属继续保留。
+
+[质量扫描说明](quality/README.md)介绍朙月基线及三批候选的全量检查、问题优先级和可复现抽样。当前优先运行`python tools/scan_baselines.py --output-dir reports/baseline-review-local`，分别生成朙月繁体和雾凇简体的审核队列；跨基线差异另存对照表，不用于互相覆盖。原`tools/scan_quality.py`保留用于早期混合比较；规则配置见[quality/rules-v1.json](quality/rules-v1.json)。扫描保留全部原始记录，所有比较组均为待审，不自动删除、改音、调权或合入dist。全部生成的分析和审核材料只保存于reports/，不提交GitHub。
+
+
+## 本地修正试验版
+
+[修正元数据](quality/wahoo-overrides-v2.json)按锁定版本和精确记录保存读音修正及分流策略。运行`python tools/build_reviewed_trial.py --output-dir reports/reviewed-trial-local`，可在本地生成保留逐条来源映射的分包试验版；详细行为见[质量工具说明](quality/README.md)。原始候选与正式dist不变，试验版尚未完成全库审校或输入效果验收，本地试验材料保存在reports/；版本词库由独立发布构建按明确文件清单打包，报告不属于发布内容。

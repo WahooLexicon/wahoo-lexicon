@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "version": "wahoo-overrides-2026-12-13.1",
+  "purpose": "Local trial candidate corrections; not whole-dictionary quality approval.",
+  "inputs": [
+    {
+      "package": "luna",
+      "source": "luna",
+      "dictionary": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "sha256": "a44e6061c776cdf5cd79be76613c7b3b6393c96d6897f4d03a6d247384a918b0",
+      "upstream": [
+        {
+          "id": "luna-pinyin",
+          "repository": "https://github.com/rime/rime-luna-pinyin",
+          "commit": "84685a7e7793e43278ca29368977b79d74d37a03",
+          "file": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+          "sha256": "a44e6061c776cdf5cd79be76613c7b3b6393c96d6897f4d03a6d247384a918b0",
+          "license": "LGPL-3.0 (upstream declaration; retain AUTHORS and original notices)",
+          "upstream_file_url": "https://github.com/rime/rime-luna-pinyin/blob/84685a7e7793e43278ca29368977b79d74d37a03/luna_pinyin.dict.yaml"
+        }
+      ]
+    },
+    {
+      "package": "wahoo_ice_common",
+      "source": "ice",
+      "dictionary": "candidates/wahoo_ice_common/wahoo_ice_common.dict.yaml",
+      "sha256": "fba7d4fefdc7eefcb35943402cc2845a99ca461f528d2b2c665ed66f506e9c70",
+      "upstream": [
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/base.dict.yaml",
+          "cache_path": "ice/cn_dicts/base.dict.yaml",
+          "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+          "expected_records": 543424,
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+          "license_scope": "GPL-3.0-only; review underlying sources",
+          "role": "dictionary_data"
+        },
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/ext.dict.yaml",
+          "cache_path": "ice/cn_dicts/ext.dict.yaml",
+          "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+          "expected_records": 339221,
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+          "license_scope": "GPL-3.0-only; review underlying sources",
+          "role": "dictionary_data"
+        }
+      ],
+      "provenance": "candidates/wahoo_ice_common/wahoo_ice_common.provenance.tsv",
+      "provenance_sha256": "bd93365d38a855ea2c15dd548d0435588bdd2fc99cb21e00c816b636f788fdab",
+      "manifest_sha256": "7b0030320527e7b9db8d3ee7e61528ca0651f8efab717183a5e55e2c86bf01b3",
+      "manifest": "candidates/wahoo_ice_common/manifest.json"
+    },
+    {
+      "package": "wahoo_ice_frost_extra",
+      "source": "ice",
+      "dictionary": "candidates/wahoo_ice_frost_extra/wahoo_ice_frost_extra.dict.yaml",
+      "sha256": "27f0ea3e182e792bda50166e37d7b30df13fd086ec2fa5c70dd90f0e78d3c325",
+      "upstream": [
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/base.dict.yaml",
+          "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+          "expected_records": 543424,
+          "cache_path": "ice/cn_dicts/base.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        },
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/ext.dict.yaml",
+          "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+          "expected_records": 339221,
+          "cache_path": "ice/cn_dicts/ext.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        }
+      ],
+      "provenance": "candidates/wahoo_ice_frost_extra/wahoo_ice_frost_extra.provenance.tsv",
+      "provenance_sha256": "55cd2aa28cac2e9ec452e1e3ad03a2ed1a0c85c26938749ce2511fdbc2a63139",
+      "manifest_sha256": "5589b63e21eca5bbd2fa9fe5d0a5083ea2fcfa7619213d060e3e3a0731813375",
+      "manifest": "candidates/wahoo_ice_frost_extra/manifest.json"
+    },
+    {
+      "package": "wahoo_ice_clover_extra",
+      "source": "ice",
+      "dictionary": "candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.dict.yaml",
+      "sha256": "5005017fbb74e1415a691427678a0fba42f19975f969b036114b8419a567e865",
+      "upstream": [
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/base.dict.yaml",
+          "sha256": "6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc",
+          "expected_records": 543424,
+          "cache_path": "ice/cn_dicts/base.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/base.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        },
+        {
+          "source": "ice",
+          "repository": "iDvel/rime-ice",
+          "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+          "path": "cn_dicts/ext.dict.yaml",
+          "sha256": "08ae8f6c5a2c1a5a4413559aad22accc4abfe40a5079b94e79319e04a36dd094",
+          "expected_records": 339221,
+          "cache_path": "ice/cn_dicts/ext.dict.yaml",
+          "url": "https://raw.githubusercontent.com/iDvel/rime-ice/31ab2d1b4d0b12e94ec7346d9994998c4b02ff25/cn_dicts/ext.dict.yaml",
+          "role": "dictionary_data",
+          "license_scope": "GPL-3.0-only; retain upstream notices"
+        }
+      ],
+      "provenance": "candidates/wahoo_ice_clover_extra/wahoo_ice_clover_extra.provenance.tsv",
+      "provenance_sha256": "77a45efb46f6588cdf6bef421238e4b3c120ee0cb7e0ceeb9d293687992e1b43",
+      "manifest_sha256": "c942ac9daf98c0640d3e3eceb2ab6eff161631d8ecd6fae4dd110c805725dc1a",
+      "manifest": "candidates/wahoo_ice_clover_extra/manifest.json"
+    }
+  ],
+  "changes": [
+    {
+      "id": "wrp-20261213-004",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:346004",
+      "input_line": 346004,
+      "expected": {
+        "text": "傍若无人",
+        "code": "bang ruo wu ren",
+        "weight": "100"
+      },
+      "upstream_path": "cn_dicts/ext.dict.yaml",
+      "upstream_line": 8729,
+      "operation": "replace_code",
+      "scope": "成语傍若无人义",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "教育部重編國語辭典：傍若無人",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=24074"
+        }
+      ],
+      "new_code": "pang ruo wu ren"
+    },
+    {
+      "id": "wrp-20261213-021",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:163528",
+      "input_line": 163528,
+      "expected": {
+        "text": "秘而不露",
+        "code": "mi er bu lou",
+        "weight": "10"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 272615,
+      "operation": "replace_code",
+      "scope": "成语秘而不露义",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "教育部重編國語辭典：祕而不露",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=31004"
+        }
+      ],
+      "new_code": "mi er bu lu"
+    },
+    {
+      "id": "wrp-20261213-023",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:328193",
+      "input_line": 328193,
+      "expected": {
+        "text": "纸扎",
+        "code": "zhi za",
+        "weight": "188"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 534391,
+      "operation": "replace_code",
+      "scope": "纸制祭祀器物义；无调编码",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "教育部重編國語辭典：紙紮",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=114074"
+        }
+      ],
+      "new_code": "zhi zha"
+    },
+    {
+      "id": "wrp-20261213-056",
+      "package": "luna",
+      "record_id": "luna:53385",
+      "input_line": 53385,
+      "expected": {
+        "text": "埋怨",
+        "code": "mai yuan",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 53385,
+      "operation": "exclude_from_modern_core",
+      "scope": "现代通用埋怨；不否定所有历史方言用法",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "教育部重編國語辭典：埋怨",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=29664"
+        },
+        {
+          "title": "教育部：国际中文教育中文水平等级标准（2021发布文件）",
+          "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/W020210329527301787356.pdf"
+        }
+      ],
+      "retained_record_ids": [
+        "luna:53386"
+      ]
+    },
+    {
+      "id": "wrp-20261213-066",
+      "package": "luna",
+      "record_id": "luna:60055",
+      "input_line": 60055,
+      "expected": {
+        "text": "活着",
+        "code": "huo zhao",
+        "weight": ""
+      },
+      "upstream_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "upstream_line": 60055,
+      "operation": "route_to_extension_pending",
+      "scope": "基础库存活义仅huo zhe；妙着/策略义扩展待审",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": true
+      },
+      "evidence": [
+        {
+          "title": "教育部重編國語辭典：活著",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=84149"
+        }
+      ],
+      "retained_record_ids": [
+        "luna:60056"
+      ]
+    },
+    {
+      "id": "wrp-20261213-113",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:219248",
+      "input_line": 219248,
+      "expected": {
+        "text": "是造物者之无尽藏也",
+        "code": "shi zao wu zhe zhi wu jin cang ye",
+        "weight": "20"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 361939,
+      "operation": "replace_code",
+      "scope": "《赤壁赋》无尽藏语境",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "湘潭大学《基础写作》课程网站：赤壁赋",
+          "url": "https://wxyxz.xtu.edu.cn/info/1011/1058.htm"
+        }
+      ],
+      "new_code": "shi zao wu zhe zhi wu jin zang ye"
+    },
+    {
+      "id": "wrp-20261213-116",
+      "package": "wahoo_ice_common",
+      "record_id": "wahoo_ice_common:179192",
+      "input_line": 179192,
+      "expected": {
+        "text": "沛公之参乘樊哙者也",
+        "code": "pei gong zhi can cheng fan kuai zhe ye",
+        "weight": "1"
+      },
+      "upstream_path": "cn_dicts/base.dict.yaml",
+      "upstream_line": 297839,
+      "operation": "replace_code",
+      "scope": "《鸿门宴》参乘语境",
+      "review": {
+        "status": "accepted_for_local_trial",
+        "reviewer": "Codex AI second-pass review",
+        "date": "2026-12-13",
+        "user_confirmed_scope": false
+      },
+      "evidence": [
+        {
+          "title": "教育部重編國語辭典：驂乘",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=141744"
+        },
+        {
+          "title": "安徽师范大学《学语文》：文言文教学中的文字问题",
+          "url": "https://wxy.ahnu.edu.cn/__local/A/E6/44/B52D105D8C10DFD1495A24BE016_49EC37C6_D27D6.pdf"
+        }
+      ],
+      "new_code": "pei gong zhi can sheng fan kuai zhe ye"
+    }
+  ],
+  "superseded_by": "quality/wahoo-overrides-v2.json"
+}
