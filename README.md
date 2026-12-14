@@ -2,7 +2,7 @@
 
 面向中文输入法的开放词库。仓库名称：**wahoo-lexicon**。
 
-当前版本：**v0.2.1 本地待发布版**。朙月作为繁体基线、雾凇作为简体基线，分别构建和加载。版本构建应用精确记录修正及用户不收录决定；尚未接入万豪输入法，也尚未完成日常词句排序验收。旧 `dist/` 继续保留最初的朙月基线，不是本版本发布包。
+当前版本：**v0.3.0 正式版**。朙月作为繁体基线、雾凇作为简体基线，分别构建和加载。版本构建应用精确记录修正及用户不收录决定；尚未接入万豪输入法，也尚未完成日常词句排序验收。旧 `dist/` 继续保留最初的朙月基线，不是本版本发布包。
 
 ## 版本构建
 
@@ -12,8 +12,8 @@ python tools/build_release.py --output-dir reports/release-build
 
 从仓库中锁定的源文件及修正元数据构建，无需任何历史报告。输出两个独立包：
 
-- `wahoo-lexicon-0.2.1-traditional.zip`：朙月繁体及原配 essay。
-- `wahoo-lexicon-0.2.1-simplified.zip`：三批雾凇来源词库及8105个规范单字。
+- `wahoo-lexicon-0.3.0-traditional.zip`：朙月繁体及原配 essay。
+- `wahoo-lexicon-0.3.0-simplified.zip`：万豪主词库和独立的 8105 字规范单字表。
 
 每个包包括带版本号的词典、最小 Rime 测试配置、逐记录映射、许可及构建文件哈希。请分别使用独立测试用户目录；不合并简繁、不自动转字形、不转移权重。未启用间隔号补充和混合文字原型；原有 essay 保持不变。数据源包含的不可编码记录可能产生继承警告。
 
@@ -149,4 +149,4 @@ Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也
 
 ## 万豪简体主词库工作副本
 
-[主词库](candidates/wahoo_main/wahoo_main.dict.yaml)保留雾凇来源的词语和审校读音，并采用整理后的权重。该工作副本独立保存，尚未接入默认加载或版本构建。请参阅[来源和使用说明](candidates/wahoo_main/NOTICE.md)。
+[主词库](candidates/wahoo_main/wahoo_main.dict.yaml)保留雾凇来源的词语和审校读音，并采用整理后的权重。v0.3.0 简体包仅加载 `wahoo_ice_8105` 和 `wahoo_main`。从旧版升级时，请使用新包的入口文件，避免重复加载前三批候选词库。请参阅[来源和使用说明](candidates/wahoo_main/NOTICE.md)。

@@ -1,7 +1,7 @@
 {
   "package": "wahoo_main",
   "version": "2026.12.14",
-  "status": "working_copy_not_loaded",
+  "status": "simplified_release_input",
   "baseline": "simplified",
   "parent_package": "wahoo_ice_batch4",
   "dictionary_data_sources": [
@@ -100,8 +100,8 @@
       "bytes": 412
     },
     "NOTICE.md": {
-      "sha256": "96b4706cd57e1efca521a146e0e3cb3a78e9ac47518e4cf36f642c57e5d4dc66",
-      "bytes": 3997
+      "sha256": "a99aa1905318c205c5b8908b71cf98333f396476fd4a188d296d01cfe1b4c50d",
+      "bytes": 3971
     },
     "parent-snapshot.lock.json": {
       "sha256": "7376a0465b749fba10fc5c3c4acc80402133adffafa754cda6f8986dee78ab9b",
