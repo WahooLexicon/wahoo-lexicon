@@ -1,0 +1,218 @@
+[
+  {
+    "source_record_id": "luna:3136",
+    "parent_output_line": 3130,
+    "current_fields": {
+      "text": "䀹",
+      "code": "shan",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:8455",
+    "parent_output_line": 8320,
+    "current_fields": {
+      "text": "勳",
+      "code": "xiong",
+      "weight": "0%"
+    }
+  },
+  {
+    "source_record_id": "luna:10316",
+    "parent_output_line": 10069,
+    "current_fields": {
+      "text": "塤",
+      "code": "sun",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:10319",
+    "parent_output_line": 10072,
+    "current_fields": {
+      "text": "塤",
+      "code": "yun",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:10861",
+    "parent_output_line": 10578,
+    "current_fields": {
+      "text": "娘",
+      "code": "nia",
+      "weight": "0%"
+    }
+  },
+  {
+    "source_record_id": "luna:11063",
+    "parent_output_line": 10774,
+    "current_fields": {
+      "text": "媯",
+      "code": "wei",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:11247",
+    "parent_output_line": 10938,
+    "current_fields": {
+      "text": "孃",
+      "code": "nia",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:12477",
+    "parent_output_line": 12062,
+    "current_fields": {
+      "text": "弦",
+      "code": "xuan",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:15264",
+    "parent_output_line": 14634,
+    "current_fields": {
+      "text": "板",
+      "code": "pan",
+      "weight": "0%"
+    }
+  },
+  {
+    "source_record_id": "luna:16765",
+    "parent_output_line": 16006,
+    "current_fields": {
+      "text": "污",
+      "code": "yu",
+      "weight": "0%"
+    }
+  },
+  {
+    "source_record_id": "luna:17508",
+    "parent_output_line": 16715,
+    "current_fields": {
+      "text": "溯",
+      "code": "suo",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:19417",
+    "parent_output_line": 18448,
+    "current_fields": {
+      "text": "璿",
+      "code": "jun",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:19419",
+    "parent_output_line": 18450,
+    "current_fields": {
+      "text": "璿",
+      "code": "xun",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:24320",
+    "parent_output_line": 22880,
+    "current_fields": {
+      "text": "葯",
+      "code": "yue",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:24481",
+    "parent_output_line": 23028,
+    "current_fields": {
+      "text": "蓴",
+      "code": "zhuan",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:24789",
+    "parent_output_line": 23303,
+    "current_fields": {
+      "text": "藥",
+      "code": "yue",
+      "weight": "0%"
+    }
+  },
+  {
+    "source_record_id": "luna:25704",
+    "parent_output_line": 24145,
+    "current_fields": {
+      "text": "袷",
+      "code": "he",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:25976",
+    "parent_output_line": 24398,
+    "current_fields": {
+      "text": "覈",
+      "code": "jiao",
+      "weight": "0.08%"
+    }
+  },
+  {
+    "source_record_id": "luna:27131",
+    "parent_output_line": 25349,
+    "current_fields": {
+      "text": "贗",
+      "code": "ying",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:28547",
+    "parent_output_line": 26547,
+    "current_fields": {
+      "text": "醟",
+      "code": "ying",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:31966",
+    "parent_output_line": 29266,
+    "current_fields": {
+      "text": "鳧",
+      "code": "ji",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:32499",
+    "parent_output_line": 29696,
+    "current_fields": {
+      "text": "麴",
+      "code": "ju",
+      "weight": "0%"
+    }
+  },
+  {
+    "source_record_id": "luna:53385",
+    "parent_output_line": 50207,
+    "current_fields": {
+      "text": "埋怨",
+      "code": "mai yuan",
+      "weight": ""
+    }
+  },
+  {
+    "source_record_id": "luna:60055",
+    "parent_output_line": 56872,
+    "current_fields": {
+      "text": "活着",
+      "code": "huo zhao",
+      "weight": ""
+    }
+  }
+]

@@ -33,24 +33,20 @@ def copy(source, destination):
 
 def version_dictionary(text, name, version):
     header, body = text.split('\n...\n', 1)
-    header = [line for line in header.splitlines()
-              if not line.startswith('# Wahoo local trial:')
-              and not line.startswith('# See build-manifest.json')]
-    assert sum(line.startswith('name:') for line in header) == 1
-    assert sum(line.startswith('version:') for line in header) == 1
+    header = header.splitlines()
+    if (sum(line.startswith('name:') for line in header) != 1
+            or sum(line.startswith('version:') for line in header) != 1):
+        raise ValueError('Dictionary must have one name and version')
+    # Replace only the two Wahoo comments, retaining all upstream attribution
+    # and the physical record line numbers used by provenance.tsv.
+    if len(header) < 2 or not all(line.startswith('#') for line in header[:2]):
+        raise ValueError('Expected two leading working-copy comments')
+    header[:2] = ['# Wahoo Lexicon release '+version,
+                  '# Sources and exact-record changes: ../metadata/; original notices retained.']
     header = [('name: '+name if line.startswith('name:') else
                'version: "'+version+'"' if line.startswith('version:') else line)
               for line in header]
-    prefix = ['# Wahoo Lexicon release '+version,
-              '# Exact-record changes and sources: ../metadata/; original notices retained.']
-    if name == 'wahoo_main':
-        # Keep output line numbers identical to the working dictionary.
-        header = ['# SPDX-License-Identifier: GPL-3.0-only',
-                  '# Rime Ice, with reviewed readings and edited weights.'] + header[4:]
-    result = '\n'.join(prefix+header)+'\n...\n'+body
-    if len(prefix+header) != len(text.split('\n...\n', 1)[0].splitlines()):
-        raise ValueError('Dictionary header changed record line numbers')
-    return result
+    return '\n'.join(header)+'\n...\n'+body
 
 
 def schema(baseline, version):
@@ -109,6 +105,49 @@ def copy_main(folder, lock):
     write(folder/'rime/wahoo_main.dict.yaml', version_dictionary(text, 'wahoo_main', lock['version']))
 
 
+# Explicit asset allowlist: analysis reports are never release inputs.
+TRADITIONAL_METADATA = (
+    'manifest.json', 'NOTICE.md', 'changes.json', 'review_changes.json',
+    'provenance.tsv', 'essay.provenance.tsv',
+    'metadata/parent-conversion-changes.json', 'metadata/parent-sources.lock.json',
+    'metadata/reviewed-parent.lock.json', 'metadata/routed-current-records.json',
+    'metadata/sources.lock.json',
+)
+TRADITIONAL_LICENSES = (
+    'licenses/luna/LICENSE', 'licenses/luna/AUTHORS',
+    'licenses/essay/LICENSE', 'licenses/essay/AUTHORS',
+)
+
+
+def copy_traditional(folder, lock):
+    source = ROOT/'candidates/wahoo_main_traditional'
+    trial.check_file(ROOT, 'candidates/wahoo_main_traditional/manifest.json',
+                     lock['inputs']['candidates/wahoo_main_traditional/manifest.json'])
+    manifest = trial.read_json(source/'manifest.json')
+    if (manifest['package'], manifest['baseline'], manifest['source']) != (
+            'wahoo_main_traditional', 'traditional', 'luna'):
+        raise ValueError('Invalid traditional main dictionary')
+    for name, digest in manifest['artifacts'].items():
+        trial.check_file(source, name, digest)
+    expected = set(TRADITIONAL_METADATA)-{'manifest.json'}
+    expected.update(TRADITIONAL_LICENSES)
+    expected.update(['LICENSE', 'licenses/GPL-3.0.txt', 'essay.txt',
+                     'wahoo_main_traditional.dict.yaml', 'wahoo_main_traditional.schema.yaml'])
+    if set(manifest['artifacts']) != expected:
+        raise ValueError('Unexpected traditional snapshot files')
+    trial.check_file(source, 'essay.txt', lock['essay_sha256'])
+    for name in TRADITIONAL_METADATA:
+        copy(source/name, folder/'metadata/wahoo_main_traditional'/name)
+    for name in TRADITIONAL_LICENSES:
+        copy(source/name, folder/name)
+    copy(source/'LICENSE', folder/'LICENSE')
+    copy(source/'essay.txt', folder/'rime/essay.txt')
+    copy(ROOT/'sources.lock.json', folder/'metadata/sources.lock.json')
+    text = (source/'wahoo_main_traditional.dict.yaml').read_text(encoding='utf-8')
+    write(folder/'rime/wahoo_traditional.dict.yaml',
+          version_dictionary(text, 'wahoo_traditional', lock['version']))
+
+
 def check_payloads(folder, packages, lock):
     for package in packages:
         path = folder/'rime'/(NAMES[package]+'.dict.yaml')
@@ -128,9 +167,7 @@ def build(destination):
     for name, digest in lock['inputs'].items():
         trial.check_file(ROOT, name, digest)
     config_path = ROOT/next(n for n in lock['inputs'] if 'release-overrides' in n)
-    exclusion_path = ROOT/'quality/wahoo-user-exclusions-v1.json'
     config = trial.read_json(config_path)
-    exclusions = trial.read_json(exclusion_path)
     if config['baseline_policy'] != lock['baseline_policy']:
         raise ValueError('Release baseline policy mismatch')
     destination = destination.resolve()
@@ -149,27 +186,7 @@ def build(destination):
             write(folder/'VERSION', version+'\n')
             copy(ROOT/'licenses/GPL-3.0.txt', folder/'licenses/GPL-3.0.txt')
             if baseline == 'traditional':
-                copy(ROOT/'sources.lock.json', folder/'metadata/sources.lock.json')
-                copy(ROOT/'LICENSE', folder/'LICENSE')
-                item, = [i for i in config['inputs'] if i['package'] == 'luna']
-                if item['baseline'] != baseline or item['source'] != 'luna':
-                    raise ValueError('Expected traditional Luna input')
-                overrides_path = folder/'metadata/overrides.json'
-                exclusions_path = folder/'metadata/exclusions.json'
-                write_json(overrides_path, {
-                    'schema_version': 2, 'version': version, 'baseline_policy': config['baseline_policy'],
-                    'inputs': [item], 'changes': [c for c in config['changes'] if c['package'] == 'luna']})
-                write_json(exclusions_path, {
-                    **exclusions, 'changes': [c for c in exclusions['changes'] if c['package'] == 'luna']})
-                trial.build(ROOT, overrides_path, tmp/'trial', exclusions_path)
-                built = tmp/'trial/luna'
-                text = (built/'wahoo_trial_luna.dict.yaml').read_text(encoding='utf-8')
-                write(folder/'rime/wahoo_traditional.dict.yaml', version_dictionary(text, NAMES['luna'], version))
-                copy(built/'record-map.tsv', folder/'metadata/luna/record-map.tsv')
-                copy(built/'essay.txt', folder/'rime/essay.txt')
-                for filename in ('LICENSE', 'AUTHORS'):
-                    copy(built/filename, folder/'licenses/luna'/filename)
-                    copy(ROOT/'data/upstream/essay'/filename, folder/'licenses/essay'/filename)
+                copy_traditional(folder, lock)
             else:
                 copy(ROOT/'candidates/wahoo_main/LICENSE', folder/'LICENSE')
                 copy_main(folder, lock)
@@ -193,7 +210,8 @@ def build(destination):
             write_json(folder/'metadata/profile.json', {
                 'version': version, 'baseline': baseline, 'source': 'luna' if baseline == 'traditional' else 'ice',
                 'schema': 'wahoo_'+baseline, 'dictionaries': names,
-                'automatic_script_conversion': False, 'cross_baseline_loading': False})
+                'automatic_script_conversion': False, 'cross_baseline_loading': False,
+                'prepared_text_conversion': lock['traditional_preparation'] if baseline == 'traditional' else None})
             label = '朙月繁体' if baseline == 'traditional' else '雾凇简体'
             if baseline == 'simplified':
                 details = ('简体入口只加载 wahoo_ice_8105 和 wahoo_main。升级时请移除旧方案中对前三批候选库的导入，以免重复加载。\n\n'
@@ -203,9 +221,13 @@ def build(destination):
                            '规范单字取自雾凇。呣 m 取自同版本 custom_phrase.txt，保留空权重。'
                            '字集依据 Unicode kTGH，映射沿用 Unicode License V3。雾凇数据沿用 GPL-3.0-only。')
             else:
-                details = ('繁体包单独加载朙月和原配 essay，沿用上游 LGPL 第3版声明。'
-                           '读音修正与排除项见 metadata/overrides.json 和 metadata/exclusions.json。'
-                           '朙月逐条来源见 metadata/luna/record-map.tsv。原始 essay 中不能编码的条目可能产生警告。')
+                details = ('繁体包加载已审校的朙月工作副本及其配套 essay，沿用上游 LGPL 第3版声明。'
+                           '词典和 essay 已按批准方案完成 OpenCC s2t 字形整理及本体系内去重；'
+                           '词典另有精确记录字形例外、读音修正和不收录决定。发布构建不再运行转换。'
+                           '逐条来源和改动见 metadata/wahoo_main_traditional/ 的 provenance.tsv、'
+                           'essay.provenance.tsv、changes.json 和 review_changes.json。'
+                           '其中 metadata/ 保存历史来源锁和转换记录，历史路径及哈希指向当时快照；'
+                           'manifest.json 描述当前工作副本，发布文件以根目录 build-manifest.json 为准。')
             write(folder/'README.md', f'''# Wahoo Lexicon v{version} · {label}
 
 请在独立的 Rime 用户目录中复制本包 rime/ 下的文件，重新部署并选择 wahoo_{baseline}。
@@ -213,9 +235,9 @@ def build(destination):
 
 {details}
 
-简繁两个包分别加载，不自动转换字形，不跨体系合并或转移权重。本包不包含输入法程序。
+简繁两个包分别加载，运行时不自动转换字形，不跨体系合并或转移权重。本包不包含输入法程序。
 
-从 https://github.com/WahooLexicon/wahoo-lexicon 的 v{version} 标签获取源代码，使用 Python 3.12 运行 `python tools/build_release.py --output-dir reports/release-build` 可重建两个 ZIP。
+本地构建的目标标签为 v{version}，不表示该标签已经发布。公开发布后，可从 https://github.com/WahooLexicon/wahoo-lexicon 获取对应源码。使用 Python 3.12 运行 `python tools/build_release.py --output-dir reports/release-build` 可重建两个 ZIP。
 ''')
             write(folder/'NOTICE.md', f'''# 来源与修改声明 · v{version} · {label}
 

@@ -1,0 +1,23 @@
+{
+  "format_version": 1,
+  "baseline": "traditional",
+  "opencc": {
+    "package": "OpenCC",
+    "version": "1.4.2",
+    "config": "s2t"
+  },
+  "sources": [
+    {
+      "id": "luna-pinyin",
+      "file": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "sha256": "a44e6061c776cdf5cd79be76613c7b3b6393c96d6897f4d03a6d247384a918b0",
+      "commit": "84685a7e7793e43278ca29368977b79d74d37a03"
+    },
+    {
+      "id": "essay",
+      "file": "data/upstream/essay/essay.txt",
+      "sha256": "4a98ecb5eb6e1ca4d8fdb13c13610679f6993af0fbc02e98e1a05b4e8b7653b8",
+      "commit": "d66bbe56e9a48dc54032fc6bbb514fb9a805b603"
+    }
+  ]
+}

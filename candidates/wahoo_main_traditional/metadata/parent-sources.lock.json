@@ -1,0 +1,28 @@
+{
+  "baseline": "traditional",
+  "files": {
+    "candidates/wahoo_main_traditional/wahoo_main_traditional.dict.yaml": "bf92ede477110a08ebf05a27907644b4f752732014dbfe7e5b0107437f31a9d6",
+    "candidates/wahoo_main_traditional/provenance.tsv": "3bbee1185fecbe303222f41b948ada9e8086d0eabc6fa5d5e3305c0f405d09f7",
+    "candidates/wahoo_main_traditional/manifest.json": "0c250df9cda209a9d65f46558ed064b4c7e5c7a1def2a2849e88dc0325e7f74f"
+  },
+  "review_configuration_sha256": "1e195cf1f8b7d316806b7ff749e33196da6ce28ce751585acb500000991b8453",
+  "user_exclusions_sha256": "2a07466de88dda3eccc06fc48e2212f652dbf4d9cce3ceac1cda5b616db66319",
+  "input": {
+    "package": "luna",
+    "source": "luna",
+    "dictionary": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+    "sha256": "a44e6061c776cdf5cd79be76613c7b3b6393c96d6897f4d03a6d247384a918b0",
+    "upstream": [
+      {
+        "id": "luna-pinyin",
+        "repository": "https://github.com/rime/rime-luna-pinyin",
+        "commit": "84685a7e7793e43278ca29368977b79d74d37a03",
+        "file": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+        "sha256": "a44e6061c776cdf5cd79be76613c7b3b6393c96d6897f4d03a6d247384a918b0",
+        "license": "LGPL-3.0 (upstream declaration; retain AUTHORS and original notices)",
+        "upstream_file_url": "https://github.com/rime/rime-luna-pinyin/blob/84685a7e7793e43278ca29368977b79d74d37a03/luna_pinyin.dict.yaml"
+      }
+    ],
+    "baseline": "traditional"
+  }
+}

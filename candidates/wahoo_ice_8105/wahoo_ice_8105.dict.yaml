@@ -3,7 +3,7 @@
 # See NOTICE.md, sources-8105.lock.json and provenance.tsv.
 ---
 name: wahoo_ice_8105
-version: "0.3.0"
+version: "0.4.0"
 sort: by_weight
 use_preset_vocabulary: false
 ...

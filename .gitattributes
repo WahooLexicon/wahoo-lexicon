@@ -7,3 +7,8 @@ quality/wahoo-user-exclusions-v1.json -text whitespace=cr-at-eol
 candidates/wahoo_main/parent-snapshot.lock.json -text whitespace=cr-at-eol
 candidates/wahoo_main/metadata/batch5-admission/source.lock.json -text whitespace=cr-at-eol
 candidates/wahoo_main/*.gz binary
+
+# Reviewed traditional snapshots are hash-locked; preserve exact source bytes.
+candidates/wahoo_main_traditional/** -text whitespace=cr-at-eol
+# Empty final TSV fields are significant provenance columns.
+candidates/wahoo_main_traditional/*.tsv whitespace=-blank-at-eol
