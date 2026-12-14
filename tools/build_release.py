@@ -9,6 +9,7 @@ import tempfile
 import zipfile
 
 import build_reviewed_trial as trial
+import build_ice_8105 as standard_chars
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGES = {'traditional': ['luna'], 'simplified': [
@@ -86,6 +87,9 @@ def zip_tree(folder, archive):
 def build(destination):
     lock = trial.read_json(ROOT/'release.json')
     version = lock['version']
+    standard_chars.build(ROOT, check=True)
+    if trial.read_json(ROOT/'sources-8105.lock.json')['version'] != version:
+        raise ValueError('Character package version differs from release version')
     if (ROOT/'VERSION').read_text(encoding='utf-8').strip() != version:
         raise ValueError('VERSION does not match release.json')
     for name, digest in lock['inputs'].items():
@@ -146,19 +150,29 @@ def build(destination):
                     for filename in ('LICENSE', 'AUTHORS'):
                         copy(ROOT/'data/upstream/essay'/filename, folder/'licenses/essay'/filename)
             if baseline == 'simplified':
+                chars = ROOT/'candidates/wahoo_ice_8105'
+                copy(chars/'wahoo_ice_8105.dict.yaml', folder/'rime/wahoo_ice_8105.dict.yaml')
+                for filename in ('provenance.tsv', 'manifest.json', 'NOTICE.md'):
+                    copy(chars/filename, folder/'metadata/wahoo_ice_8105'/filename)
+                for filename in ('LICENSE', 'UNICODE-LICENSE', 'upstream_8105_header.txt', 'upstream_custom_phrase_header.txt'):
+                    copy(chars/filename, folder/'licenses/wahoo_ice_8105'/filename)
+                copy(ROOT/'sources-8105.lock.json', folder/'metadata/sources-8105.lock.json')
+                copy(ROOT/'data/upstream/unicode-17.0.0/kTGH.txt', folder/'metadata/wahoo_ice_8105/kTGH.txt')
                 write(folder/'rime/wahoo_simplified.dict.yaml',
                       '---\nname: wahoo_simplified\nversion: "'+version+'"\nsort: by_weight\n'
-                      'use_preset_vocabulary: false\nimport_tables:\n'+
+                      'use_preset_vocabulary: false\nimport_tables:\n  - wahoo_ice_8105\n'+
                       ''.join('  - '+NAMES[p]+'\n' for p in packages)+'...\n')
             write(folder/'rime'/f'wahoo_{baseline}.schema.yaml', schema(baseline, version))
             write(folder/'rime/default.custom.yaml',
                   'patch:\n  schema_list:\n    - schema: wahoo_'+baseline+'\n')
-            names = [NAMES[p]+'.dict.yaml' for p in packages]
+            names = (['wahoo_ice_8105.dict.yaml'] if baseline == 'simplified' else []) + [NAMES[p]+'.dict.yaml' for p in packages]
             write_json(folder/'metadata/profile.json', {
                 'version': version, 'baseline': baseline, 'source': 'luna' if baseline == 'traditional' else 'ice',
                 'schema': 'wahoo_'+baseline, 'dictionaries': names,
                 'automatic_script_conversion': False, 'cross_baseline_loading': False})
             label = '朙月繁体' if baseline == 'traditional' else '雾凇简体'
+            character_note = ('简体包另含独立规范单字表wahoo_ice_8105；字集按Unicode kTGH限定，字音和权重来自雾凇。呣m由同源custom_phrase转入普通字典，保留空权重，不继承置顶优先级。其来源、许可与迁移说明见metadata/wahoo_ice_8105/。\n\n' if baseline == 'simplified' else '')
+            character_license = ('简体单字表的字集依据Unicode kTGH，沿用Unicode License V3；拼音与权重来自雾凇，来源与完整上游声明见metadata/wahoo_ice_8105/及licenses/wahoo_ice_8105/。\n\n' if baseline == 'simplified' else '')
             write(folder/'README.md', f'''# Wahoo Lexicon v{version} · {label}
 
 这是独立词库发布版，尚未接入万豪输入法，也未完成日常词句排序验收。
@@ -170,7 +184,7 @@ def build(destination):
 
 本包仅应用 metadata/overrides.json 和 metadata/exclusions.json 的精确源记录操作。未启用间隔号补充或混合文字原型；繁体包原有 essay 原样保留，其中不能编码的条目仍可能产生上游继承警告。不将尚未核实的补充新增为可输入词条。
 
-来源、逐条映射与许可见 metadata/、licenses/ 和 NOTICE.md。修改读音不转移原权重，排除记录不扩大到同名词。完整源数据和构建代码位于 https://github.com/WahooLexicon/wahoo-lexicon ，对应版本 v{version}；该标签应与本发布一同提供。
+{character_note}来源、逐条映射与许可见 metadata/、licenses/ 和 NOTICE.md。修改读音不转移原权重，排除记录不扩大到同名词。完整源数据和构建代码位于 https://github.com/WahooLexicon/wahoo-lexicon ，对应版本 v{version}；该标签应与本发布一同提供。
 
 从对应源代码运行 python tools/build_release.py --output-dir reports/release-build 可重建两个独立 ZIP。构建不读取历史审校报告；生成的验证与审校报告不属于发布内容。
 ''')
@@ -182,7 +196,7 @@ def build(destination):
 
 雾凇各批次的词形、读音和权重均来自雾凇；万象、白霜、四叶草仅作文本存在性筛选，不提供本包词条字段。源提交和哈希见 metadata/overrides.json 的 inputs。映射先由输出行到候选原行，再由 source-provenance.tsv 到雾凇原行；朙月直接映射到原词典行。
 
-来源仓库、作者和第三方组成声明按随附原文保留。本包不包含万豪输入法闭源程序，也不更改其许可。
+{character_license}来源仓库、作者和第三方组成声明按随附原文保留。本包不包含万豪输入法闭源程序，也不更改其许可。
 ''')
             files = {p.relative_to(folder).as_posix(): trial.sha(p)
                      for p in sorted(folder.rglob('*')) if p.is_file()}

@@ -1,11 +1,14 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "channel": "release",
   "date": "2026-12-14",
   "inputs": {
     "quality/wahoo-user-exclusions-v1.json": "2a07466de88dda3eccc06fc48e2212f652dbf4d9cce3ceac1cda5b616db66319",
     "sources.lock.json": "956516af376758f9982cdb36e894f9fd8bf116eea5620731e6d4ffcc82bd4795",
-    "quality/wahoo-release-overrides-v0.2.0.json": "1e195cf1f8b7d316806b7ff749e33196da6ce28ce751585acb500000991b8453"
+    "quality/wahoo-release-overrides-v0.2.0.json": "1e195cf1f8b7d316806b7ff749e33196da6ce28ce751585acb500000991b8453",
+    "sources-8105.lock.json": "fd258313e60ae7e5b4beae4acac07b376657ecaa5d2b0966cd799f0266a9195b",
+    "candidates/wahoo_ice_8105/manifest.json": "4b60df3e2d0673b689042b37b1b87ca6b564207f33f6cb16f3475c9b40e63dd6",
+    "data/upstream/rime-ice-chars/NOTICE.md": "4724e178c674528bc3fc89a144d741911f732e5f1b21b71c1574c77b769f2c81"
   },
   "dictionary_payload_sha256": {
     "luna": "d236cff5d44d3ef638c2c3656d421c2e7db8b90aad17cbf170a35bb2c2f342f9",

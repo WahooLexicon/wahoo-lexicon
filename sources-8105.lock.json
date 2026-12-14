@@ -1,0 +1,45 @@
+{
+  "schema": "wahoo-standard-characters-v1",
+  "baseline": "simplified",
+  "source": "ice",
+  "version": "0.2.1",
+  "expected_distinct_characters": 8105,
+  "membership": {
+    "file": "data/upstream/unicode-17.0.0/kTGH.txt",
+    "property": "kTGH",
+    "year": 2013,
+    "unicode_version": "17.0.0",
+    "source_url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+    "archive_sha256": "f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e",
+    "member": "Unihan_OtherMappings.txt",
+    "member_sha256": "4fabda168d04a5ac360809a8bfa377fe54e04fbc069ba67cacad4df03d691fa0",
+    "extraction": "Retain exact UTF-8 lines whose second tab-separated field is kTGH; add two attribution comments; LF line endings.",
+    "reference_url": "https://www.unicode.org/reports/tr38/tr38-39.html#kTGH",
+    "official_reference_url": "https://www.gov.cn/gzdt/att/att/site1/20130819/tygfhzb.pdf",
+    "official_reference_sha256": "af85c706a53d3b3bbad818bcce7415ac9a2284ea14f79fe7f54ce1248a7bdac9",
+    "license": "Unicode License V3"
+  },
+  "pronunciations": {
+    "repository": "https://github.com/iDvel/rime-ice",
+    "commit": "31ab2d1b4d0b12e94ec7346d9994998c4b02ff25",
+    "file": "data/upstream/rime-ice-chars/8105.dict.yaml",
+    "upstream_path": "cn_dicts/8105.dict.yaml",
+    "license": "GPL-3.0-only (upstream declaration; retain file-specific attribution)"
+  },
+  "supplement": {
+    "file": "data/upstream/rime-ice-chars/custom_phrase.txt",
+    "upstream_path": "custom_phrase.txt",
+    "expected_text": "呣",
+    "expected_code": "m",
+    "expected_weight": "",
+    "source_line": 27,
+    "policy": "Copy only this exact missing standard character. Preserve code and empty weight; load as ordinary script dictionary entry, not high-priority custom_phrase translator. No transfer of initial_quality or automatic custom-phrase priority."
+  },
+  "files": {
+    "data/upstream/rime-ice-chars/8105.dict.yaml": "1f9a42b91dea6982baee2551981780271aeffd78876662b9c9f324e56b37b120",
+    "data/upstream/rime-ice-chars/custom_phrase.txt": "dd344d785f7244c79fee1a1601cd7f928fb3cce8dad66d3e1dfa4962ba59b0d7",
+    "data/upstream/rime-ice-chars/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "data/upstream/unicode-17.0.0/kTGH.txt": "7b99d7317134f7506b0b77db39f824e17435124a82fa37f92f8ca8f493d95732",
+    "data/upstream/unicode-17.0.0/LICENSE": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+  }
+}

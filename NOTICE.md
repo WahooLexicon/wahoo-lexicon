@@ -43,3 +43,8 @@ candidates/wahoo_ice_clover_extra中的词典记录及逐条来源仅来自固�
 ## v0.2.0 版本包
 
 两个版本包分别输出朙月繁体与雾凇简体。精确修改、隔离与用户不收录操作由quality/wahoo-release-overrides-v0.2.0.json及quality/wahoo-user-exclusions-v1.json定义；权重不变。发布词典仅调整版本及名称头部，并随附逐条来源映射、原作者声明及许可全文。旧dist及原始候选文件保留；版本构建不加入可选补充草案、不进行繁简转换或跨体系合并。
+
+
+## v0.2.1 简体规范单字
+
+新增wahoo_ice_8105独立单字表。拼音与原权重唯一来源为固定提交的雾凇cn_dicts/8105.dict.yaml及custom_phrase.txt中的呣m。字集和规范序号取Unicode 17.0.0 Unihan的kTGH，仅作成员筛选，映射沿用随附Unicode License V3；不提供词库拼音。原始来源声明、GPL全文及Unicode许可均随简体包保留。两套基线仍独立，既有多字词、朙月词典及essay数据不变。

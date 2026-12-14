@@ -2,7 +2,7 @@
 
 面向中文输入法的开放词库。仓库名称：**wahoo-lexicon**。
 
-当前版本：**v0.2.0 词库发布版**。朙月作为繁体基线、雾凇作为简体基线，分别构建和加载。版本构建应用精确记录修正及用户不收录决定；尚未接入万豪输入法，也尚未完成日常词句排序验收。旧 `dist/` 继续保留最初的朙月基线，不是本版本发布包。
+当前版本：**v0.2.1 本地待发布版**。朙月作为繁体基线、雾凇作为简体基线，分别构建和加载。版本构建应用精确记录修正及用户不收录决定；尚未接入万豪输入法，也尚未完成日常词句排序验收。旧 `dist/` 继续保留最初的朙月基线，不是本版本发布包。
 
 ## 版本构建
 
@@ -12,8 +12,8 @@ python tools/build_release.py --output-dir reports/release-build
 
 从仓库中锁定的源文件及修正元数据构建，无需任何历史报告。输出两个独立包：
 
-- `wahoo-lexicon-0.2.0-traditional.zip`：朙月繁体及原配 essay。
-- `wahoo-lexicon-0.2.0-simplified.zip`：三批雾凇来源数据。
+- `wahoo-lexicon-0.2.1-traditional.zip`：朙月繁体及原配 essay。
+- `wahoo-lexicon-0.2.1-simplified.zip`：三批雾凇来源词库及8105个规范单字。
 
 每个包包括带版本号的词典、最小 Rime 测试配置、逐记录映射、许可及构建文件哈希。请分别使用独立测试用户目录；不合并简繁、不自动转字形、不转移权重。未启用间隔号补充和混合文字原型；原有 essay 保持不变。数据源包含的不可编码记录可能产生继承警告。
 
@@ -139,3 +139,10 @@ Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也
 ## 本地修正试验版
 
 [修正元数据](quality/wahoo-overrides-v2.json)按锁定版本和精确记录保存读音修正及分流策略。运行`python tools/build_reviewed_trial.py --output-dir reports/reviewed-trial-local`，可在本地生成保留逐条来源映射的分包试验版；详细行为见[质量工具说明](quality/README.md)。原始候选与正式dist不变，试验版尚未完成全库审校或输入效果验收，本地试验材料保存在reports/；版本词库由独立发布构建按明确文件清单打包，报告不属于发布内容。
+
+
+## 简体规范单字表
+
+简体包导入独立的[wahoo_ice_8105单字表](candidates/wahoo_ice_8105/NOTICE.md)。以Unicode 17.0.0的kTGH序号映射限定《通用规范汉字表》8105个字，保留固定雾凇版本的拼音、权重和多音记录；不从朙月转换或借用。呣m来自同一雾凇版本的custom_phrase.txt，保留空权重，迁入普通词典，不带入短语置顶优先级。
+
+[来源锁](sources-8105.lock.json)与[逐条来源](candidates/wahoo_ice_8105/provenance.tsv)可核验每个字的规范序号、层级和原始行。运行`python tools/build_ice_8105.py --check`检查已生成字表；发布构建自动核验。表内覆盖不等于所有多音读法均完成审校，现有词库的表外多字词仍保留。

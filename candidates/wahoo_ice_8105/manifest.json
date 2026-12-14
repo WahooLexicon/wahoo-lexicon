@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "baseline": "simplified",
+  "source": "ice",
+  "source_lock": "sources-8105.lock.json",
+  "source_lock_sha256": "fd258313e60ae7e5b4beae4acac07b376657ecaa5d2b0966cd799f0266a9195b",
+  "files": {
+    "wahoo_ice_8105.dict.yaml": "e4520dbece3ea3a4087384df26bd16d14fe93bfc319373289e027e08027a7b5b",
+    "provenance.tsv": "f6ef4f98af00483a1c44e97ae4b9ea5c0a28f0a3b84df7d0891f18fdcd040623",
+    "NOTICE.md": "ae590d35a66ce93d9744b1a34fcb77d3c7499470ae4d8aa05edd27d5b52f685d",
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "UNICODE-LICENSE": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96",
+    "upstream_8105_header.txt": "4e842df5ee65e78927ece6af1ef061f85529638112066eae23b4ddd83992fc9d",
+    "upstream_custom_phrase_header.txt": "ffe96d1ca196c50338a91161397eb07682fa3a233e1d5b779908821c3ca8b5ef"
+  }
+}
