@@ -16,3 +16,26 @@ docs/ice-common-candidate-*.md
 # Local working copies of the compressed main dictionary metadata.
 /candidates/wahoo_main/changes.json
 /candidates/wahoo_main/provenance.tsv
+
+# Local development checks and CI are not part of the public source tree.
+/tests/
+/.github/workflows/
+/tools/scan_quality.py
+/tools/scan_baselines.py
+/quality/rules-v1.json
+
+# Unpublished intermediate dictionaries and local preparation tools.
+/candidates/wahoo_ice_batch4/
+/candidates/wahoo_ice_batch5/
+/candidates/wahoo_ice_batch6/
+/candidates/*_reviewed_*/
+/sources-batch4.lock.json
+/sources-batch5.lock.json
+/sources-batch6.lock.json
+/quality/wahoo-batch6-excluded-de-prefix.txt
+/quality/wahoo-batch6-weights.tsv
+/tools/build_ice_batch4.py
+/tools/build_ice_batch5.py
+/tools/build_ice_batch6.py
+/tools/build_reviewed_workcopies.py
+/tools/build_traditional_opencc.py

@@ -2,7 +2,7 @@
 
 面向中文输入法的开放词库。仓库名称：**wahoo-lexicon**。
 
-当前构建版本：**v0.4.0**（源码准备完成，尚未发布 GitHub Release）。朙月作为繁体基线、雾凇作为简体基线，分别构建和加载。版本构建应用精确记录修正及用户不收录决定；尚未接入万豪输入法，也尚未完成日常词句排序验收。旧 `dist/` 继续保留最初的朙月基线，不是本版本发布包。
+当前发布版本：**v0.4.0**。朙月作为繁体基线、雾凇作为简体基线，分别构建和加载。版本构建应用精确记录修正及用户不收录决定；尚未接入万豪输入法，也尚未完成日常词句排序验收。旧 `dist/` 继续保留最初的朙月基线，不是本版本发布包。
 
 ## 版本构建
 
@@ -17,7 +17,7 @@ python tools/build_release.py --output-dir reports/release-build
 
 每个包包括带版本号的词典、最小 Rime 测试配置、逐记录映射、许可及构建文件哈希。请分别使用独立测试用户目录；不合并简繁、运行时不自动转字形、不跨体系转移权重。繁体词典及 essay 已按批准方案完成 OpenCC s2t 字形整理与本体系内去重，词典保留精确字形例外并接入历史审校决定；发布构建直接核验并打包固定工作副本，无需安装 OpenCC。未启用间隔号补充和混合文字原型。数据源包含的不可编码记录可能产生继承警告。
 
-[版本锁](release.json)、[修正配置](quality/wahoo-release-overrides-v0.2.0.json)与[用户排除配置](quality/wahoo-user-exclusions-v1.json)可复现发布内容。仅两个词库 ZIP 及 `SHA256SUMS` 属于下载资产；审校、比较、统计和验证报告全部保留本地，不上传 GitHub。
+[版本锁](release.json)、[修正配置](quality/wahoo-release-overrides-v0.2.0.json)与[用户排除配置](quality/wahoo-user-exclusions-v1.json)可复现发布内容。仅两个词库 ZIP 及 `SHA256SUMS` 属于下载资产。
 
 ## 初始基线
 
@@ -32,11 +32,11 @@ An open Chinese input-method lexicon based on a pinned Luna Pinyin snapshot, wit
 | 重复词语＋读音组合 | 0 |
 | essay 预设词汇／频次记录 | 442,532 |
 
-这些数量属于不同数据集，不能相加作为“独立词条总量”。精确版本和 SHA-256 见 [sources.lock.json](sources.lock.json)。统计报告仅在本地生成，不提交GitHub。
+这些数量属于不同数据集，不能相加作为“独立词条总量”。精确版本和 SHA-256 见 [sources.lock.json](sources.lock.json)。
 
 ## 构建与检查
 
-需要 Python 3.10 或更新版本，无第三方依赖。
+完整版本发布构建需要 Python 3.12，无第三方依赖。以下命令仅重建历史朙月基线。
 
 ```sh
 python tools/build.py
@@ -47,9 +47,9 @@ python tools/build.py --check
 
 - `dist/wahoo_core.dict.yaml`：字典名改为 `wahoo_core`，增加来源说明；词条内容不变，文本行尾统一为 LF。
 - `dist/essay.txt`：配套上游预设词汇和频次数据，逐字节保留。
-- `reports/baseline.json`：统计、输出哈希及已知限制，仅本地保存。
+- `reports/baseline.json`：统计、输出哈希及已知限制。
 
-CI 使用 `--check` 检查提交的产物是否与固定输入完全一致。
+`--check` 可在本地检查提交的产物是否与固定输入完全一致。
 
 ## 在 Rime 中试验
 
@@ -71,7 +71,7 @@ data/upstream/       原样上游数据、许可和作者声明
 sources.lock.json    上游提交号、路径、校验值
 tools/build.py       可重复构建与结构校验
 dist/                供试验使用的生成数据
-reports/             本地统计报告（Git忽略）
+reports/             构建生成的统计报告
 licenses/            GPL 补充许可全文
 NOTICE.md            来源、修改与许可范围
 CONTRIBUTING.md      数据贡献和纠错规则
@@ -90,12 +90,12 @@ Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也
 
 **朙月作为繁体基线，雾凇作为简体基线，两条线独立维护，互不取代。** 比较键只用于差异复核与关联，不用于覆盖另一方的词形、读音或权重。每项修正必须对应本基线的具体记录和适用依据；跨基线不同不等于错误。基线名称是维护分工，不表示源文件每个字形都是纯繁或纯简。
 
-## 80万简繁基础词库建设
+## 数据建设规范与历史候选
 
 - [核心数据标准 v0.1](docs/core-data-standard-v0.1.md)：计数口径、简繁地区规则、来源与审核字段。
 - [分析流程](analysis/README.md)：固定输入、独立缓存及复现说明。
 
-当前是候选研究阶段，尚未筛出80万词成品，现有 dist 仍为朙月原始基线。
+早期“80万”目标已取消，后续以约30万词的主词库为整理方向；这一目标不代表当前实际词条数量。现有 `dist/` 仍为历史朙月基线，当前发行内容以版本包及两套主词库为准。
 
 ## 雾凇交集候选包
 
@@ -116,7 +116,7 @@ Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也
 - [构建清单](candidates/wahoo_ice_frost_extra/manifest.json)
 - [固定输入与第一批排除版本](analysis/ice-frost.lock.json)
 
-安装requirements-analysis.txt后运行`python tools/build_ice_frost_extra.py --fetch`；已有缓存可省略`--fetch`。使用`--check`重建比较。与朙月的重复、字形差异和新增读音仅做标记，尚未正式合入dist。统计报告仅在本地reports/保存。
+安装requirements-analysis.txt后运行`python tools/build_ice_frost_extra.py --fetch`；已有缓存可省略`--fetch`。使用`--check`重建比较。与朙月的重复、字形差异和新增读音仅做标记，尚未正式合入dist。
 
 ## 第三批雾凇候选成果
 
@@ -127,18 +127,11 @@ Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也
 - [构建清单](candidates/wahoo_ice_clover_extra/manifest.json)
 - [固定输入与前两批排除版本](analysis/ice-clover.lock.json)
 
-来源表区分基础词典匹配与仅扩展词典匹配，保留与朙月的重复、字形和新增读音标记。安装requirements-analysis.txt后运行`python tools/build_ice_clover_extra.py --fetch`；已有缓存可省略`--fetch`，`--check`可重建比较。候选包尚未合入正式dist，统计报告仅在本地reports/保存。
-
-## 质量扫描与审核队列
-
-简繁双体系必须独立：朙月作为繁体基线，雾凇作为简体基线，分别审校、构建和加载；不得合并为一个默认词库，不得跨体系去重、合并权重或互相替代。词条含有繁体字不代表自动迁入繁体体系，来源归属继续保留。
-
-[质量扫描说明](quality/README.md)介绍朙月基线及三批候选的全量检查、问题优先级和可复现抽样。当前优先运行`python tools/scan_baselines.py --output-dir reports/baseline-review-local`，分别生成朙月繁体和雾凇简体的审核队列；跨基线差异另存对照表，不用于互相覆盖。原`tools/scan_quality.py`保留用于早期混合比较；规则配置见[quality/rules-v1.json](quality/rules-v1.json)。扫描保留全部原始记录，所有比较组均为待审，不自动删除、改音、调权或合入dist。全部生成的分析和审核材料只保存于reports/，不提交GitHub。
-
+来源表区分基础词典匹配与仅扩展词典匹配，保留与朙月的重复、字形和新增读音标记。安装requirements-analysis.txt后运行`python tools/build_ice_clover_extra.py --fetch`；已有缓存可省略`--fetch`，`--check`可重建比较。候选包尚未合入正式dist，
 
 ## 本地修正试验版
 
-[修正元数据](quality/wahoo-overrides-v2.json)按锁定版本和精确记录保存读音修正及分流策略。运行`python tools/build_reviewed_trial.py --output-dir reports/reviewed-trial-local`，可在本地生成保留逐条来源映射的分包试验版；详细行为见[质量工具说明](quality/README.md)。原始候选与正式dist不变，试验版尚未完成全库审校或输入效果验收，本地试验材料保存在reports/；版本词库由独立发布构建按明确文件清单打包，报告不属于发布内容。
+[修正元数据](quality/wahoo-overrides-v2.json)按锁定版本和精确记录保存读音修正及分流策略。运行`python tools/build_reviewed_trial.py --output-dir reports/reviewed-trial-local`，可在本地生成保留逐条来源映射的分包试验版；详细行为见[质量工具说明](quality/README.md)。原始候选与正式dist不变，试验版尚未完成全库审校或输入效果验收，试验输出位于 `reports/`；版本词库由独立发布构建生成。
 
 
 ## 简体规范单字表

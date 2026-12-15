@@ -1,5 +1,7 @@
 # Wahoo Lexicon 核心数据标准 v0.1（草案）
 
+> 历史设计规范：文中的80万目标为早期规划，已取消；当前整理方向为约30万词。公开文件边界以[公开范围规范](public-source-policy.md)为准。
+
 日期：2026-12-13。状态：候选分析标准，尚未完成80万词筛选或输入法验收。
 
 ## 1. 目标与统计口径
@@ -68,9 +70,8 @@ analysis/candidates.lock.json锁定调查输入；下载缓存位于忽略目录
 
 ```sh
 python -m pip install -r requirements-analysis.txt
-python -m unittest discover -s tests -v
 python tools/analyze_candidates.py --fetch
 python tools/build.py --check
 ```
 
-分析工具对固定输入校验SHA-256，输出reports/core-candidates-2026-12-13.json。未缓存时--fetch下载固定提交文件；已有文件校验失败会报错，不自动覆盖。OpenCC版本写入报告；复现应安装锁定版本。完整分析包含百万级文本转换，耗时与内存需求高于基础构建，默认CI仅运行小型规则测试和原始基线校验。
+分析工具对固定输入校验SHA-256，输出reports/core-candidates-2026-12-13.json。未缓存时--fetch下载固定提交文件；已有文件校验失败会报错，不自动覆盖。OpenCC版本写入报告；复现应安装锁定版本。完整分析包含百万级文本转换，耗时与内存需求高于基础构建，测试、内部扫描规则及 CI 仅保留本地；公开构建不依赖这些文件。

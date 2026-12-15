@@ -8,7 +8,6 @@
 
 ```sh
 python -m pip install -r requirements-analysis.txt
-python -m unittest discover -s tests -v
 python tools/analyze_candidates.py --fetch
 python tools/build_ice_common.py
 python tools/build_ice_common.py --check
@@ -23,7 +22,7 @@ python tools/build.py --check
 
 分析和增量统计仅输出到本地`reports/`，不得提交或上传GitHub。构建清单保存输入及输出的追溯元数据，不包含分析统计。`--check`在临时目录重建候选并比较文件，不要求本地报告存在。
 
-默认CI只运行小型规则测试及朙月基线校验，不下载全量候选，不上传报告。
+测试、内部质量扫描及 CI 配置仅保留在维护者本地；公开构建不依赖它们。
 
 ## 第二批候选构建
 
@@ -39,6 +38,6 @@ python tools/build.py --check
 
 缺少四叶草缓存时，`--fetch`下载锁定发布归档，核验归档、默认入口及各词典哈希，仅读取指定文件。已有缓存校验失败时不会覆盖。输出为candidates/wahoo_ice_clover_extra中的词典、逐条来源、许可和构建清单；`--check`重建比较全部产物。统计只在本地reports/生成，不提交GitHub，CI不依赖报告。
 
-## 候选质量扫描
+## 公开与本地边界
 
-安装分析依赖并缓存锁定雾凇base/ext后，运行`python tools/scan_quality.py`检查朙月及三批候选。工具逐条验证雾凇原始字段与来源行号，生成P0/P1/P2复核队列及未标记组的分层样本；全部输出只在本地reports/下。规则和数据结构见[质量扫描说明](../quality/README.md)。扫描不批准或删除词条，不调整权重，也不修改正式dist。
+来源锁、候选构建和共用解析工具继续公开。内部质量扫描程序、扫描规则、测试及全部审核报告仅保留本地；公开构建不要求这些文件。见[公开范围规范](../docs/public-source-policy.md)。
