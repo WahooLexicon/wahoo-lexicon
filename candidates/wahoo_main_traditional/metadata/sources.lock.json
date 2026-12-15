@@ -18,6 +18,20 @@
       "file": "data/upstream/essay/essay.txt",
       "sha256": "4a98ecb5eb6e1ca4d8fdb13c13610679f6993af0fbc02e98e1a05b4e8b7653b8",
       "commit": "d66bbe56e9a48dc54032fc6bbb514fb9a805b603"
+    },
+    {
+      "id": "doubao-20261215",
+      "file": "metadata/doubao-20261215/source.lock.json",
+      "path_base": "package",
+      "sha256": "e7190da3b5c49af18e070857e128da04c30b324f62f2839bb52996b4fb21945c",
+      "role": "user_prepared_traditional_supplement_not_upstream_luna"
+    },
+    {
+      "id": "supplement-20261215",
+      "file": "metadata/supplement-20261215/source.lock.json",
+      "path_base": "package",
+      "sha256": "4cab8de004b69dfaf6b4ff715ff872937715ee51aef74dac9a365e6acdad98bb",
+      "role": "user_supplied_traditional_supplement_not_upstream_luna"
     }
   ]
 }

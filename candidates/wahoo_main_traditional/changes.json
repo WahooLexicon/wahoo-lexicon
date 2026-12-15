@@ -1,11 +1,11 @@
 {
   "baseline": "traditional",
   "source": "luna",
-  "method": "Retain the reviewed OpenCC conversion; apply exact Luna source-record historical decisions; retain source membership on equal-weight duplicate keys.",
+  "method": "Retain the reviewed OpenCC conversion; apply exact Luna source-record historical decisions; retain source membership on equal-weight duplicate keys. Append separately attributed user-prepared traditional entries; preserve all prior records and weights.",
   "parent_conversion_metadata": "metadata/parent-conversion-changes.json",
   "historical_review_decisions": "review_changes.json",
   "output_provenance": "provenance.tsv",
-  "weight_policy": "No weight addition or transfer; unchanged selected source weights.",
+  "weight_policy": "Preserve existing source weights without addition or transfer; each supplemental admission records its explicit weights and assignment policy in per-record provenance.",
   "luna_reviewed_overrides": [
     {
       "source_line": 49062,
@@ -1661,6 +1661,22 @@
       ],
       "selected_parent_output_line": 25970,
       "weight_policy": "equal original weights; no addition"
+    }
+  ],
+  "admissions": [
+    {
+      "id": "doubao-20261215",
+      "operation": "append_unique_text_code",
+      "source_lock": "metadata/doubao-20261215/source.lock.json",
+      "records": "metadata/doubao-20261215/entries.tsv",
+      "provenance": "metadata/doubao-20261215/provenance.jsonl"
+    },
+    {
+      "id": "supplement-20261215",
+      "operation": "append_unique_text_code",
+      "source_lock": "metadata/supplement-20261215/source.lock.json",
+      "records": "metadata/supplement-20261215/entries.tsv",
+      "provenance": "metadata/supplement-20261215/provenance.jsonl"
     }
   ]
 }

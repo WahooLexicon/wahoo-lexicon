@@ -1,0 +1,26 @@
+{
+  "schema": "wahoo-traditional-admission-v1",
+  "id": "supplement-20261215",
+  "baseline": "traditional",
+  "date": "2026-12-15",
+  "source_kind": "user_supplied_supplement_text",
+  "role": "Supplement to the Luna baseline; not upstream Luna records.",
+  "prepared_input": {
+    "name": "补充.txt",
+    "sha256": "7b27047c2803283527a21368692e5563c7fe13fbf26269f9ae87fa850df84dd2"
+  },
+  "parent_dictionary_sha256": "0523e70e4aae15eb2111f96a070b9db76f7bf9235d1606a3388312cd6a487c13",
+  "parent_dictionary_bytes": 1109134,
+  "essay_sha256": "8dd4bb5a200eecbfe1d333b329f464cccad70dea2269d18d7f1f077f202d90bb",
+  "files": {
+    "entries.tsv": "905a700f9b999189d9c6c0d1669b0eaa3b9e6375fe161719bcb40eeb87247f4b",
+    "provenance.jsonl": "5262587f32c8e07b6338dc94cf43b1c9e96a79900c637de4c75e7866d8491f58"
+  },
+  "operations": [
+    "Admit the 29 exact forms requested by the user after the 34-term inclusion audit.",
+    "Assign pinyin using reviewed traditional related forms, the prior supplied pinyin table, or explicit manual supplementation as recorded per entry.",
+    "Use positive exact traditional essay frequencies when present; otherwise continue the prior supplement default weight of 500.",
+    "Preserve supplied spellings, all prior records and weights, and the entire essay."
+  ],
+  "verification_scope": "Structural, source-lock and exact-record checks; supplied form admission does not claim independent resolution of all linguistic concerns."
+}

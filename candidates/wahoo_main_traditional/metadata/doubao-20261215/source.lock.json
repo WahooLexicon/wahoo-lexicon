@@ -1,0 +1,27 @@
+{
+  "schema": "wahoo-traditional-admission-v1",
+  "id": "doubao-20261215",
+  "baseline": "traditional",
+  "date": "2026-12-15",
+  "source_kind": "user_supplied_prepared_word_lists",
+  "role": "Supplement to the Luna baseline; not upstream Luna records.",
+  "prepared_input": {
+    "name": "繁体新词表.csv",
+    "sha256": "0d2953e595df6dfe904c07231be7b81c1e92d917214c86b34666b675d39ec2c0"
+  },
+  "selected_weight_table_sha256": "d28b47c2bf1d6b5cfd06de474f0849cee3f6af9bb98655d1f0ce780dfca7072e",
+  "parent_dictionary_sha256": "6e825172f1beb38146ee6df089b9e50b58e1ea03d2fe3da87c177fd2729137e0",
+  "parent_dictionary_bytes": 861561,
+  "files": {
+    "entries.tsv": "1edecdabd33fa7666ae3ed5b6436bb9dc471711aa678bde562be42aff7c1440e",
+    "provenance.jsonl": "8ca309417fe7215c3da926f17a1a05ba07818283727960f828727bef1eaab7a7"
+  },
+  "operations": [
+    "Retain user-prepared s2t word forms; no conversion during admission.",
+    "Restore original source pinyin by full-word or exact segmented-source alignment.",
+    "Apply explicit user de-to-di overrides for the two named terms.",
+    "Apply user-selected numeric weights; preserve all existing dictionary entries and essay."
+  ],
+  "selection_policy": "Append unique text/code pairs; defer unresolved same-word pronunciation differences, flagged forms and invalid codes.",
+  "verification_scope": "Structural and provenance checks; not a claim that every supplied pronunciation or source-grade label has independent linguistic verification."
+}

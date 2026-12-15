@@ -112,6 +112,12 @@ TRADITIONAL_METADATA = (
     'metadata/parent-conversion-changes.json', 'metadata/parent-sources.lock.json',
     'metadata/reviewed-parent.lock.json', 'metadata/routed-current-records.json',
     'metadata/sources.lock.json',
+    'metadata/doubao-20261215/entries.tsv',
+    'metadata/doubao-20261215/provenance.jsonl',
+    'metadata/doubao-20261215/source.lock.json',
+    'metadata/supplement-20261215/entries.tsv',
+    'metadata/supplement-20261215/provenance.jsonl',
+    'metadata/supplement-20261215/source.lock.json',
 )
 TRADITIONAL_LICENSES = (
     'licenses/luna/LICENSE', 'licenses/luna/AUTHORS',
@@ -223,9 +229,10 @@ def build(destination):
             else:
                 details = ('繁体包加载已审校的朙月工作副本及其配套 essay，沿用上游 LGPL 第3版声明。'
                            '词典和 essay 已按批准方案完成 OpenCC s2t 字形整理及本体系内去重；'
-                           '词典另有精确记录字形例外、读音修正和不收录决定。发布构建不再运行转换。'
+                           '词典另有精确记录字形例外、读音修正和不收录决定。发布构建不再运行转换。\n\n'
+                           '本版新增繁体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。\n\n'
                            '逐条来源和改动见 metadata/wahoo_main_traditional/ 的 provenance.tsv、'
-                           'essay.provenance.tsv、changes.json 和 review_changes.json。'
+                           'essay.provenance.tsv、changes.json、review_changes.json 及 metadata/ 下各补充批次。'
                            '其中 metadata/ 保存历史来源锁和转换记录，历史路径及哈希指向当时快照；'
                            'manifest.json 描述当前工作副本，发布文件以根目录 build-manifest.json 为准。')
             write(folder/'README.md', f'''# Wahoo Lexicon v{version} · {label}
@@ -250,7 +257,7 @@ def build(destination):
             write_json(folder/'build-manifest.json', {
                 'version': version, 'channel': lock['channel'], 'baseline': baseline,
                 'source_repository': 'https://github.com/WahooLexicon/wahoo-lexicon',
-                'source_tag': 'v'+version, 'release_lock_sha256': trial.sha(ROOT/'release.json'),
+                'source_tag': 'v'+version if lock['channel']=='release' else None, 'release_lock_sha256': trial.sha(ROOT/'release.json'),
                 'builder_sha256': trial.sha(Path(__file__)), 'files': files})
             zip_tree(folder, stage/(folder.name+'.zip'))
         write(stage/'SHA256SUMS', ''.join(trial.sha(p)+'  '+p.name+'\n' for p in sorted(stage.glob('*.zip'))))

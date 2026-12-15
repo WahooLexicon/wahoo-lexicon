@@ -2,7 +2,9 @@
 
 面向中文输入法的开放词库。仓库名称：**wahoo-lexicon**。
 
-当前发布版本：**v0.4.0**。朙月作为繁体基线、雾凇作为简体基线，分别构建和加载。版本构建应用精确记录修正及用户不收录决定；尚未接入万豪输入法，也尚未完成日常词句排序验收。旧 `dist/` 继续保留最初的朙月基线，不是本版本发布包。
+当前发布版本：**v0.5.0**。朙月作为繁体基线、雾凇作为简体基线，分别构建和加载。版本构建应用精确记录修正及用户不收录决定；尚未接入万豪输入法，也尚未完成日常词句排序验收。旧 `dist/` 继续保留最初的朙月基线，不是本版本发布包。
+
+本版繁体主词库新增 **7,561** 条词语读音记录，共 **75,086** 条。复现已发布的 v0.4.0 请使用对应 Git 标签。
 
 ## 版本构建
 
@@ -12,8 +14,8 @@ python tools/build_release.py --output-dir reports/release-build
 
 从仓库中锁定的源文件及修正元数据构建，无需任何历史报告。输出两个独立包：
 
-- `wahoo-lexicon-0.4.0-traditional.zip`：已整理并审校的朙月繁体工作副本及配套 essay。
-- `wahoo-lexicon-0.4.0-simplified.zip`：万豪主词库和独立的 8105 字规范单字表。
+- `wahoo-lexicon-0.5.0-traditional.zip`：已整理并审校的朙月繁体工作副本及配套 essay。
+- `wahoo-lexicon-0.5.0-simplified.zip`：万豪主词库和独立的 8105 字规范单字表。
 
 每个包包括带版本号的词典、最小 Rime 测试配置、逐记录映射、许可及构建文件哈希。请分别使用独立测试用户目录；不合并简繁、运行时不自动转字形、不跨体系转移权重。繁体词典及 essay 已按批准方案完成 OpenCC s2t 字形整理与本体系内去重，词典保留精确字形例外并接入历史审校决定；发布构建直接核验并打包固定工作副本，无需安装 OpenCC。未启用间隔号补充和混合文字原型。数据源包含的不可编码记录可能产生继承警告。
 
@@ -142,8 +144,12 @@ Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也
 
 ## 万豪简体主词库工作副本
 
-[主词库](candidates/wahoo_main/wahoo_main.dict.yaml)保留雾凇来源的词语和审校读音，并采用整理后的权重。v0.4.0 简体包继续仅加载 `wahoo_ice_8105` 和 `wahoo_main`。从旧版升级时，请使用新包的入口文件，避免重复加载前三批候选词库。请参阅[来源和使用说明](candidates/wahoo_main/NOTICE.md)。
+[主词库](candidates/wahoo_main/wahoo_main.dict.yaml)保留雾凇来源的词语和审校读音，并采用整理后的权重。简体包仅加载 `wahoo_ice_8105` 和 `wahoo_main`。从旧版升级时，请使用新包的入口文件，避免重复加载前三批候选词库。请参阅[来源和使用说明](candidates/wahoo_main/NOTICE.md)。
 
 ## 万豪繁体主词库工作副本
 
-[繁体主词库](candidates/wahoo_main_traditional/wahoo_main_traditional.dict.yaml)以锁定的朙月原版为基础，保存字形整理、精确记录修正和分流后的结果。[来源与修改说明](candidates/wahoo_main_traditional/NOTICE.md)及该目录的逐条来源、改动记录支持追溯。v0.4.0 繁体包从此副本构建，配套 essay 使用同一整理流程的结果。历史来源锁中的路径和哈希描述当时快照，不是当前发布文件；当前文件按版本锁和发布包根目录 build-manifest.json 核验。
+[繁体主词库](candidates/wahoo_main_traditional/wahoo_main_traditional.dict.yaml)以锁定的朙月原版为基础，保留原有繁体记录和配套 essay，并追加本版新词。
+
+本版新增繁体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。
+
+[来源与修改说明](candidates/wahoo_main_traditional/NOTICE.md)及逐条来源元数据支持追溯，发布文件可按随包的 `build-manifest.json` 核验。

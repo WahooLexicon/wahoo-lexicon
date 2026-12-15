@@ -1,19 +1,19 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "channel": "release",
   "date": "2026-12-15",
   "inputs": {
     "quality/wahoo-user-exclusions-v1.json": "2a07466de88dda3eccc06fc48e2212f652dbf4d9cce3ceac1cda5b616db66319",
     "sources.lock.json": "956516af376758f9982cdb36e894f9fd8bf116eea5620731e6d4ffcc82bd4795",
     "quality/wahoo-release-overrides-v0.2.0.json": "1e195cf1f8b7d316806b7ff749e33196da6ce28ce751585acb500000991b8453",
-    "sources-8105.lock.json": "5ab62e73c605ec89f32b70222c6282554c66f775b03508c0c60b8e325f864099",
-    "candidates/wahoo_ice_8105/manifest.json": "7d048248062e711823d8d7efa343ff21a1e92668ac8957e153487c1f59572a46",
+    "sources-8105.lock.json": "50b02219baa8ba3879f964ac86d621c43a728249585560646d361de18505d99d",
+    "candidates/wahoo_ice_8105/manifest.json": "14fa370d7f01b21adc9ba0108976eff3bc53bc7afdbcfbe12c658461247e22ab",
     "data/upstream/rime-ice-chars/NOTICE.md": "4724e178c674528bc3fc89a144d741911f732e5f1b21b71c1574c77b769f2c81",
     "candidates/wahoo_main/manifest.json": "d52e98f910e8c8e4b4f73d6e8960291b4901e36bc3307152f5938c847d215537",
-    "candidates/wahoo_main_traditional/manifest.json": "a1fb147196dc49d3ea729a4e75e7ce763e02bcefcb2bd0d96ac3f64434223694"
+    "candidates/wahoo_main_traditional/manifest.json": "00dbcf03831511dc89af7e718988163b38fa6976973124d9df6ea633f3b2166d"
   },
   "dictionary_payload_sha256": {
-    "luna": "4f833e9717b55985246823929fea11a95019f9e7ddcf90595ed5686bb3fa8da5",
+    "luna": "9c2fa3133d096ebb5ed4d1a351f2c2f555f5770efffbc2604c4b24819127c73c",
     "wahoo_ice_8105": "e76a95e4dabada97e8b171f6e0a9ae6ad9b0463f16e0d884d9b09506d3d11cac",
     "wahoo_main": "9a6826cb1a6117b6fd021d8486ba3d1fb31541ef43f5b00aa5ea0aca4a2d8d50"
   },
@@ -30,7 +30,7 @@
     "source": "luna",
     "text_conversion": "OpenCC s2t",
     "opencc_version": "1.4.2",
-    "scope": "prebuilt traditional dictionary and essay only",
+    "scope": "Prebuilt reviewed Luna dictionary and essay, plus separately attributed user-prepared traditional additions.",
     "exact_record_exceptions": true,
     "historical_review_decisions": true,
     "cross_baseline_conversion": false

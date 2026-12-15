@@ -1,7 +1,7 @@
 {
   "package": "wahoo_main_traditional",
-  "version": "2026.12.14",
-  "status": "reviewed_working_copy_not_released",
+  "version": "2026.12.15",
+  "status": "release_ready",
   "baseline": "traditional",
   "source": "luna",
   "dictionary": "wahoo_main_traditional.dict.yaml",
@@ -11,9 +11,9 @@
   "changes": "changes.json",
   "review_changes": "review_changes.json",
   "parent_reviewed_package": "wahoo_main_traditional_reviewed_20261214",
-  "method": "Promote verified reviewed output, preserving original working-copy identity and all exact source-record decisions.",
+  "method": "Preserve the reviewed Luna snapshot and essay; append separately attributed user-prepared traditional entries with explicit weights.",
   "artifacts": {
-    "changes.json": "1d56626df2cf773d4d7d9fb46c30faea5b8f618560aff68527e6b92f0b7acbca",
+    "changes.json": "6424cc6109e847d4a0852948123a6949e41bdcf8309de95dace1cd0ca27f2dfa",
     "essay.provenance.tsv": "a9df8706bb9e73ef9059ddf588b06cf7c22a75d79460b74514641d8e512be36f",
     "essay.txt": "8dd4bb5a200eecbfe1d333b329f464cccad70dea2269d18d7f1f077f202d90bb",
     "LICENSE": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
@@ -26,11 +26,17 @@
     "metadata/parent-sources.lock.json": "3071877550ce7627127f3d67cfcb4b1b9141d98660c43376d5020c65ecaf7769",
     "metadata/reviewed-parent.lock.json": "94787e8df62e505b2f83f258dedd95879c759216cde11b67ca778cfaf55d7c7d",
     "metadata/routed-current-records.json": "4140d63c6138696fdc4c4c00b8df3a365d8e606f1013532861ce47db47c99309",
-    "metadata/sources.lock.json": "c10c70f42c77ee26450af4c32639b98c328080a2a55b89c65f0e52e65b2f6129",
-    "NOTICE.md": "9c54102dbc454d3cf28a500bf9de33678b76496ca8d64be5c4930f6c4e0b14b8",
-    "provenance.tsv": "7c087cedc8db17e56942584897c6fac2217d8e1aae6ea4d34a164c5357912bb0",
+    "metadata/sources.lock.json": "7c5c507ddcc6e19667f451cba443f1cc482078952e85999aa235b1fa85090000",
+    "NOTICE.md": "9c1611f2dd99d0c1965bfe7f529fff1052f03563953aa963cd3d43bc9983a4b1",
+    "provenance.tsv": "d2233e3bb11e30b778b6c6b942baeb673d0e376e3ca66d7e175b8363eae65c73",
     "review_changes.json": "9b66b65ccee6245dc17fde14fc7db55a11e04afcc4aa2f61fc13874e2b807a13",
-    "wahoo_main_traditional.dict.yaml": "6e825172f1beb38146ee6df089b9e50b58e1ea03d2fe3da87c177fd2729137e0",
-    "wahoo_main_traditional.schema.yaml": "b92a1a71ca17106f71e73e8ff15d2242162a6fd998160fced6c819d8952845f1"
+    "wahoo_main_traditional.dict.yaml": "7d526e570247f64b7728a66b4b996faacbc6e5471f00fd9de46484051dd65d31",
+    "wahoo_main_traditional.schema.yaml": "b92a1a71ca17106f71e73e8ff15d2242162a6fd998160fced6c819d8952845f1",
+    "metadata/doubao-20261215/entries.tsv": "1edecdabd33fa7666ae3ed5b6436bb9dc471711aa678bde562be42aff7c1440e",
+    "metadata/doubao-20261215/provenance.jsonl": "8ca309417fe7215c3da926f17a1a05ba07818283727960f828727bef1eaab7a7",
+    "metadata/doubao-20261215/source.lock.json": "e7190da3b5c49af18e070857e128da04c30b324f62f2839bb52996b4fb21945c",
+    "metadata/supplement-20261215/entries.tsv": "905a700f9b999189d9c6c0d1669b0eaa3b9e6375fe161719bcb40eeb87247f4b",
+    "metadata/supplement-20261215/provenance.jsonl": "5262587f32c8e07b6338dc94cf43b1c9e96a79900c637de4c75e7866d8491f58",
+    "metadata/supplement-20261215/source.lock.json": "4cab8de004b69dfaf6b4ff715ff872937715ee51aef74dac9a365e6acdad98bb"
   }
 }
