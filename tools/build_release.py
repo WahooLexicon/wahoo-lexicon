@@ -83,6 +83,13 @@ def zip_tree(folder, archive):
                 z.writestr(info, p.read_bytes(), compresslevel=9)
 
 
+SIMPLIFIED_SUPPLEMENT_METADATA = (
+    'metadata/doubao-simplified-20261215/entries.tsv',
+    'metadata/doubao-simplified-20261215/provenance.jsonl',
+    'metadata/doubao-simplified-20261215/source.lock.json',
+)
+
+
 def copy_main(folder, lock):
     source = ROOT/'candidates/wahoo_main'
     manifest = trial.read_json(source/'manifest.json')
@@ -98,6 +105,9 @@ def copy_main(folder, lock):
                 raise ValueError('Invalid compressed main metadata: '+name)
         copy(archive, metadata/archive.name)
     for name in ['manifest.json', 'NOTICE.md', 'parent-snapshot.lock.json']:
+        copy(source/name, metadata/name)
+    # Only exact source/reproduction metadata, never local reports.
+    for name in SIMPLIFIED_SUPPLEMENT_METADATA:
         copy(source/name, metadata/name)
     for name in ['LICENSE', 'upstream_base.dict_header.txt', 'upstream_ext.dict_header.txt']:
         copy(source/name, folder/'licenses/wahoo_main'/name)
@@ -221,7 +231,10 @@ def build(destination):
             label = '朙月繁体' if baseline == 'traditional' else '雾凇简体'
             if baseline == 'simplified':
                 details = ('简体入口只加载 wahoo_ice_8105 和 wahoo_main。升级时请移除旧方案中对前三批候选库的导入，以免重复加载。\n\n'
-                           '主词库来自雾凇，部分读音经过审校，部分权重按用户提供的对比表或同词已有读音调整。'
+                           '主词库以雾凇为基线，保留既有记录，并接入独立署名的简体新词及初始权重。'
+                           '本版新增简体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。'
+                           '新增词的精确来源及修改见 metadata/wahoo_main/metadata/doubao-simplified-20261215/。'
+                           '部分词条保留英文或数字编码；随包最小测试方案仅配置字母输入，含数字编码的词条需要输入方案另行支持。'
                            '逐行来源和改动记录位于 metadata/wahoo_main/ 下的 provenance.tsv.gz 和 changes.json.gz。'
                            '该目录中的 manifest.json 描述源快照，发布包文件请按根目录 build-manifest.json 核验。\n\n'
                            '规范单字取自雾凇。呣 m 取自同版本 custom_phrase.txt，保留空权重。'
@@ -230,7 +243,7 @@ def build(destination):
                 details = ('繁体包加载已审校的朙月工作副本及其配套 essay，沿用上游 LGPL 第3版声明。'
                            '词典和 essay 已按批准方案完成 OpenCC s2t 字形整理及本体系内去重；'
                            '词典另有精确记录字形例外、读音修正和不收录决定。发布构建不再运行转换。\n\n'
-                           '本版新增繁体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。\n\n'
+                           'v0.5.0 新增繁体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。\n\n'
                            '逐条来源和改动见 metadata/wahoo_main_traditional/ 的 provenance.tsv、'
                            'essay.provenance.tsv、changes.json、review_changes.json 及 metadata/ 下各补充批次。'
                            '其中 metadata/ 保存历史来源锁和转换记录，历史路径及哈希指向当时快照；'

@@ -2,7 +2,7 @@
   "schema": "wahoo-standard-characters-v1",
   "baseline": "simplified",
   "source": "ice",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "expected_distinct_characters": 8105,
   "membership": {
     "file": "data/upstream/unicode-17.0.0/kTGH.txt",

@@ -1,0 +1,53 @@
+{
+  "schema": "wahoo-simplified-admission-v1",
+  "id": "doubao-simplified-20261215",
+  "baseline": "simplified",
+  "date": "2026-12-15",
+  "source_kind": "user_supplied_prepared_word_lists",
+  "role": "Separately attributed supplement to the Ice baseline; not upstream Ice records.",
+  "prepared_input": {
+    "name": "简体新词_两份词表合并去重.csv",
+    "sha256": "bf58734dbc8b84e34d1562b27668e6cc61e3b766f81b628ebad443c019175b13"
+  },
+  "source_documents": [
+    {
+      "name": "3000新词词表.csv",
+      "sha256": "68a4358d7cdc583dec066285b0e35b16e5d623dfb94c5e514c3002c492c0a288",
+      "bytes": 407667
+    },
+    {
+      "name": "行业新词3000词表.csv",
+      "sha256": "41e0234dd4682fed0792d44ba678280b66bedc7d2e909c5091d1fa5bec59257d",
+      "bytes": 457137
+    },
+    {
+      "name": "3000新词词表_切分词表_2字3字.txt",
+      "sha256": "7cc357b945a9a9bca37a66b733b8c777ab9a2e758aa85f2f328bbd4f31b568c8",
+      "bytes": 17175
+    },
+    {
+      "name": "行业新词3000词表_切分词表_2字3字.txt",
+      "sha256": "08d5e5b897483dcd74d0f5ca3c8adbb474b6852486b379c7a09582c4c5adde05",
+      "bytes": 17242
+    },
+    {
+      "name": "补充.txt",
+      "sha256": "0980b26866d9a1dffd4f1fd9a88703b12ec3639b3059077a2e9f0c53edd6b9f7",
+      "bytes": 1296
+    }
+  ],
+  "parent_dictionary_sha256": "5bd26d382411cc7eb12d2c325af7d277eb97064a9df906717ac1f03a06da4d39",
+  "parent_dictionary_bytes": 18206288,
+  "files": {
+    "entries.tsv": "216d4ed0dd1010e474c905701325751f834b9a4658658f11eccc2266586f7983",
+    "provenance.jsonl": "ce35c99d67ea91641637a351cf4d4929ddfa7a1ea58342d6933bc6927da677a6"
+  },
+  "selection_policy": "Append only texts absent from the simplified main dictionary; preserve every existing code and weight. No comparison with or conversion from the traditional baseline.",
+  "operations": [
+    "Retain original source records and exact segmentation origins for every added entry.",
+    "Apply accepted word-specific pronunciation edits and letter/digit encoding choices.",
+    "Use user-accepted 500/200/100 initial weights, not measured corpus frequencies."
+  ],
+  "reproduction": "entries.tsv contains the complete admitted text/code/weight payload in append order; the locked parent snapshot plus these rows reproduces the dictionary body.",
+  "verification_scope": "Source labels and grades are supplied metadata, not independently verified evidence. Admission does not imply exhaustive pronunciation or everyday ranking validation."
+}

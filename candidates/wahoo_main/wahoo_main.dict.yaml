@@ -1,10 +1,10 @@
 # Wahoo Lexicon main working dictionary: initialized from fourth batch.
-# Record data: Rime Ice only. Luna/essay: text membership comparison only.
+# Record data: Rime Ice baseline and separately attributed user-prepared supplements.
 # SPDX-License-Identifier: GPL-3.0-only
 # See NOTICE.md, manifest.json and provenance.tsv.
 ---
 name: wahoo_main
-version: "2026.12.14"
+version: "2026.12.15"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -603920,3 +603920,4475 @@ columns:
 使用密钥	shi yong mi yue	33
 回调时间	hui diao shi jian	9
 抹抹脸	mo mo lian	6
+起云剂	qi yun ji	200
+虎妈	hu ma	200
+政务微博	zheng wu wei bo	200
+北京精神	bei jing jing shen	200
+走转改	zou zhuan gai	200
+微电影	wei dian ying	500
+加名税	jia ming shui	100
+淘宝体	tao bao ti	100
+云电视	yun dian shi	200
+失独家庭	shi du jia ting	200
+鹰爸	ying ba	100
+元芳体	yuan fang ti	100
+莫言热	mo yan re	100
+弹性延迟	tan xing yan chi	200
+甄嬛体	zhen huan ti	100
+骑马舞	qi ma wu	100
+中国式过马路	zhong guo shi guo ma lu	200
+中央八项规定	zhong yang ba xiang gui ding	200
+H7N9禽流感	h7n9 qin liu gan	200
+自贸试验区	zi mao shi yan qu	200
+单独二胎	dan du er tai	200
+十面霾伏	shi mian mai fu	100
+进博会	jin bo hui	500
+直播答题	zhi bo da ti	200
+信联	xin lian	200
+政治站位	zheng zhi zhan wei	200
+限竞房	xian jing fang	200
+中国农民丰收节	zhong guo nong min feng shou jie	200
+贸易霸凌	mao yi ba ling	200
+大数据杀熟	da shu ju sha shu	200
+冰屏	bing ping	200
+夜经济	ye jing ji	500
+5G元年	5g yuan nian	200
+止暴制乱	zhi bao zhi luan	200
+接诉即办	jie su ji ban	200
+夸夸群	kua kua qun	200
+基层减负年	ji ceng jian fu nian	200
+乡字号	xiang zi hao	200
+土字号	tu zi hao	200
+无症状感染者	wu zheng zhuang gan ran zhe	200
+方舱医院	fang cang yi yuan	200
+无接触配送	wu jie chu pei song	200
+超长期特别国债	chao chang qi te bie guo zhai	200
+两新	liang xin	200
+一揽子增量政策	yi lan zi zeng liang zheng ce	200
+青年夜校	qing nian ye xiao	200
+民营经济促进法	min ying jing ji cu jin fa	200
+未来峰会	wei lai feng hui	200
+本源悟空	ben yuan wu kong	200
+伏羲一号	fu xi yi hao	200
+苏超	su chao	200
+对等关税	dui deng guan shui	200
+杭州六小龙	hang zhou liu xiao long	200
+跨境支付通	kua jing zhi fu tong	200
+票根经济	piao gen jing ji	200
+现代化人民城市	xian dai hua ren min cheng shi	200
+拉布布	la bu bu	200
+新大众文艺	xin da zhong wen yi	200
+轻体	qing ti	200
+香港回归十周年	xiang gang hui gui shi zhou nian	100
+CPI上涨	cpi shang zhang	200
+奥运火炬手	ao yun huo ju shou	200
+全球气候变化	quan qiu qi hou bian hua	200
+神七	shen qi	100
+改革开放30周年	gai ge kai fang 30 zhou nian	100
+新中国成立60周年	xin zhong guo cheng li 60 zhou nian	100
+G20峰会	g20 feng hui	200
+新医改方案	xin yi gai fang an	200
+广州亚运会	guang zhou ya yun hui	200
+货币战	huo bi zhan	200
+嫦娥二号	chang e er hao	100
+十二五规划	shi er wu gui hua	200
+中国共产党建党90周年	zhong guo gong chan dang jian dang 90 zhou nian	100
+十二五开局	shi er wu kai ju	200
+文化强国	wen hua qiang guo	200
+欧债危机	ou zhai wei ji	200
+利比亚局势	li bi ya ju shi	200
+德班气候大会	de ban qi hou da hui	200
+美丽中国	mei li zhong guo	200
+伦敦奥运	lun dun ao yun	100
+神九	shen jiu	100
+大选年	da xuan nian	200
+叙利亚危机	xu li ya wei ji	200
+全面深化改革	quan mian shen hua gai ge	200
+自贸区	zi mao qu	500
+嫦娥三号	chang e san hao	100
+金色十年	jin se shi nian	200
+中美经贸磋商	zhong mei jing mao cuo shang	200
+最美奋斗者	zui mei fen dou zhe	200
+我太南了	wo tai nan le	200
+2020东京奥运会	2020 dong jing ao yun hui	100
+双碳	shuang tan	500
+疫苗援助	yi miao yuan zhu	200
+生物多样性公约	sheng wu duo yang xing gong yue	200
+党的二十大	dang de er shi da	200
+全过程人民民主	quan guo cheng ren min min zhu	200
+端稳中国饭碗	duan wen zhong guo fan wan	200
+数字经济	shu zi jing ji	500
+太空会师	tai kong hui shi	200
+我的眼睛就是尺	wo de yan jing jiu shi chi	100
+电子榨菜	dian zi zha cai	200
+中华民族现代文明	zhong hua min zu xian dai wen ming	200
+高质量共建一带一路	gao zhi liang gong jian yi dai yi lu	200
+全球文明倡议	quan qiu wen ming chang yi	200
+数字中国	shu zi zhong guo	500
+核污染水	he wu ran shui	200
+大语言模型	da yu yan mo xing	200
+神舟十七号	shen zhou shi qi hao	200
+立德树人	li de shu ren	200
+全球南方	quan qiu nan fang	200
+低空经济	di kong jing ji	500
+十五五规划	shi wu wu gui hua	200
+九三阅兵	jiu san yue bing	200
+全球治理倡议	quan qiu zhi li chang yi	200
+DeepSeek	deepseek	200
+深度求索	shen du qiu suo	200
+网络生态治理	wang luo sheng tai zhi li	200
+涨姿势	zhang zi shi	200
+蛮拼的	man pin de	200
+挖掘机技术哪家强	wa jue ji ji shu na jia qiang	100
+保证不打死你	bao zheng bu da si ni	200
+我读书少你别骗我	wo du shu shao ni bie pian wo	100
+世界那么大我想去看看	shi jie na me da wo xiang qu kan kan	100
+你们城里人真会玩	ni men cheng li ren zhen hui wan	100
+明明可以靠脸吃饭却偏偏靠才华	ming ming ke yi kao lian chi fan que pian pian kao cai hua	100
+我想静静	wo xiang jing jing	200
+内心几乎是崩溃的	nei xin ji hu shi beng kui de	100
+主要看气质	zhu yao kan qi zhi	200
+打call	da call	200
+怼	dui	200
+你的良心不会痛吗	ni de liang xin bu hui tong ma	100
+惊不惊喜意不意外	jing bu jing xi yi bu yi wai	100
+皮皮虾我们走	pi pi xia wo men zou	200
+你有freestyle吗	ni you freestyle ma	100
+skr	skr	200
+确认过眼神	que ren guo yan shen	200
+C位	c wei	200
+皮一下	pi yi xia	200
+燃烧我的卡路里	ran shao wo de ka lu li	100
+道路千万条安全第一条	dao lu qian wan tiao an quan di yi tiao	100
+好嗨哟	hao hai yo	200
+雨女无瓜	yu nv wu gua	200
+996	996	200
+14亿护旗手	14 yi hu qi shou	200
+云监工	yun jian gong	200
+YYDS	yyds	200
+伤害性不高侮辱性极强	shang hai xing bu gao wu ru xing ji qiang	100
+我看不懂但我大受震撼	wo kan bu dong dan wo da shou zhen han	100
+爱达未来	ai da wei lai	200
+数智生活	shu zhi sheng huo	200
+村BA	cun ba	200
+特种兵式旅游	te zhong bing shi lv you	200
+多巴胺穿搭	duo ba an chuan da	200
+命运的齿轮开始转动	ming yun de chi lun kai shi zhuan dong	100
+新职人	xin zhi ren	200
+含金量还在上升	han jin liang hai zai shang sheng	100
+City不City	city bu city	200
+偏偏你最争气	pian pian ni zui zheng qi	200
+浓人淡人	nong ren dan ren	200
+主理人	zhu li ren	500
+敬自己一杯	jing zi ji yi bei	200
+助我破鼎	zhu wo po ding	200
+千百次练习只为这一刻	qian bai ci lian xi zhi wei zhe yi ke	100
+如何呢又能怎	ru he ne you neng zen	200
+村咖	cun ka	200
+来财	lai cai	200
+浪浪山小妖怪	lang lang shan xiao yao guai	200
+白奴	bai nu	200
+白托	bai tuo	200
+白银书	bai yin shu	200
+半糖夫妻	ban tang fu qi	200
+抱抱装	bao bao zhuang	200
+笔替	bi ti	200
+博斗	bo dou	200
+博客话剧	bo ke hua ju	100
+草根网民	cao gen wang min	200
+车奴	che nu	200
+成考移民	cheng kao yi min	200
+城市依赖症	cheng shi yi lai zheng	200
+村证房	cun zheng fang	200
+大肚子经济	da du zi jing ji	200
+倒扁	dao bian	200
+等额配比基金	deng e pei bi ji jin	200
+电子环保亭	dian zi huan bao ting	200
+吊瓶族	diao ping zu	200
+丁宠家庭	ding chong jia ting	100
+冻容	dong rong	200
+二时歇业令	er shi xie ye ling	200
+二奶专家	er nai zhuan jia	200
+饭替	fan ti	200
+房魔	fang mo	200
+飞鱼族	fei yu zu	200
+废统	fei tong	200
+分手代理	fen shou dai li	200
+福利腐败	fu li fu bai	200
+福寿螺患者	fu shou luo huan zhe	200
+复古学堂	fu gu xue tang	200
+感恩红包	gan en hong bao	200
+高薪跳蚤	gao xin tiao zao	200
+公司驻虫	gong si zhu chong	100
+国际高考移民	guo ji gao kao yi min	200
+国十条	guo shi tiao	100
+海缆断网	hai lan duan wang	100
+海绵路	hai mian lu	200
+海啸音	hai xiao yin	100
+寒促	han cu	200
+汉芯造假事件	han xin zao jia shi jian	200
+合吃族	he chi zu	200
+红楼选秀	hong lou xuan xiu	100
+红衫军	hong shan jun	200
+换客	huan ke	200
+灰色技能	hui se ji neng	200
+回购地	hui gou di	200
+会议大使	hui yi da shi	200
+婚嫁大年	hun jia da nian	200
+急婚族	ji hun zu	200
+奖骚扰	jiang sao rao	200
+脚环鸡	jiao huan ji	200
+节奴	jie nu	200
+解说门	jie shuo men	100
+禁电	jin dian	200
+掘客	jue ke	200
+卡神	ka shen	200
+考霸	kao ba	200
+科研包工头	ke yan bao gong tou	200
+啃椅族	ken yi zu	200
+骷髅门	ku lou men	100
+赖校族	lai xiao zu	200
+梨花体	li hua ti	100
+李娅空翻	li ya kong fan	100
+两会博客	liang hui bo ke	100
+垄奴	long nu	200
+绿色产房	lv se chan fang	200
+裸替	luo ti	200
+M型社会	m xing she hui	200
+慢活族	man huo zu	200
+美丽垃圾	mei li la ji	200
+迷卡	mi ka	200
+蜜月保姆	mi yue bao mu	200
+明星枪手	ming xing qiang shou	200
+墓产经济	mu chan jing ji	100
+墓奴	mu nu	200
+年后饭	nian hou fan	200
+诺亚规则	nuo ya gui ze	100
+陪拼族	pei pin zu	200
+捧车族	peng che zu	200
+拼卡	pin ka	200
+七时代	qi shi dai	100
+擒人节	qin ren jie	100
+轻熟女	qing shu nv	200
+穷人跑	qiong ren pao	200
+求学房	qiu xue fang	200
+让票区	rang piao qu	200
+人球	ren qiu	200
+入户育婴师	ru hu yu ying shi	200
+润滑经济	run hua jing ji	200
+三失	san shi	200
+三手病	san shou bing	200
+三限房	san xian fang	200
+晒	shai	200
+晒客	shai ke	200
+上海社保基金案	shang hai she bao ji jin an	100
+十五细则	shi wu xi ze	100
+试药族	shi yao zu	200
+手机幻听症	shou ji huan ting zheng	200
+手机手	shou ji shou	200
+睡眠博客	shui mian bo ke	100
+她经济	ta jing ji	200
+痛快吧	tong kuai ba	200
+图书漂移	tu shu piao yi	200
+土腐败	tu fu bai	200
+囤房捂盘	tun fang wu pan	200
+托业	tuo ye	200
+网络晒衣族	wang luo shai yi zu	200
+威客	wei ke	200
+微笑北京	wei xiao bei jing	200
+微笑圈	wei xiao quan	200
+文化低保	wen hua di bao	200
+文替	wen ti	200
+巫毒娃娃	wu du wa wa	200
+新明星学者	xin ming xing xue zhe	200
+新中间阶层	xin zhong jian jie ceng	200
+学术超男	xue shu chao nan	100
+学业预警	xue ye yu jing	200
+压洲	ya zhou	200
+洋腐败	yang fu bai	200
+洋漂族	yang piao zu	200
+移动商街	yi dong shang jie	200
+印客	yin ke	200
+游贿	you hui	200
+游戏手	you xi shou	200
+砸票	za piao	200
+择校税	ze xiao shui	200
+证奴	zheng nu	200
+职粉	zhi fen	200
+住房痛苦指数	zhu fang tong ku zhi shu	200
+装嫩族	zhuang nen zu	200
+作弊克	zuo bi ke	200
+魔丸灵珠	mo wan ling zhu	200
+高雅人士	gao ya ren shi	200
+误闯天家	wu chuang tian jia	200
+当个事儿办	dang ge shi er ban	200
+键盘侠	jian pan xia	500
+已读不回	yi du bu hui	200
+求赞	qiu zan	200
+造梗	zao geng	200
+刷礼物	shua li wu	200
+榜一大哥	bang yi da ge	200
+助农直播	zhu nong zhi bo	200
+平价替代	ping jia ti dai	200
+毒唯	du wei	200
+打投	da tou	200
+饭圈文化	fan quan wen hua	200
+私生饭	si sheng fan	200
+跨圈	kua quan	200
+摸鱼搭子	mo yu da zi	200
+旅游搭子	lv you da zi	200
+运动搭子	yun dong da zi	200
+搭子文化	da zi wen hua	200
+emo	emo	200
+妈味	ma wei	200
+班味	ban wei	500
+钝感力	dun gan li	200
+精致穷	jing zhi qiong	200
+隐形贫困人口	yin xing pin kun ren kou	200
+容貌焦虑	rong mao jiao lv	200
+年龄焦虑	nian ling jiao lv	200
+身材焦虑	shen cai jiao lv	200
+学历焦虑	xue li jiao lv	200
+育儿焦虑	yu er jiao lv	200
+紧绷感	jin beng gan	200
+仪式感	yi shi gan	500
+氛围感	fen wei gan	500
+高级感	gao ji gan	200
+神回复	shen hui fu	200
+谁懂啊	shui dong a	200
+无语子	wu yu zi	200
+栓Q	shuan q	200
+芭比Q	ba bi q	200
+我裂开了	wo lie kai le	200
+一整个大无语	yi zheng ge da wu yu	200
+Citywalk	citywalk	200
+公园二十分钟	gong yuan er shi fen zhong	200
+徒步穿越	tu bu chuan yue	200
+精致露营	jing zhi lu ying	200
+野奢露营	ye she lu ying	200
+腰旗橄榄球	yao qi gan lan qiu	200
+匹克球	pi ke qiu	200
+陆冲	lu chong	200
+陆冲板	lu chong ban	200
+飞盘局	fei pan ju	200
+马拉松经济	ma la song jing ji	200
+赛事经济	sai shi jing ji	200
+演唱会经济	yan chang hui jing ji	200
+演出经济	yan chu jing ji	200
+livehouse	livehouse	200
+沉浸式演出	chen jin shi yan chu	200
+剧本娱乐	ju ben yu le	200
+桌游吧	zhuo you ba	200
+谷子经济	gu zi jing ji	200
+吧唧自由	ba ji zi you	200
+球鞋经济	qiu xie jing ji	200
+二手电商	er shou dian shang	200
+循环消费	xun huan xiao fei	200
+会员制仓储	hui yuan zhi cang chu	200
+仓储式会员店	cang chu shi hui yuan dian	200
+即时零售	ji shi ling shou	200
+前置仓	qian zhi cang	500
+同城配送	tong cheng pei song	200
+半小时达	ban xiao shi da	200
+快递柜	kuai di gui	500
+菜鸟驿站	cai niao yi zhan	200
+兴趣电商	xing qu dian shang	200
+内容电商	nei rong dian shang	200
+社交电商	she jiao dian shang	200
+流量池	liu liang chi	500
+用户留存	yong hu liu cun	200
+促活	cu huo	200
+品效合一	pin xiao he yi	200
+信息流广告	xin xi liu guang gao	200
+种草笔记	zhong cao bi ji	200
+网红经济	wang hong jing ji	200
+网感	wang gan	200
+网感强	wang gan qiang	200
+反向旅游	fan xiang lv you	200
+Cityride	cityride	200
+情绪劳动	qing xu lao dong	200
+职场PUA	zhi chang pua	200
+精神PUA	jing shen pua	200
+向上管理	xiang shang guan li	200
+职场搭子	zhi chang da zi	200
+职场老人	zhi chang lao ren	200
+打工人文学	da gong ren wen xue	200
+电子绿植	dian zi lv zhi	200
+电子包浆	dian zi bao jiang	200
+电子宠物	dian zi chong wu	200
+电子木鱼	dian zi mu yu	200
+数字游民	shu zi you min	200
+开源大模型	kai yuan da mo xing	500
+提示词工程	ti shi ci gong cheng	200
+智算中心	zhi suan zhong xin	200
+东数西存	dong shu xi cun	200
+数据要素	shu ju yao su	500
+数据资产	shu ju zi chan	500
+数据确权	shu ju que quan	200
+隐私计算	yin si ji suan	500
+联邦学习	lian bang xue xi	200
+具身智能	ju shen zhi neng	200
+自动配送车	zi dong pei song che	200
+无人配送	wu ren pei song	200
+无人机配送	wu ren ji pei song	200
+eVTOL	evtol	200
+空中出租车	kong zhong chu zu che	200
+智能网联汽车	zhi neng wang lian qi che	200
+车路协同	che lu xie tong	200
+高阶智驾	gao jie zhi jia	200
+城市NOA	cheng shi noa	200
+超充	chao chong	200
+钠离子电池	na li zi dian chi	200
+储能电站	chu neng dian zhan	200
+虚拟电厂	xu ni dian chang	200
+绿电	lv dian	500
+绿证	lv zheng	200
+碳足迹	tan zu ji	500
+碳关税	tan guan shui	200
+碳交易	tan jiao yi	500
+双碳目标	shuang tan mu biao	200
+零碳园区	ling tan yuan qu	200
+近零碳	jin ling tan	200
+光储直柔	guang chu zhi rou	200
+新型电力系统	xin xing dian li xi tong	200
+氢能	qing neng	500
+绿氢	lv qing	200
+氢燃料电池	qing ran liao dian chi	200
+深海探测	shen hai tan ce	200
+深空探测	shen kong tan ce	200
+月背采样	yue bei cai yang	200
+祝融号	zhu rong hao	200
+羲和号	xi he hao	200
+夸父一号	kua fu yi hao	200
+北斗导航	bei dou dao hang	200
+量子通信	liang zi tong xin	200
+量子芯片	liang zi xin pian	200
+芯片荒	xin pian huang	200
+缺芯	que xin	200
+国产替代	guo chan ti dai	200
+供应链安全	gong ying lian an quan	200
+揭榜挂帅	jie bang gua shuai	200
+专精特新	zhuan jing te xin	200
+小巨人企业	xiao ju ren qi ye	200
+独角兽企业	du jiao shou qi ye	200
+瞪羚企业	deng ling qi ye	200
+零工经济	ling gong jing ji	200
+副业刚需	fu ye gang xu	200
+数字技能	shu zi ji neng	200
+技能人才	ji neng ren cai	200
+新就业形态	xin jiu ye xing tai	200
+平台从业者	ping tai cong ye zhe	200
+up主	up zhu	200
+视频号	shi pin hao	500
+微短剧	wei duan ju	500
+竖屏剧	shu ping ju	200
+AI换脸	ai huan lian	200
+深度伪造	shen du wei zao	500
+数字分身	shu zi fen shen	500
+虚拟偶像	xu ni ou xiang	200
+虚拟主播	xu ni zhu bo	200
+混合现实	hun he xian shi	200
+空间计算	kong jian ji suan	200
+头显	tou xian	200
+智能眼镜	zhi neng yan jing	200
+全屋智能	quan wu zhi neng	200
+预制菜	yu zhi cai	500
+中央厨房	zhong yang chu fang	200
+人造肉	ren zao rou	500
+低GI	di gi	200
+功能食品	gong neng shi pin	200
+新茶饮	xin cha yin	500
+现制饮品	xian zhi yin pin	200
+咖啡经济	ka fei jing ji	200
+城市漫步	cheng shi man bu	200
+买手店	mai shou dian	500
+集合店	ji he dian	200
+快闪店	kuai shan dian	500
+品牌联名款	pin pai lian ming kuan	200
+首发经济	shou fa jing ji	200
+首店经济	shou dian jing ji	200
+夜间经济	ye jian jing ji	200
+银发经济	yin fa jing ji	200
+它经济	ta jing ji	200
+宠物经济	chong wu jing ji	200
+单身经济	dan shen jing ji	200
+育儿经济	yu er jing ji	200
+陪伴经济	pei ban jing ji	200
+孤独经济	gu du jing ji	200
+情绪经济	qing xu jing ji	200
+耳朵经济	er duo jing ji	200
+颜值经济	yan zhi jing ji	200
+内容付费	nei rong fu fei	200
+会员订阅	hui yuan ding yue	200
+云办公	yun ban gong	500
+居家办公	ju jia ban gong	200
+远程协作	yuan cheng xie zuo	200
+异步沟通	yi bu gou tong	200
+在线会议	zai xian hui yi	200
+云招聘	yun zhao pin	200
+视频面试	shi pin mian shi	200
+offer	offer	200
+离职冷静期	li zhi leng jing qi	200
+向上社交	xiang shang she jiao	200
+无效社交	wu xiao she jiao	200
+有效社交	you xiao she jiao	200
+社交货币	she jiao huo bi	200
+社交降级	she jiao jiang ji	200
+断亲	duan qin	200
+反焦虑	fan jiao lv	200
+自洽力	zi qia li	200
+课题分离	ke ti fen li	200
+情绪出口	qing xu chu kou	200
+精神离职	jing shen li zhi	200
+摸鱼经济	mo yu jing ji	200
+微退休	wei tui xiu	200
+慢就业	man jiu ye	500
+慢生活	man sheng huo	200
+轻旅行	qing lv xing	200
+轻户外	qing hu wai	200
+轻断食	qing duan shi	500
+轻养生	qing yang sheng	200
+轻医美	qing yi mei	500
+皮肤管理	pi fu guan li	200
+抗初老	kang chu lao	200
+早C晚A	zao c wan a	200
+刷酸	shua suan	200
+成分党	cheng fen dang	200
+国货美妆	guo huo mei zhuang	200
+平替美妆	ping ti mei zhuang	200
+美拉德风	mei la de feng	200
+新中式	xin zhong shi	500
+新中式穿搭	xin zhong shi chuan da	200
+氛围感穿搭	fen wei gan chuan da	200
+丑萌	chou meng	200
+文创雪糕	wen chuang xue gao	200
+文创产品	wen chuang chan pin	200
+博物馆热	bo wu guan re	200
+考古盲盒	kao gu mang he	200
+非遗工坊	fei yi gong fang	200
+活态传承	huo tai chuan cheng	200
+数字文博	shu zi wen bo	200
+云展览	yun zhan lan	200
+云旅游	yun lv you	200
+云演出	yun yan chu	200
+云健身	yun jian shen	200
+假期托管	jia qi tuo guan	200
+学区房	xue qu fang	500
+名额到校	ming e dao xiao	200
+强基计划	qiang ji ji hua	200
+职教高考	zhi jiao gao kao	200
+产教融合	chan jiao rong he	200
+学位房	xue wei fang	500
+自然教育	zi ran jiao yu	200
+心理健康教育	xin li jian kang jiao yu	200
+情绪管理	qing xu guan li	200
+睡眠经济	shui mian jing ji	200
+睡眠监测	shui mian jian ce	200
+智能穿戴	zhi neng chuan dai	200
+运动手环	yun dong shou huan	200
+身材管理	shen cai guan li	200
+健康管理	jian kang guan li	200
+慢病管理	man bing guan li	200
+互联网医院	hu lian wang yi yuan	200
+在线问诊	zai xian wen zhen	200
+智慧医疗	zhi hui yi liao	200
+远程医疗	yuan cheng yi liao	200
+分级诊疗	fen ji zhen liao	200
+罕见病用药	han jian bing yong yao	200
+中医养生	zhong yi yang sheng	200
+三伏贴	san fu tie	200
+康养	kang yang	500
+康养旅游	kang yang lv you	200
+旅居养老	lv ju yang lao	200
+社区养老	she qu yang lao	200
+居家养老	ju jia yang lao	200
+适老化改造	shi lao hua gai zao	200
+儿童友好城市	er tong you hao cheng shi	200
+老年友好型社会	lao nian you hao xing she hui	200
+生育友好型社会	sheng yu you hao xing she hui	200
+托育	tuo yu	500
+普惠托育	pu hui tuo yu	200
+亲子游	qin zi you	500
+研学营地	yan xue ying di	200
+陪产假	pei chan jia	500
+育儿假	yu er jia	500
+三孩政策	san hai zheng ce	200
+生育友好	sheng yu you hao	200
+保障性租赁住房	bao zhang xing zu lin zhu fang	200
+保租房	bao zu fang	200
+共有产权房	gong you chan quan fang	200
+老旧小区改造	lao jiu xiao qu gai zao	200
+城市更新	cheng shi geng xin	200
+微改造	wei gai zao	200
+口袋公园	kou dai gong yuan	200
+城市绿道	cheng shi lv dao	200
+15分钟生活圈	15 fen zhong sheng huo quan	200
+完整社区	wan zheng she qu	200
+未来社区	wei lai she qu	200
+智慧社区	zhi hui she qu	200
+乡村振兴	xiang cun zhen xing	200
+农产品直播	nong chan pin zhi bo	200
+订单农业	ding dan nong ye	200
+认养农业	ren yang nong ye	200
+共享农庄	gong xiang nong zhuang	200
+田园综合体	tian yuan zong he ti	200
+村晚	cun wan	200
+新农人	xin nong ren	500
+新农技	xin nong ji	200
+智慧农业	zhi hui nong ye	200
+无人农场	wu ren nong chang	200
+全程机械化	quan cheng ji xie hua	200
+高标准农田	gao biao zhun nong tian	200
+种子芯片	zhong zi xin pian	200
+宅基地改革	zhai ji di gai ge	200
+集体经营性建设用地	ji ti jing ying xing jian she yong di	200
+区域公用品牌	qu yu gong yong pin pai	200
+预制菜产业园	yu zhi cai chan ye yuan	200
+冷链物流	leng lian wu liu	200
+农产品电商	nong chan pin dian shang	200
+生鲜电商	sheng xian dian shang	200
+社区生鲜	she qu sheng xian	200
+到家服务	dao jia fu wu	200
+上门经济	shang men jing ji	200
+上门代厨	shang men dai chu	200
+上门喂猫	shang men wei mao	200
+宠物寄养	chong wu ji yang	200
+宠物殡葬	chong wu bin zang	200
+宠物医疗	chong wu yi liao	200
+宠物友好	chong wu you hao	200
+宠物友好酒店	chong wu you hao jiu dian	200
+宠物友好商场	chong wu you hao shang chang	200
+代排队	dai pai dui	200
+代跑腿	dai pao tui	200
+跑腿经济	pao tui jing ji	200
+陪诊师	pei zhen shi	500
+收纳师	shou na shi	500
+整理收纳	zheng li shou na	200
+养老护理员	yang lao hu li yuan	200
+健康照护师	jian kang zhao hu shi	200
+家庭教育指导师	jia ting jiao yu zhi dao shi	200
+研学旅行指导师	yan xue lv xing zhi dao shi	200
+研学导师	yan xue dao shi	200
+无人机飞手	wu ren ji fei shou	200
+无人机驾驶员	wu ren ji jia shi yuan	200
+人工智能训练师	ren gong zhi neng xun lian shi	200
+数据标注师	shu ju biao zhu shi	200
+算法工程师	suan fa gong cheng shi	200
+DevOps	devops	200
+aPaaS	apaas	200
+SaaS	saas	200
+边缘计算	bian yuan ji suan	200
+云原生	yun yuan sheng	500
+容器化	rong qi hua	500
+数据中台	shu ju zhong tai	200
+业务中台	ye wu zhong tai	200
+技术中台	ji shu zhong tai	200
+全局数据	quan ju shu ju	200
+数据治理	shu ju zhi li	500
+数据合规	shu ju he gui	200
+个人信息保护	ge ren xin xi bao hu	200
+数据出境	shu ju chu jing	200
+算法备案	suan fa bei an	200
+深度合成	shen du he cheng	200
+AI生成内容	ai sheng cheng nei rong	200
+AIGC	aigc	200
+文生图	wen sheng tu	500
+文生视频	wen sheng shi pin	200
+图生视频	tu sheng shi pin	200
+智能客服	zhi neng ke fu	200
+数字员工	shu zi yuan gong	200
+RPA	rpa	200
+超自动化	chao zi dong hua	200
+知识图谱	zhi shi tu pu	200
+向量数据库	xiang liang shu ju ku	200
+检索增强生成	jian suo zeng qiang sheng cheng	200
+RAG	rag	500
+思维链	si wei lian	500
+智能体框架	zhi neng ti kuang jia	200
+AB测试	ab ce shi	200
+客单价	ke dan jia	500
+客群	ke qun	200
+秒罄	miao qing	200
+预售价	yu shou jia	200
+定金人	ding jin ren	200
+凑单	cou dan	200
+七天无理由	qi tian wu li you	200
+退货自由	tui huo zi you	200
+仅退款	jin tui kuan	200
+运费险	yun fei xian	500
+直播切片	zhi bo qie pian	200
+短视频带货	duan shi pin dai huo	200
+货架电商	huo jia dian shang	200
+内容种草	nei rong zhong cao	200
+种草经济	zhong cao jing ji	200
+拔草经济	ba cao jing ji	200
+情绪消费	qing xu xiao fei	200
+悦己消费	yue ji xiao fei	200
+悦己	yue ji	200
+兴趣消费	xing qu xiao fei	200
+体验消费	ti yan xiao fei	200
+服务消费	fu wu xiao fei	200
+健康消费	jian kang xiao fei	200
+空瓶行动	kong ping xing dong	200
+零浪费	ling lang fei	200
+可持续时尚	ke chi xu shi shang	200
+共享单车	gong xiang dan che	200
+共享充电宝	gong xiang chong dian bao	200
+共享办公	gong xiang ban gong	200
+共享雨伞	gong xiang yu san	200
+两轮电动车	liang lun dian dong che	200
+换电柜	huan dian gui	200
+智能充电桩	zhi neng chong dian zhuang	200
+纯电平台	chun dian ping tai	200
+里程焦虑	li cheng jiao lv	200
+充电焦虑	chong dian jiao lv	200
+补能	bu neng	200
+电池回收	dian chi hui shou	200
+梯次利用	ti ci li yong	200
+城市轨道交通	cheng shi gui dao jiao tong	200
+市域铁路	shi yu tie lu	200
+一小时通勤圈	yi xiao shi tong qin quan	200
+交通一体化	jiao tong yi ti hua	200
+高铁经济圈	gao tie jing ji quan	200
+枢纽经济	shu niu jing ji	200
+临港经济	lin gang jing ji	200
+港口经济	gang kou jing ji	200
+海洋牧场	hai yang mu chang	200
+深远海养殖	shen yuan hai yang zhi	200
+蓝色经济	lan se jing ji	200
+海上风电	hai shang feng dian	200
+波浪能	bo lang neng	200
+光伏建筑一体化	guang fu jian zhu yi ti hua	200
+分布式光伏	fen bu shi guang fu	200
+整县推进	zheng xian tui jin	200
+整村光伏	zheng cun guang fu	200
+需求侧响应	xu qiu ce xiang ying	200
+电力现货市场	dian li xian huo shi chang	200
+容量电价	rong liang dian jia	200
+绿电交易	lv dian jiao yi	200
+碳排放权	tan pai fang quan	200
+CCER	ccer	200
+碳普惠	tan pu hui	200
+个人碳账户	ge ren tan zhang hu	200
+ESG	esg	200
+ESG报告	esg bao gao	200
+可持续报告	ke chi xu bao gao	200
+合规官	he gui guan	200
+数据安全法	shu ju an quan fa	200
+反不正当竞争	fan bu zheng dang jing zheng	200
+平台反垄断	ping tai fan long duan	200
+回音室效应	hui yin shi xiao ying	200
+适老化	shi lao hua	500
+数字素养	shu zi su yang	200
+媒介素养	mei jie su yang	200
+炒信	chao xin	200
+直播翻车	zhi bo fan che	200
+撕番	si fan	200
+郭言郭语	guo yan guo yu	200
+凡学	fan xue	200
+凡尔赛文学	fan er sai wen xue	200
+鸡血家长	ji xue jia zhang	200
+鸡娃经济	ji wa jing ji	200
+内卷化	nei juan hua	200
+剧场效应	ju chang xiao ying	200
+躺平学	tang ping xue	200
+摸鱼学	mo yu xue	200
+emo文学	emo wen xue	200
+丫头文学	ya tou wen xue	200
+豆瓣酱文学	dou ban jiang wen xue	200
+电子失恋	dian zi shi lian	200
+电子呕吐	dian zi ou tu	200
+抽象话	chou xiang hua	200
+整活达人	zheng huo da ren	200
+代餐文学	dai can wen xue	200
+爹系男友	die xi nan you	200
+婶系	shen xi	200
+精神状态领先	jing shen zhuang tai ling xian	200
+嘴替	zui ti	200
+互联网嘴替	hu lian wang zui ti	200
+我的嘴替	wo de zui ti	200
+酸鸡	suan ji	200
+躺卷	tang juan	200
+养生朋克	yang sheng peng ke	200
+熬夜修仙	ao ye xiu xian	200
+打卡式旅游	da ka shi lv you	200
+空手回家	kong shou hui jia	200
+反向消费	fan xiang xiao fei	200
+体验式消费	ti yan shi xiao fei	200
+情绪型消费	qing xu xing xiao fei	200
+平替经济	ping ti jing ji	200
+多巴胺女孩	duo ba an nv hai	200
+多巴胺配色	duo ba an pei se	200
+多巴胺经济	duo ba an jing ji	200
+citywalk	citywalk	200
+cityride	cityride	200
+微度假	wei du jia	200
+近郊游	jin jiao you	200
+乡村游	xiang cun you	200
+露营营地	lu ying ying di	200
+帐篷酒店	zhang peng jiu dian	200
+野奢酒店	ye she jiu dian	200
+酒店民宿化	jiu dian min su hua	200
+民宿热	min su re	200
+沉浸式文旅	chen jin shi wen lv	200
+沉浸式体验	chen jin shi ti yan	200
+剧本游	ju ben you	200
+实景演出	shi jing yan chu	200
+夜游经济	ye you jing ji	200
+灯光秀	deng guang xiu	200
+无人机表演	wu ren ji biao yan	200
+烟花秀	yan hua xiu	200
+文旅融合	wen lv rong he	200
+全域旅游	quan yu lv you	200
+康养旅居	kang yang lv ju	200
+研学游	yan xue you	500
+银发游	yin fa you	200
+低空旅游	di kong lv you	200
+直升机观光	zhi sheng ji guan guang	200
+邮轮游	you lun you	200
+内河游轮	nei he you lun	200
+海岛游	hai dao you	200
+免签游	mian qian you	200
+ChinaTravel	chinatravel	200
+反向游	fan xiang you	200
+平替景区	ping ti jing qu	200
+免费开放日	mian fei kai fang ri	200
+景区预约制	jing qu yu yue zhi	200
+一票难求	yi piao nan qiu	200
+演出票务	yan chu piao wu	200
+抢票软件	qiang piao ruan jian	200
+实名制购票	shi ming zhi gou piao	200
+退票新政	tui piao xin zheng	200
+演唱会旅游	yan chang hui lv you	200
+跟着演出游	gen zhe yan chu you	200
+非遗体验	fei yi ti yan	200
+手作体验	shou zuo ti yan	200
+陶艺体验	tao yi ti yan	200
+围炉煮茶	wei lu zhu cha	200
+围炉冰茶	wei lu bing cha	200
+围炉煮酒	wei lu zhu jiu	200
+露营咖啡	lu ying ka fei	200
+户外咖啡	hu wai ka fei	200
+公路咖啡	gong lu ka fei	200
+后备箱集市	hou bei xiang ji shi	200
+后备箱咖啡	hou bei xiang ka fei	200
+夜市经济	ye shi jing ji	200
+小店经济	xiao dian jing ji	200
+早餐经济	zao can jing ji	200
+夜间食堂	ye jian shi tang	200
+餐饮零售化	can yin ling shou hua	200
+半成品菜	ban cheng pin cai	200
+自热食品	zi re shi pin	200
+现制现售	xian zhi xian shou	200
+现制咖啡	xian zhi ka fei	200
+中式新茶饮	zhong shi xin cha yin	200
+新中式茶馆	xin zhong shi cha guan	200
+茶饮品牌	cha yin pin pai	200
+咖啡市集	ka fei shi ji	200
+咖啡因经济	ka fei yin jing ji	200
+咖啡续命	ka fei xu ming	200
+奶茶自由	nai cha zi you	200
+奶茶经济	nai cha jing ji	200
+低糖奶茶	di tang nai cha	200
+植物基	zhi wu ji	200
+燕麦奶	yan mai nai	200
+超级食物	chao ji shi wu	200
+轻食沙拉	qing shi sha la	200
+减脂餐	jian zhi can	500
+控卡	kong ka	200
+0糖0卡	0 tang 0 ka	200
+预制汤	yu zhi tang	200
+冻干食品	dong gan shi pin	200
+网红小家电	wang hong xiao jia dian	200
+养生壶	yang sheng hu	200
+破壁机	po bi ji	500
+智能烹饪	zhi neng peng ren	200
+智能烤箱	zhi neng kao xiang	200
+洗烘一体	xi hong yi ti	200
+嵌入式家电	qian ru shi jia dian	200
+集成灶	ji cheng zao	500
+适老家居	shi lao jia ju	200
+去家务化	qu jia wu hua	200
+极简装修	ji jian zhuang xiu	200
+轻硬装重软装	qing ying zhuang zhong ruan zhuang	200
+侘寂风	cha ji feng	200
+新中式家装	xin zhong shi jia zhuang	200
+中古家具	zhong gu jia ju	200
+原木风	yuan mu feng	200
+ins风	ins feng	200
+氛围灯	fen wei deng	200
+无主灯设计	wu zhu deng she ji	200
+智能照明	zhi neng zhao ming	200
+智能窗帘	zhi neng chuang lian	200
+全屋定制	quan wu ding zhi	200
+整家定制	zheng jia ding zhi	200
+空间折叠	kong jian zhe die	200
+小户型改造	xiao hu xing gai zao	200
+收纳设计	shou na she ji	200
+洞洞板	dong dong ban	200
+去客厅化	qu ke ting hua	200
+多功能客厅	duo gong neng ke ting	200
+猫爬架	mao pa jia	200
+宠物家居	chong wu jia ju	200
+宠物友好家装	chong wu you hao jia zhuang	200
+母婴友好	mu ying you hao	200
+母乳喂养友好	mu ru wei yang you hao	200
+亲子酒店	qin zi jiu dian	200
+亲子餐厅	qin zi can ting	200
+亲子农场	qin zi nong chang	200
+儿童剧本杀	er tong ju ben sha	200
+儿童研学	er tong yan xue	200
+宝宝辅食	bao bao fu shi	200
+喂养焦虑	wei yang jiao lv	200
+纸尿裤经济	zhi niao ku jing ji	200
+母婴店	mu ying dian	200
+奶粉新政	nai fen xin zheng	200
+育儿嫂	yu er sao	200
+托育机构	tuo yu ji gou	200
+普惠幼儿园	pu hui you er yuan	200
+幼小衔接	you xiao xian jie	200
+课后三点半	ke hou san dian ban	200
+心理疏导	xin li shu dao	200
+家校社协同	jia xiao she xie tong	200
+体教融合	ti jiao rong he	200
+美育浸润	mei yu jin run	200
+科学教育加法	ke xue jiao yu jia fa	200
+人工智能教育	ren gong zhi neng jiao yu	200
+数字教材	shu zi jiao cai	200
+智慧课堂	zhi hui ke tang	200
+双师课堂	shuang shi ke tang	200
+翻转课堂	fan zhuan ke tang	200
+混合式教学	hun he shi jiao xue	200
+在线教育	zai xian jiao yu	200
+学习博主	xue xi bo zhu	200
+学习区	xue xi qu	200
+共享自习室	gong xiang zi xi shi	200
+考研搭子	kao yan da zi	200
+二战考研	er zhan kao yan	200
+应届生身份	ying jie sheng shen fen	200
+春招	chun zhao	200
+志愿填报师	zhi yuan tian bao shi	200
+专业分流	zhuan ye fen liu	200
+新工科	xin gong ke	500
+新文科	xin wen ke	500
+微专业	wei zhuan ye	200
+职普分流	zhi pu fen liu	200
+世界技能大赛	shi jie ji neng da sai	200
+大国工匠	da guo gong jiang	200
+产业学院	chan ye xue yuan	200
+现场工程师	xian chang gong cheng shi	200
+订单班	ding dan ban	200
+订单式培养	ding dan shi pei yang	200
+技能等级证书	ji neng deng ji zheng shu	200
+新八级工	xin ba ji gong	200
+考编热	kao bian re	200
+灵活用工	ling huo yong gong	200
+外包岗	wai bao gang	200
+新业态	xin ye tai	500
+平台经济	ping tai jing ji	200
+零工平台	ling gong ping tai	200
+灵活就业人员	ling huo jiu ye ren yuan	200
+社保代缴	she bao dai jiao	200
+个人养老金	ge ren yang lao jin	200
+第三支柱	di san zhi zhu	200
+养老目标基金	yang lao mu biao ji jin	200
+商业养老保险	shang ye yang lao bao xian	200
+惠民保	hui min bao	500
+百万医疗险	bai wan yi liao xian	200
+网络互助	wang luo hu zhu	200
+数字藏品平台	shu zi cang pin ping tai	200
+元宇宙社交	yuan yu zhou she jiao	200
+数字孪生城市	shu zi luan sheng cheng shi	200
+城市大脑	cheng shi da nao	200
+一网通办	yi wang tong ban	200
+一网统管	yi wang tong guan	200
+最多跑一次	zui duo pao yi ci	200
+放管服	fang guan fu	200
+营商环境	ying shang huan jing	200
+无事不扰	wu shi bu rao	200
+企业开办一日办结	qi ye kai ban yi ri ban jie	200
+证照分离	zheng zhao fen li	200
+容缺受理	rong que shou li	200
+免申即享	mian shen ji xiang	200
+政策找人	zheng ce zhao ren	200
+惠企政策	hui qi zheng ce	200
+小升规	xiao sheng gui	200
+个转企	ge zhuan qi	200
+梯度培育	ti du pei yu	200
+单项冠军	dan xiang guan jun	200
+链主企业	lian zhu qi ye	200
+产业链招商	chan ye lian zhao shang	200
+产业地图	chan ye di tu	200
+飞地经济	fei di jing ji	200
+反向飞地	fan xiang fei di	200
+楼宇经济	lou yu jing ji	200
+平台招商	ping tai zhao shang	200
+以商招商	yi shang zhao shang	200
+基金招商	ji jin zhao shang	200
+耐心资本	nai xin zi ben	200
+大胆资本	da dan zi ben	200
+投早投小	tou zao tou xiao	200
+投硬科技	tou ying ke ji	200
+科创板	ke chuang ban	500
+全面注册制	quan mian zhu ce zhi	200
+退市常态化	tui shi chang tai hua	200
+市值管理	shi zhi guan li	200
+中特估	zhong te gu	200
+净值化	jing zhi hua	200
+理财破净	li cai po jing	200
+存量房贷利率	cun liang fang dai li lv	200
+LPR	lpr	200
+保交房	bao jiao fang	200
+城市房地产融资协调机制	cheng shi fang di chan rong zi xie tiao ji zhi	200
+现房销售	xian fang xiao shou	200
+以旧换新住房	yi jiu huan xin zhu fang	200
+收储存量房	shou chu cun liang fang	200
+配售型保障房	pei shou xing bao zhang fang	200
+城中村改造	cheng zhong cun gai zao	200
+平急两用	ping ji liang yong	200
+平急两用公共基础设施	ping ji liang yong gong gong ji chu she shi	200
+三大工程	san da gong cheng	200
+第四代住宅	di si dai zhu zhai	200
+第四代建筑	di si dai jian zhu	200
+低密住宅	di mi zhu zhai	200
+改善型需求	gai shan xing xu qiu	200
+置换需求	zhi huan xu qiu	200
+看房团	kan fang tuan	200
+线上看房	xian shang kan fang	200
+VR看房	vr kan fang	200
+住房养老金	zhu fang yang lao jin	200
+房屋体检	fang wu ti jian	200
+物业管家	wu ye guan jia	200
+社区管家	she qu guan jia	200
+社区食堂	she qu shi tang	200
+长者食堂	zhang zhe shi tang	200
+爱心食堂	ai xin shi tang	200
+共享厨房	gong xiang chu fang	200
+社区嵌入式服务	she qu qian ru shi fu wu	200
+一刻钟便民生活圈	yi ke zhong bian min sheng huo quan	200
+便民生活圈	bian min sheng huo quan	200
+邻里中心	lin li zhong xin	200
+社区团店	she qu tuan dian	200
+硬折扣	ying zhe kou	200
+品牌特卖	pin pai te mai	200
+会员店	hui yuan dian	500
+量贩零食	liang fan ling shi	200
+零食折扣店	ling shi zhe kou dian	200
+谷子店	gu zi dian	200
+二次元商业	er ci yuan shang ye	200
+手办墙	shou ban qiang	200
+盲盒经济	mang he jing ji	200
+一番赏	yi fan shang	200
+抽赏	chou shang	200
+卡牌经济	ka pai jing ji	200
+球星卡	qiu xing ka	200
+藏品卡	cang pin ka	200
+潮玩展	chao wan zhan	200
+同人展	tong ren zhan	200
+二次元经济	er ci yuan jing ji	200
+虚拟主播经济	xu ni zhu bo jing ji	200
+打赏经济	da shang jing ji	200
+粉丝经济	fen si jing ji	200
+应援经济	ying yuan jing ji	200
+周边经济	zhou bian jing ji	200
+联名经济	lian ming jing ji	200
+IP经济	ip jing ji	200
+IP授权	ip shou quan	200
+IP衍生品	ip yan sheng pin	200
+品牌IP化	pin pai ip hua	200
+城市IP	cheng shi ip	200
+文旅IP	wen lv ip	200
+文化IP	wen hua ip	200
+超级符号	chao ji fu hao	200
+语言钉	yu yan ding	200
+品牌年轻化	pin pai nian qing hua	200
+国潮设计	guo chao she ji	200
+东方美学	dong fang mei xue	200
+新中式设计	xin zhong shi she ji	200
+极简设计	ji jian she ji	200
+拟物化	ni wu hua	200
+玻璃拟态	bo li ni tai	200
+无障碍设计	wu zhang ai she ji	200
+包容性设计	bao rong xing she ji	200
+适老设计	shi lao she ji	200
+情感化设计	qing gan hua she ji	200
+微交互	wei jiao hu	200
+服务设计	fu wu she ji	200
+体验设计	ti yan she ji	200
+组件库	zu jian ku	500
+设计资产	she ji zi chan	200
+AIGC设计	aigc she ji	200
+AI绘画	ai hui hua	200
+AI设计	ai she ji	200
+智能修图	zhi neng xiu tu	200
+一键成片	yi jian cheng pian	200
+AI剪辑	ai jian ji	200
+AI配音	ai pei yin	200
+AI写作	ai xie zuo	200
+AI翻译	ai fan yi	200
+AI编程	ai bian cheng	200
+AI客服	ai ke fu	200
+AI主播	ai zhu bo	200
+AI面试	ai mian shi	200
+AI阅卷	ai yue juan	200
+AI问诊	ai wen zhen	200
+AI制药	ai zhi yao	200
+AI育种	ai yu zhong	200
+AI气象	ai qi xiang	200
+AI司南	ai si nan	200
+科学智能	ke xue zhi neng	200
+AI4S	ai4s	200
+智能算力	zhi neng suan li	200
+算力网络	suan li wang luo	200
+超算中心	chao suan zhong xin	200
+智算	zhi suan	500
+算力券	suan li quan	200
+公共数据授权运营	gong gong shu ju shou quan yun ying	200
+数据交易所	shu ju jiao yi suo	200
+数据资产入表	shu ju zi chan ru biao	200
+数据要素市场化	shu ju yao su shi chang hua	200
+可信数据空间	ke xin shu ju kong jian	200
+数字身份证	shu zi shen fen zheng	200
+网络身份证	wang luo shen fen zheng	200
+数据跨境流动	shu ju kua jing liu dong	200
+数字贸易	shu zi mao yi	200
+跨境直播	kua jing zhi bo	200
+海外仓	hai wai cang	500
+全托管	quan tuo guan	200
+半托管	ban tuo guan	200
+聚合支付	ju he zhi fu	200
+无感支付	wu gan zhi fu	200
+数字人民币钱包	shu zi ren min bi qian bao	200
+硬钱包	ying qian bao	200
+高质量发展	gao zhi liang fa zhan	200
+新发展格局	xin fa zhan ge ju	200
+新发展理念	xin fa zhan li nian	200
+枫桥经验	feng qiao jing yan	200
+网格化管理	wang ge hua guan li	200
+吹哨报到	chui shao bao dao	200
+红色物业	hong se wu ye	200
+乡村治理	xiang cun zhi li	200
+自治法治德治	zi zhi fa zhi de zhi	200
+人大代表联络站	ren da dai biao lian luo zhan	200
+政协委员工作室	zheng xie wei yuan gong zuo shi	200
+民生实事项目	min sheng shi shi xiang mu	200
+民生实事票决制	min sheng shi shi piao jue zhi	200
+阳光政务	yang guang zheng wu	200
+数字政府	shu zi zheng fu	200
+智慧政务	zhi hui zheng wu	200
+政务大厅	zheng wu da ting	200
+一窗受理	yi chuang shou li	200
+告知承诺制	gao zhi cheng nuo zhi	200
+秒批秒办	miao pi miao ban	200
+免证办	mian zheng ban	200
+电子证照	dian zi zheng zhao	200
+数据多跑路	shu ju duo pao lu	200
+政策直达	zheng ce zhi da	200
+营商环境优化	ying shang huan jing you hua	200
+亲清政商关系	qin qing zheng shang guan xi	200
+民营经济31条	min ying jing ji 31 tiao	200
+留抵退税	liu di tui shui	200
+六稳六保	liu wen liu bao	200
+扩内需	kuo nei xu	200
+促消费	cu xiao fei	200
+超大特大城市	chao da te da cheng shi	200
+老旧小区	lao jiu xiao qu	200
+韧性城市	ren xing cheng shi	200
+气候适应型城市	qi hou shi ying xing cheng shi	200
+青年发展型城市	qing nian fa zhan xing cheng shi	200
+老年友好型城市	lao nian you hao xing cheng shi	200
+无障碍环境	wu zhang ai huan jing	200
+社区生活圈	she qu sheng huo quan	200
+城市体检	cheng shi ti jian	200
+城市更新行动	cheng shi geng xin xing dong	200
+保障性住房	bao zhang xing zhu fang	200
+租赁住房	zu lin zhu fang	200
+青年驿站	qing nian yi zhan	200
+人才公寓	ren cai gong yu	200
+人才新政	ren cai xin zheng	200
+抢人大战	qiang ren da zhan	200
+新市民	xin shi min	200
+新就业群体	xin jiu ye qun ti	200
+骑手之家	qi shou zhi jia	200
+暖心驿站	nuan xin yi zhan	200
+户外劳动者服务站	hu wai lao dong zhe fu wu zhan	200
+爱心驿站	ai xin yi zhan	200
+社工站	she gong zhan	200
+时间银行	shi jian yin hang	200
+互助养老	hu zhu yang lao	200
+居家社区养老	ju jia she qu yang lao	200
+老年助餐	lao nian zhu can	200
+银发旅游	yin fa lv you	200
+智慧养老	zhi hui yang lao	200
+养老金融	yang lao jin rong	200
+养老产业	yang lao chan ye	200
+康养产业	kang yang chan ye	200
+大健康产业	da jian kang chan ye	200
+健康中国	jian kang zhong guo	200
+体卫融合	ti wei rong he	200
+医养结合	yi yang jie he	200
+医联体	yi lian ti	500
+县域医共体	xian yu yi gong ti	200
+互联网诊疗	hu lian wang zhen liao	200
+家庭医生签约	jia ting yi sheng qian yue	200
+医保电子凭证	yi bao dian zi ping zheng	200
+跨省异地就医	kua sheng yi di jiu yi	200
+门诊统筹	men zhen tong chou	200
+按病种付费	an bing zhong fu fei	200
+DRG付费	drg fu fei	200
+集采降价	ji cai jiang jia	200
+国家集采	guo jia ji cai	200
+带量采购	dai liang cai gou	200
+创新药械	chuang xin yao xie	200
+医疗器械注册人	yi liao qi xie zhu ce ren	200
+药品追溯码	yao pin zhui su ma	200
+电子处方	dian zi chu fang	200
+网售处方药	wang shou chu fang yao	200
+医美术后	yi mei shu hou	200
+再生医学	zai sheng yi xue	200
+细胞治疗	xi bao zhi liao	200
+基因检测	ji yin jian ce	200
+基因编辑	ji yin bian ji	200
+精准医疗	jing zhun yi liao	200
+肿瘤早筛	zhong liu zao shai	200
+液体活检	ye ti huo jian	200
+心理危机干预	xin li wei ji gan yu	200
+儿童青少年近视防控	er tong qing shao nian jin shi fang kong	200
+体重管理年	ti zhong guan li nian	200
+减重门诊	jian zhong men zhen	200
+抗微生物药物耐药	kang wei sheng wu yao wu nai yao	200
+疫苗犹豫	yi miao you yu	200
+序贯接种	xu guan jie zhong	200
+抗原自测	kang yuan zi ce	200
+场所码	chang suo ma	200
+电子围栏	dian zi wei lan	200
+静默管理	jing mo guan li	200
+发热门诊	fa re men zhen	200
+预检分诊	yu jian fen zhen	200
+院感防控	yuan gan fang kong	200
+疾控体系改革	ji kong ti xi gai ge	200
+预警响应	yu jing xiang ying	200
+应急物资储备	ying ji wu zi chu bei	200
+应急语言服务	ying ji yu yan fu wu	200
+防灾减灾	fang zai jian zai	200
+韧性社区	ren xing she qu	200
+防洪排涝	fang hong pai lao	200
+高温预警	gao wen yu jing	200
+碳中和技术	tan zhong he ji shu	200
+绿色低碳转型	lv se di tan zhuan xing	200
+碳排放双控	tan pai fang shuang kong	200
+碳市场	tan shi chang	500
+碳配额	tan pei e	200
+碳汇	tan hui	500
+海洋碳汇	hai yang tan hui	200
+蓝碳	lan tan	200
+林业碳汇	lin ye tan hui	200
+生态产品价值实现	sheng tai chan pin jia zhi shi xian	200
+GEP核算	gep he suan	200
+生态补偿	sheng tai bu chang	200
+河长制	he zhang zhi	200
+林长制	lin zhang zhi	200
+田长制	tian zhang zhi	200
+湾长制	wan zhang zhi	200
+无废城市	wu fei cheng shi	200
+塑料污染治理	su liao wu ran zhi li	200
+限塑令	xian su ling	200
+绿色包装	lv se bao zhuang	200
+碳中和酒店	tan zhong he jiu dian	200
+零碳工厂	ling tan gong chang	200
+绿色工厂	lv se gong chang	200
+绿色供应链	lv se gong ying lian	200
+ESG信息披露	esg xin xi pi lu	200
+可持续披露准则	ke chi xu pi lu zhun ze	200
+减排量	jian pai liang	200
+绿证交易	lv zheng jiao yi	200
+绿电直连	lv dian zhi lian	200
+沙戈荒基地	sha ge huang ji di	200
+大型风光基地	da xing feng guang ji di	200
+分布式能源	fen bu shi neng yuan	200
+微电网	wei dian wang	200
+智能微网	zhi neng wei wang	200
+需求响应	xu qiu xiang ying	200
+新型储能	xin xing chu neng	200
+抽水蓄能	chou shui xu neng	200
+压缩空气储能	ya suo kong qi chu neng	200
+飞轮储能	fei lun chu neng	200
+液流电池	ye liu dian chi	200
+氢储能	qing chu neng	200
+光热发电	guang re fa dian	200
+漂浮式风电	piao fu shi feng dian	200
+屋顶光伏	wu ding guang fu	200
+光伏治沙	guang fu zhi sha	200
+农光互补	nong guang hu bu	200
+渔光互补	yu guang hu bu	200
+源网荷储	yuan wang he chu	200
+多能互补	duo neng hu bu	200
+综合能源服务	zong he neng yuan fu wu	200
+能源托管	neng yuan tuo guan	200
+节能诊断	jie neng zhen duan	200
+合同能源管理	he tong neng yuan guan li	200
+碳资产管理	tan zi chan guan li	200
+碳足迹核算	tan zu ji he suan	200
+产品碳足迹	chan pin tan zu ji	200
+碳标签	tan biao qian	200
+CBAM	cbam	200
+绿色贸易壁垒	lv se mao yi bi lei	200
+供应链尽职调查	gong ying lian jin zhi diao cha	200
+关键矿产	guan jian kuang chan	200
+稀土管制	xi tu guan zhi	200
+逆全球化	ni quan qiu hua	200
+去风险	qu feng xian	200
+脱钩断链	tuo gou duan lian	200
+小院高墙	xiao yuan gao qiang	200
+全球发展倡议	quan qiu fa zhan chang yi	200
+全球安全倡议	quan qiu an quan chang yi	200
+共建一带一路	gong jian yi dai yi lu	200
+中欧班列	zhong ou ban lie	200
+西部陆海新通道	xi bu lu hai xin tong dao	200
+自贸港	zi mao gang	500
+海南自贸港	hai nan zi mao gang	200
+制度型开放	zhi du xing kai fang	200
+高水平开放	gao shui ping kai fang	200
+准入前国民待遇	zhun ru qian guo min dai yu	200
+跨境电商综试区	kua jing dian shang zong shi qu	200
+市场采购贸易	shi chang cai gou mao yi	200
+外贸新业态	wai mao xin ye tai	200
+国际物流	guo ji wu liu	200
+一单制	yi dan zhi	200
+通关一体化	tong guan yi ti hua	200
+单一窗口	dan yi chuang kou	200
+离岸贸易	li an mao yi	200
+新型离岸国际贸易	xin xing li an guo ji mao yi	200
+合格境外机构投资者	he ge jing wai ji gou tou zi zhe	200
+QFII	qfii	200
+沪深港通	hu shen gang tong	200
+债券通	zhai quan tong	200
+互换通	hu huan tong	200
+跨境理财通	kua jing li cai tong	200
+跨境人民币	kua jing ren min bi	200
+CIPS	cips	200
+数字货币桥	shu zi huo bi qiao	200
+多边央行数字货币桥	duo bian yang hang shu zi huo bi qiao	200
+联盟链	lian meng lian	200
+智能合约	zhi neng he yue	200
+NFT	nft	200
+Web3	web3	200
+DAO	dao	200
+元宇宙地产	yuan yu zhou di chan	200
+虚拟资产	xu ni zi chan	200
+院线电影	yuan xian dian ying	200
+网络电影	wang luo dian ying	200
+网络剧	wang luo ju	200
+竖屏短剧	shu ping duan ju	200
+小程序剧	xiao cheng xu ju	200
+短剧出海	duan ju chu hai	200
+霸总剧	ba zong ju	200
+年代剧	nian dai ju	200
+现实题材剧	xian shi ti cai ju	200
+主旋律影视	zhu xuan lv ying shi	200
+主旋律大片	zhu xuan lv da pian	200
+新主流电影	xin zhu liu dian ying	200
+科幻大片	ke huan da pian	200
+票房破亿	piao fang po yi	200
+口碑爆棚	kou bei bao peng	200
+中视频	zhong shi pin	200
+内容分发	nei rong fen fa	200
+独播剧	du bo ju	200
+会员剧	hui yuan ju	200
+超点	chao dian	200
+分账剧	fen zhang ju	200
+剧集工业化	ju ji gong ye hua	200
+影视工业化	ying shi gong ye hua	200
+LED虚拟拍摄	led xu ni pai she	200
+XR影棚	xr ying peng	200
+虚拟制片	xu ni zhi pian	200
+数字资产库	shu zi zi chan ku	200
+AI修复	ai xiu fu	200
+译制腔	yi zhi qiang	200
+解说视频	jie shuo shi pin	200
+二创剪辑	er chuang jian ji	200
+IP改编	ip gai bian	200
+原著党	yuan zhu dang	200
+剧粉	ju fen	200
+角色粉	jue se fen	200
+站姐	zhan jie	200
+拉踩	la cai	200
+装修瓜	zhuang xiu gua	200
+改档	gai dang	200
+超话社区	chao hua she qu	200
+免费游戏	mian fei you xi	200
+抽卡机制	chou ka ji zhi	200
+特效皮肤	te xiao pi fu	200
+云游戏	yun you xi	500
+电竞酒店	dian jing jiu dian	200
+电竞椅	dian jing yi	200
+游戏主播	you xi zhu bo	200
+游戏陪玩	you xi pei wan	200
+游戏搭子	you xi da zi	200
+虚拟陪玩	xu ni pei wan	200
+Steam	steam	200
+主机党	zhu ji dang	200
+玩家社区	wan jia she qu	200
+UGC游戏	ugc you xi	200
+沙盒游戏	sha he you xi	200
+FPS	fps	200
+MOBA	moba	200
+RPG	rpg	200
+MMO	mmo	200
+SLG	slg	200
+小程序游戏	xiao cheng xu you xi	200
+独立游戏节	du li you xi jie	200
+游戏出海	you xi chu hai	200
+国创动画	guo chuang dong hua	200
+虚拟演唱会	xu ni yan chang hui	200
+元宇宙演唱会	yuan yu zhou yan chang hui	200
+数字人主播	shu zi ren zhu bo	200
+AI数字人	ai shu zi ren	200
+捏脸师	nie lian shi	200
+表情包IP	biao qing bao ip	200
+在线演唱会	zai xian yan chang hui	200
+云音乐节	yun yin yue jie	200
+云蹦迪	yun beng di	200
+音乐节经济	yin yue jie jing ji	200
+票务平台	piao wu ping tai	200
+喜剧大会	xi ju da hui	200
+即兴喜剧	ji xing xi ju	200
+慢综艺	man zong yi	200
+观察类综艺	guan cha lei zong yi	200
+素人综艺	su ren zong yi	200
+垂类综艺	chui lei zong yi	200
+竞技综艺	jing ji zong yi	200
+户外真人秀	hu wai zhen ren xiu	200
+体育赛事版权	ti yu sai shi ban quan	200
+赛事转播	sai shi zhuan bo	200
+直播带货节	zhi bo dai huo jie	200
+体育营销	ti yu ying xiao	200
+冷门项目	leng men xiang mu	200
+小众运动	xiao zhong yun dong	200
+新兴运动	xin xing yun dong	200
+健身房年卡	jian shen fang nian ka	200
+健身搭子	jian shen da zi	200
+跑步经济	pao bu jing ji	200
+骑行热	qi xing re	200
+骑行经济	qi xing jing ji	200
+飞盘经济	fei pan jing ji	200
+垂钓经济	chui diao jing ji	200
+路亚	lu ya	200
+滑雪经济	hua xue jing ji	200
+冰雪旅游	bing xue lv you	200
+冰雪经济	bing xue jing ji	200
+室内滑雪	shi nei hua xue	200
+滑雪度假区	hua xue du jia qu	200
+双板	shuang ban	200
+跳水梦之队	tiao shui meng zhi dui	200
+女排精神	nv pai jing shen	200
+青训	qing xun	200
+CBA	cba	200
+乒超	ping chao	200
+主场经济	zhu chang jing ji	200
+主场氛围	zhu chang fen wei	200
+球迷文化	qiu mi wen hua	200
+观赛经济	guan sai jing ji	200
+城市马拉松	cheng shi ma la song	200
+桨板运动	jiang ban yun dong	200
+自由潜	zi you qian	200
+斯巴达勇士赛	si ba da yong shi sai	200
+功能训练	gong neng xun lian	200
+搏击操	bo ji cao	200
+拳击课	quan ji ke	200
+运动员归化	yun dong yuan gui hua	200
+体育饭圈化	ti yu fan quan hua	200
+粉丝接机	fen si jie ji	200
+打歌	da ge	200
+偶像元年	ou xiang yuan nian	200
+团体出道	tuan ti chu dao	200
+应援色	ying yuan se	200
+正版周边	zheng ban zhou bian	200
+签名照	qian ming zhao	200
+数字专辑	shu zi zhuan ji	200
+付费专辑	fu fei zhuan ji	200
+听歌自由	ting ge zi you	200
+音频平台	yin pin ping tai	200
+声音经济	sheng yin jing ji	200
+声音主播	sheng yin zhu bo	200
+AI歌手	ai ge shou	200
+AI作曲	ai zuo qu	200
+AI剧本	ai ju ben	200
+AI美术	ai mei shu	200
+AI原画	ai yuan hua	200
+AI动捕	ai dong bu	200
+动捕	dong bu	200
+OKR	okr	200
+KPI	kpi	200
+ROI	roi	200
+GMV	gmv	200
+SKU	sku	200
+BP	bp	200
+VC	vc	200
+PE	pe	200
+IPO	ipo	200
+天使轮	tian shi lun	200
+A轮	a lun	200
+B轮	b lun	200
+C轮	c lun	200
+天使投资人	tian shi tou zi ren	200
+FA	fa	200
+尽调	jin diao	200
+BP路演	bp lu yan	200
+ToB	tob	200
+ToC	toc	200
+ToG	tog	200
+B2B	b2b	200
+B2C	b2c	200
+O2O	o2o	200
+C2M	c2m	200
+DTC	dtc	200
+GTM	gtm	200
+PMF	pmf	200
+MVP	mvp	200
+POC	poc	200
+PaaS	paas	200
+IaaS	iaas	200
+CRM	crm	200
+ERP	erp	200
+SCRM	scrm	200
+CDP	cdp	200
+营销自动化	ying xiao zi dong hua	200
+NPS	nps	200
+DAU	dau	200
+MAU	mau	200
+ARPU	arpu	200
+LTV	ltv	200
+CAC	cac	200
+CPM	cpm	200
+CPC	cpc	200
+CPA	cpa	200
+CTR	ctr	200
+CVR	cvr	200
+SEO	seo	200
+SEM	sem	200
+ASO	aso	200
+KOL	kol	200
+KOC	koc	200
+MCN	mcn	200
+UGC	ugc	200
+PGC	pgc	200
+PUGC	pugc	200
+H5	h5	200
+公域	gong yu	200
+流量红利	liu liang hong li	200
+红利期	hong li qi	200
+赛道股	sai dao gu	200
+第二曲线	di er qu xian	200
+第一曲线	di yi qu xian	200
+飞轮效应	fei lun xiao ying	200
+增长飞轮	zeng zhang fei lun	200
+北极星指标	bei ji xing zhi biao	200
+OKR对齐	okr dui qi	200
+复盘会	fu pan hui	200
+共创会	gong chuang hui	200
+工作坊	gong zuo fang	500
+设计思维	she ji si wei	200
+用户旅程	yong hu lv cheng	200
+用户访谈	yong hu fang tan	200
+可用性测试	ke yong xing ce shi	200
+用户运营	yong hu yun ying	200
+内容运营	nei rong yun ying	200
+活动运营	huo dong yun ying	200
+增长运营	zeng zhang yun ying	200
+私域运营	si yu yun ying	200
+社群运营	she qun yun ying	200
+社群经济	she qun jing ji	200
+会员运营	hui yuan yun ying	200
+蚌埠住了	beng bu zhu le	200
+芜湖起飞	wu hu qi fei	200
+我勒个豆	wo lei ge dou	200
+造	zao	200
+转运锦鲤	zhuan yun jin li	200
+我礼貌吗	wo li mao ma	200
+这是可以说的吗	zhe shi ke yi shuo de ma	100
+我不李姐	wo bu li jie	200
+一整个爱住	yi zheng ge ai zhu	100
+有被冒犯到	you bei mao fan dao	200
+别骂了别骂了	bie ma le bie ma le	200
+此处应有掌声	ci chu ying you zhang sheng	200
+封神时刻	feng shen shi ke	200
+封神一战	feng shen yi zhan	200
+这波稳了	zhe bo wen le	200
+输麻了	shu ma le	200
+我上头了	wo shang tou le	200
+下头操作	xia tou cao zuo	200
+尴尬癌	gan ga ai	200
+表情管理	biao qing guan li	200
+人类高质量男性	ren lei gao zhi liang nan xing	100
+精致利己	jing zhi li ji	200
+躺平任嘲	tang ping ren chao	200
+摆烂式	bai lan shi	200
+偷感	tou gan	200
+松弛感穿搭	song chi gan chuan da	200
+班味穿搭	ban wei chuan da	200
+早八穿搭	zao ba chuan da	200
+秋乏	qiu fa	200
+贴秋膘	tie qiu biao	200
+办公室综合征	ban gong shi zong he zheng	200
+颈椎病年轻化	jing zhui bing nian qing hua	200
+久坐族	jiu zuo zu	200
+低头族	di tou zu	200
+熬夜族	ao ye zu	200
+弹幕护体	dan mu hu ti	200
+挖细节	wa xi jie	200
+考据党	kao ju dang	200
+对齐会	dui qi hui	200
+拉通对齐	la tong dui qi	200
+精准施策	jing zhun shi ce	200
+政策组合拳	zheng ce zu he quan	200
+政策工具箱	zheng ce gong ju xiang	200
+增量政策	zeng liang zheng ce	200
+存量政策	cun liang zheng ce	200
+预期管理	yu qi guan li	200
+市场预期	shi chang yu qi	200
+弱预期	ruo yu qi	200
+强预期	qiang yu qi	200
+躺赢局	tang ying ju	200
+宏	hong	200
+数字版权	shu zi ban quan	200
+区块链存证	qu kuai lian cun zheng	200
+AI侵权	ai qin quan	200
+AI洗稿	ai xi gao	200
+矩阵号	ju zhen hao	200
+账号矩阵	zhang hao ju zhen	200
+起号	qi hao	200
+违规词	wei gui ci	200
+封面党	feng mian dang	200
+震惊体	zhen jing ti	200
+鸡汤文	ji tang wen	200
+自媒体矩阵	zi mei ti ju zhen	200
+知识博主	zhi shi bo zhu	200
+干货博主	gan huo bo zhu	200
+测评博主	ce ping bo zhu	200
+探店博主	tan dian bo zhu	200
+种草博主	zhong cao bo zhu	200
+带货博主	dai huo bo zhu	200
+母婴博主	mu ying bo zhu	200
+数码博主	shu ma bo zhu	200
+科技博主	ke ji bo zhu	200
+时尚博主	shi shang bo zhu	200
+美妆博主	mei zhuang bo zhu	200
+健身博主	jian shen bo zhu	200
+美食博主	mei shi bo zhu	200
+vlog	vlog	200
+plog	plog	200
+Vlog博主	vlog bo zhu	200
+随手拍	sui shou pai	200
+手机摄影	shou ji she ying	200
+影像旗舰	ying xiang qi jian	200
+计算摄影	ji suan she ying	200
+折叠屏	zhe die ping	500
+卷轴屏	juan zhou ping	200
+反向充电	fan xiang chong dian	200
+直连卫星	zhi lian wei xing	200
+低轨卫星	di gui wei xing	200
+卫星互联网	wei xing hu lian wang	200
+6G	6g	200
+全光网	quan guang wang	200
+数字工厂	shu zi gong chang	200
+黑灯工厂	hei deng gong chang	200
+灯塔工厂	deng ta gong chang	200
+柔性制造	rou xing zhi zao	200
+智能制造	zhi neng zhi zao	500
+协作机器人	xie zuo ji qi ren	200
+服务机器人	fu wu ji qi ren	200
+四足机器人	si zu ji qi ren	200
+空域管理	kong yu guan li	200
+无人机物流	wu ren ji wu liu	200
+农业无人机	nong ye wu ren ji	200
+巡检无人机	xun jian wu ren ji	200
+空中交通	kong zhong jiao tong	200
+智慧交通	zhi hui jiao tong	200
+车路云	che lu yun	200
+遥控泊车	yao kong bo che	200
+车库直达	che ku zhi da	200
+车机互联	che ji hu lian	200
+智能座舱	zhi neng zuo cang	200
+语音助手	yu yin zhu shou	200
+大模型上车	da mo xing shang che	200
+智能体上车	zhi neng ti shang che	200
+潮玩改装	chao wan gai zhuang	200
+露营车改装	lu ying che gai zhuang	200
+房车经济	fang che jing ji	200
+床车旅行	chuang che lv xing	200
+床车	chuang che	200
+自驾营地	zi jia ying di	200
+服务区经济	fu wu qu jing ji	200
+充电一张网	chong dian yi zhang wang	200
+光储充一体化	guang chu chong yi ti hua	200
+光储充	guang chu chong	200
+超充站	chao chong zhan	200
+换电站	huan dian zhan	500
+虚拟电站	xu ni dian zhan	200
+婚恋观	hun lian guan	200
+不婚主义	bu hun zhu yi	200
+彩礼贷	cai li dai	200
+天价彩礼	tian jia cai li	200
+婚俗改革	hun su gai ge	200
+婚礼经济	hun li jing ji	200
+目的地婚礼	mu di di hun li	200
+婚礼策划	hun li ce hua	200
+伴娘经济	ban niang jing ji	200
+云婚礼	yun hun li	200
+相亲角	xiang qin jiao	200
+婚恋平台	hun lian ping tai	200
+情感博主	qing gan bo zhu	200
+清醒恋爱	qing xing lian ai	200
+恋爱协议	lian ai xie yi	200
+社恐星人	she kong xing ren	200
+i人	i ren	200
+e人	e ren	200
+i人e人	i ren e ren	200
+MBTI	mbti	200
+性格测试	xing ge ce shi	200
+九型人格	jiu xing ren ge	200
+小众圈层	xiao zhong quan ceng	200
+圈层文化	quan ceng wen hua	200
+同好社群	tong hao she qun	200
+圈层营销	quan ceng ying xiao	200
+次元壁	ci yuan bi	200
+纸片人	zhi pian ren	200
+厨力	chu li	200
+玩梗式	wan geng shi	200
+土味视频	tu wei shi pin	200
+土味营销	tu wei ying xiao	200
+沙雕动画	sha diao dong hua	200
+鬼畜视频	gui chu shi pin	200
+踩点视频	cai dian shi pin	200
+爆款音乐	bao kuan yin yue	200
+抖音神曲	dou yin shen qu	200
+洗脑神曲	xi nao shen qu	200
+音频直播	yin pin zhi bo	200
+语音房	yu yin fang	200
+连麦聊天	lian mai liao tian	200
+虚拟礼物	xu ni li wu	200
+粉丝勋章	fen si xun zhang	200
+主播公会	zhu bo gong hui	200
+直播切片分销	zhi bo qie pian fen xiao	200
+内容分成	nei rong fen cheng	200
+创作者经济	chuang zuo zhe jing ji	200
+创作者计划	chuang zuo zhe ji hua	200
+流量分成	liu liang fen cheng	200
+平台补贴	ping tai bu tie	200
+预售定金	yu shou ding jin	200
+直播间专享	zhi bo jian zhuan xiang	200
+全网最低价	quan wang zui di jia	200
+退差价	tui cha jia	200
+只换不修	zhi huan bu xiu	200
+以租代购	yi zu dai gou	200
+订阅经济	ding yue jing ji	200
+租赁经济	zu lin jing ji	200
+共享经济	gong xiang jing ji	200
+共享模式	gong xiang mo shi	200
+闲置经济	xian zhi jing ji	200
+循环时尚	xun huan shi shang	200
+旧物改造	jiu wu gai zao	200
+极简生活	ji jian sheng huo	200
+低欲望社会	di yu wang she hui	200
+躺平主义	tang ping zhu yi	200
+反消费主义	fan xiao fei zhu yi	200
+断糖	duan tang	200
+间歇性断食	jian xie xing duan shi	200
+得舒饮食	de shu yin shi	200
+抗炎饮食	kang yan yin shi	200
+肠道菌群	chang dao jun qun	200
+益生元	yi sheng yuan	200
+后生元	hou sheng yuan	200
+减盐减油减糖	jian yan jian you jian tang	200
+三减三健	san jian san jian	200
+马拉松训练	ma la song xun lian	200
+跑量	pao liang	200
+山系生活	shan xi sheng huo	200
+山系穿搭	shan xi chuan da	200
+Gorpcore	gorpcore	200
+城市户外	cheng shi hu wai	200
+硬核户外	ying he hu wai	200
+徒步鞋	tu bu xie	200
+抓绒	zhua rong	200
+三层穿衣法	san ceng chuan yi fa	200
+户外电源	hu wai dian yuan	200
+露营装备	lu ying zhuang bei	200
+露营收纳	lu ying shou na	200
+户外研学	hu wai yan xue	200
+自然营地	zi ran ying di	200
+森林营地	sen lin ying di	200
+沙漠营地	sha mo ying di	200
+草原营地	cao yuan ying di	200
+海边营地	hai bian ying di	200
+露营地管理	lu ying di guan li	200
+星空露营	xing kong lu ying	200
+天文研学	tian wen yan xue	200
+暗夜保护	an ye bao hu	200
+油烟污染	you yan wu ran	200
+扬尘治理	yang chen zhi li	200
+臭氧污染	chou yang wu ran	200
+大气污染治理	da qi wu ran zhi li	200
+水环境治理	shui huan jing zhi li	200
+黑臭水体	hei chou shui ti	200
+黄河战略	huang he zhan lve	200
+生态廊道	sheng tai lang dao	200
+旗舰物种	qi jian wu zhong	200
+国家植物园	guo jia zhi wu yuan	200
+自然保护地	zi ran bao hu di	200
+生态红线	sheng tai hong xian	200
+草原修复	cao yuan xiu fu	200
+矿山修复	kuang shan xiu fu	200
+土壤修复	tu rang xiu fu	200
+节水型社会	jie shui xing she hui	200
+雨水收集	yu shui shou ji	200
+城市内涝	cheng shi nei lao	200
+老旧管网改造	lao jiu guan wang gai zao	200
+燃气安全	ran qi an quan	200
+电动自行车充电安全	dian dong zi xing che chong dian an quan	200
+高空抛物	gao kong pao wu	200
+防范高空坠物	fang fan gao kong zhui wu	200
+电动车火灾	dian dong che huo zai	200
+应急演练	ying ji yan lian	200
+安全生产责任	an quan sheng chan ze ren	200
+全过程监管	quan guo cheng jian guan	200
+食品安全城市	shi pin an quan cheng shi	200
+阳光厨房	yang guang chu fang	200
+明厨亮灶	ming chu liang zao	200
+厨房革命	chu fang ge ming	200
+外卖封签	wai mai feng qian	200
+食安封签	shi an feng qian	200
+预制菜国标	yu zhi cai guo biao	200
+食品安全追溯	shi pin an quan zhui su	200
+日期标签	ri qi biao qian	200
+零添加	ling tian jia	200
+清洁标签	qing jie biao qian	200
+食安法	shi an fa	200
+反食品浪费法	fan shi pin lang fei fa	200
+个人信息保护法	ge ren xin xi bao hu fa	200
+家庭教育促进法	jia ting jiao yu cu jin fa	200
+生态环境公益诉讼	sheng tai huan jing gong yi su song	200
+公益诉讼检察	gong yi su song jian cha	200
+司法大数据	si fa da shu ju	200
+智慧法院	zhi hui fa yuan	200
+在线庭审	zai xian ting shen	200
+电子送达	dian zi song da	200
+一站式诉讼服务	yi zhan shi su song fu wu	200
+诉源治理	su yuan zhi li	200
+多元解纷	duo yuan jie fen	200
+新时代枫桥经验	xin shi dai feng qiao jing yan	200
+联合演训	lian he yan xun	200
+实战化训练	shi zhan hua xun lian	200
+新域新质	xin yu xin zhi	200
+无人作战	wu ren zuo zhan	200
+智能化战争	zhi neng hua zhan zheng	200
+航母编队	hang mu bian dui	200
+远海训练	yuan hai xun lian	200
+航空开放活动	hang kong kai fang huo dong	200
+烈士纪念日	lie shi ji nian ri	200
+英烈保护	ying lie bao hu	200
+多边主义	duo bian zhu yi	200
+全球治理	quan qiu zhi li	200
+区域全面经济伙伴关系	qu yu quan mian jing ji huo ban guan xi	200
+RCEP	rcep	200
+金砖扩容	jin zhuan kuo rong	200
+联合国气候大会	lian he guo qi hou da hui	200
+气候谈判	qi hou tan pan	200
+损失与损害基金	sun shi yu sun hai ji jin	200
+气候融资	qi hou rong zi	200
+碳边境调节机制	tan bian jing tiao jie ji zhi	200
+稀土出口管制	xi tu chu kou guan zhi	200
+芯片法案	xin pian fa an	200
+科技封锁	ke ji feng suo	200
+关键核心技术攻关	guan jian he xin ji shu gong guan	200
+新型举国体制	xin xing ju guo ti zhi	200
+国家实验室	guo jia shi yan shi	200
+全国重点实验室	quan guo zhong dian shi yan shi	200
+大科学装置	da ke xue zhuang zhi	200
+科技评价改革	ke ji ping jia gai ge	200
+破四唯	po si wei	200
+赛马制	sai ma zhi	200
+科研诚信	ke yan cheng xin	200
+论文工厂	lun wen gong chang	200
+开放获取	kai fang huo qu	200
+预印本	yu yin ben	200
+科技副总	ke ji fu zong	200
+科技特派员	ke ji te pai yuan	200
+新型研发机构	xin xing yan fa ji gou	200
+概念验证中心	gai nian yan zheng zhong xin	200
+中试平台	zhong shi ping tai	200
+技术经理人	ji shu jing li ren	200
+职务科技成果赋权	zhi wu ke ji cheng guo fu quan	200
+专利开放许可	zhuan li kai fang xu ke	200
+高价值专利	gao jia zhi zhuan li	200
+标准必要专利	biao zhun bi yao zhuan li	200
+开源许可	kai yuan xu ke	200
+开源基金会	kai yuan ji jin hui	200
+信创	xin chuang	500
+国产化替代	guo chan hua ti dai	200
+鸿蒙生态	hong meng sheng tai	200
+数据库国产化	shu ju ku guo chan hua	200
+云原生架构	yun yuan sheng jia gou	200
+微服务架构	wei fu wu jia gou	200
+服务网格	fu wu wang ge	200
+可观测性	ke guan ce xing	200
+全链路压测	quan lian lu ya ce	200
+态势感知	tai shi gan zhi	200
+安全运营中心	an quan yun ying zhong xin	200
+红蓝对抗	hong lan dui kang	200
+漏洞赏金	lou dong shang jin	200
+供应链攻击	gong ying lian gong ji	200
+深度伪造检测	shen du wei zao jian ce	200
+AI安全	ai an quan	200
+大模型安全	da mo xing an quan	200
+内容安全	nei rong an quan	200
+算法治理	suan fa zhi li	200
+算法透明度	suan fa tou ming du	200
+青少年模式	qing shao nian mo shi	200
+未成年人模式	wei cheng nian ren mo shi	200
+游戏时长限制	you xi shi chang xian zhi	200
+人脸识别防沉迷	ren lian shi bie fang chen mi	200
+工具调用	gong ju diao yong	200
+世界模型	shi jie mo xing	200
+多模态大模型	duo mo tai da mo xing	200
+人类反馈强化学习	ren lei fan kui qiang hua xue xi	200
+专家混合	zhuan jia hun he	200
+生成式人工智能服务	sheng cheng shi ren gong zhi neng fu wu	200
+图生图	tu sheng tu	500
+扩散模型	kuo san mo xing	200
+AI搜索	ai sou suo	500
+AI原生应用	ai yuan sheng ying yong	500
+AI工程化	ai gong cheng hua	200
+AI生成内容标识	ai sheng cheng nei rong biao shi	200
+AI编程助手	ai bian cheng zhu shou	500
+多智能体	duo zhi neng ti	200
+行业大模型	hang ye da mo xing	200
+端侧大模型	duan ce da mo xing	200
+AI手机	ai shou ji	500
+电子签章	dian zi qian zhang	200
+多维表格	duo wei biao ge	200
+微前端	wei qian duan	200
+数据湖	shu ju hu	500
+湖仓一体	hu cang yi ti	200
+商业航天	shang ye hang tian	200
+鸿蒙应用	hong meng ying yong	200
+国密算法	guo mi suan fa	200
+等保测评	deng bao ce ping	200
+等级保护	deng ji bao hu	200
+内容审核	nei rong shen he	200
+零信任架构	ling xin ren jia gou	200
+RISC-V	riscv	200
+芯粒	xin li	200
+先进封装	xian jin feng zhuang	200
+AI绘图	ai hui tu	500
+虚拟试穿	xu ni shi chuan	200
+生成式设计	sheng cheng shi she ji	200
+可变字体	ke bian zi ti	200
+商品卡	shang pin ka	200
+Sketch	sketch	200
+墨刀	mo dao	200
+Figma	figma	200
+Adobe XD	adobe xd	200
+蓝湖	lan hu	200
+摹客	mo ke	200
+即时设计	ji shi she ji	200
+MasterGo	mastergo	200
+Pixso	pixso	200
+潜在扩散	qian zai kuo san	200
+去噪扩散	qu zao kuo san	200
+神经辐射场	shen jing fu she chang	200
+虚拟数字人	xu ni shu zi ren	200
+虚拟试妆	xu ni shi zhuang	200
+文生图大模型	wen sheng tu da mo xing	200
+采样调度	cai yang diao du	200
+图像编辑模型	tu xiang bian ji mo xing	200
+指令式修图	zhi ling shi xiu tu	200
+超写实数字人	chao xie shi shu zi ren	200
+数字人直播	shu zi ren zhi bo	200
+唇形同步	chun xing tong bu	200
+动作驱动	dong zuo qu dong	200
+语音驱动	yu yin qu dong	200
+文本驱动	wen ben qu dong	200
+AI绘画工具	ai hui hua gong ju	200
+AI润色	ai run se	200
+AI摘要	ai zhai yao	200
+AI会议纪要	ai hui yi ji yao	200
+AI PPT	ai ppt	200
+AI外呼	ai wai hu	200
+AI质检	ai zhi jian	200
+AI营销	ai ying xiao	200
+AIGC素材	aigc su cai	200
+AI模特	ai mo te	200
+AI商品图	ai shang pin tu	200
+AI配音平台	ai pei yin ping tai	500
+AI字幕工具	ai zi mu gong ju	200
+AI剪辑工具	ai jian ji gong ju	200
+AI设计助手	ai she ji zhu shou	200
+一致性角色	yi zhi xing jue se	200
+角色一致性	jue se yi zhi xing	200
+风格一致性	feng ge yi zhi xing	200
+参考生图	can kao sheng tu	200
+文生视频模型	wen sheng shi pin mo xing	200
+视频生成	shi pin sheng cheng	200
+关键帧生成	guan jian zhen sheng cheng	200
+运动笔刷	yun dong bi shua	200
+视频延长	shi pin yan chang	200
+音频生成	yin pin sheng cheng	200
+音乐生成	yin yue sheng cheng	200
+音效生成	yin xiao sheng cheng	200
+三维生成	san wei sheng cheng	200
+高斯泼溅	gao si po jian	200
+AI视频工具	ai shi pin gong ju	200
+AI伴写	ai ban xie	200
+AI表格	ai biao ge	200
+生成式搜索	sheng cheng shi sou suo	200
+答案引擎	da an yin qing	200
+AI浏览器	ai liu lan qi	500
+AI笔记	ai bi ji	500
+AI换装	ai huan zhuang	200
+AI试镜	ai shi jing	200
+AI选角	ai xuan jue	200
+多图参考	duo tu can kao	200
+千人千面	qian ren qian mian	200
+个性化推荐模型	ge xing hua tui jian mo xing	200
+意图识别	yi tu shi bie	200
+槽位填充	cao wei tian chong	200
+多轮对话管理	duo lun dui hua guan li	200
+对话状态追踪	dui hua zhuang tai zhui zong	200
+兜底话术	dou di hua shu	200
+情感识别	qing gan shi bie	200
+异常行为识别	yi chang xing wei shi bie	200
+决策引擎	jue ce yin qing	200
+Copilot模式	copilot mo shi	200
+对话式交互	dui hua shi jiao hu	200
+澄清追问	cheng qing zhui wen	200
+客服质检模型	ke fu zhi jian mo xing	200
+流失预测	liu shi yu ce	200
+规则模型融合	gui ze mo xing rong he	200
+强化学习决策	qiang hua xue xi jue ce	200
+冷启动策略	leng qi dong ce lve	200
+自然语言界面	zi ran yu yan jie mian	200
+智能助手入口	zhi neng zhu shou ru kou	200
+副驾驶式工具	fu jia shi shi gong ju	200
+AI工作台	ai gong zuo tai	200
+智能体商店	zhi neng ti shang dian	200
+插件生态	cha jian sheng tai	200
+生成式推荐	sheng cheng shi tui jian	200
+拒答策略	ju da ce lve	200
+满意度预测	man yi du yu ce	200
+可解释规则	ke jie shi gui ze	200
+仿真环境训练	fang zhen huan jing xun lian	200
+奖励建模	jiang li jian mo	200
+策略优化	ce lve you hua	200
+在线探索	zai xian tan suo	200
+超级助手	chao ji zhu shou	200
+技能市场	ji neng shi chang	200
+知识订阅	zhi shi ding yue	200
+特征存储	te zheng cun chu	200
+实验追踪	shi yan zhui zong	200
+模型注册	mo xing zhu ce	200
+模型服务化	mo xing fu wu hua	200
+模型监控	mo xing jian kong	200
+数据漂移	shu ju piao yi	200
+分布式训练	fen bu shi xun lian	200
+混合精度训练	hun he jing du xun lian	200
+模型工程	mo xing gong cheng	200
+模型版本回滚	mo xing ban ben hui gun	200
+概念漂移	gai nian piao yi	200
+效果衰减	xiao guo shuai jian	200
+样本回流	yang ben hui liu	200
+训练流水线	xun lian liu shui xian	200
+梯度累积	ti du lei ji	200
+检查点保存	jian cha dian bao cun	200
+断点续训	duan dian xu xun	200
+训练加速	xun lian jia su	200
+算子优化	suan zi you hua	200
+通信优化	tong xin you hua	200
+智慧教育	zhi hui jiao yu	200
+智慧金融	zhi hui jin rong	200
+智能风控	zhi neng feng kong	200
+智能投顾	zhi neng tou gu	200
+智慧零售	zhi hui ling shou	200
+无人零售	wu ren ling shou	200
+智慧物流	zhi hui wu liu	200
+视频结构化	shi pin jie gou hua	200
+工业质检	gong ye zhi jian	200
+预测性维护	yu ce xing wei hu	200
+智慧矿山	zhi hui kuang shan	200
+智慧港口	zhi hui gang kou	200
+智慧电网	zhi hui dian wang	200
+病虫害识别	bing chong hai shi bie	200
+辅助诊断	fu zhu zhen duan	200
+影像辅助诊断	ying xiang fu zhu zhen duan	200
+临床决策支持	lin chuang jue ce zhi chi	200
+药物研发	yao wu yan fa	200
+蛋白质结构预测	dan bai zhi jie gou yu ce	200
+个性化学习	ge xing hua xue xi	200
+智能批改	zhi neng pi gai	200
+反欺诈模型	fan qi zha mo xing	200
+智能客服中心	zhi neng ke fu zhong xin	200
+信贷审批	xin dai shen pi	200
+销量预测	xiao liang yu ce	200
+动态定价	dong tai ding jia	200
+货架识别	huo jia shi bie	200
+仓储机器人	cang chu ji qi ren	200
+分拣自动化	fen jian zi dong hua	200
+交通信号优化	jiao tong xin hao you hua	200
+人流热力	ren liu re li	200
+应急指挥	ying ji zhi hui	200
+智慧司法	zhi hui si fa	200
+智慧文旅	zhi hui wen lv	200
+智能导览	zhi neng dao lan	200
+缺陷检测模型	que xian jian ce mo xing	200
+排产优化	pai chan you hua	200
+工艺优化	gong yi you hua	200
+智慧水务	zhi hui shui wu	200
+精准种植	jing zhun zhong zhi	200
+养殖监测	yang zhi jian ce	200
+病历结构化	bing li jie gou hua	200
+分子生成	fen zi sheng cheng	200
+智能问诊	zhi neng wen zhen	200
+健康管理助手	jian kang guan li zhu shou	200
+自适应学习	zi shi ying xue xi	200
+作文评分	zuo wen ping fen	200
+口语陪练	kou yu pei lian	200
+课堂分析	ke tang fen xi	200
+学习画像	xue xi hua xiang	200
+智能理赔	zhi neng li pei	200
+智能选品	zhi neng xuan pin	200
+智能补货	zhi neng bu huo	200
+末端配送	mo duan pei song	200
+政策问答	zheng ce wen da	200
+法律检索	fa lv jian suo	200
+合同审查	he tong shen cha	200
+虚拟讲解员	xu ni jiang jie yuan	200
+AI设计落地	ai she ji luo di	200
+AI内容运营	ai nei rong yun ying	200
+AI招聘	ai zhao pin	200
+简历筛选	jian li shai xuan	200
+行业智能化	hang ye zhi neng hua	200
+AI教师	ai jiao shi	200
+AI助教	ai zhu jiao	200
+投研助手	tou yan zhu shou	200
+研报生成	yan bao sheng cheng	200
+政务大模型	zheng wu da mo xing	200
+AI私域助手	ai si yu zhu shou	200
+面试评估	mian shi ping gu	200
+AI培训	ai pei xun	200
+AI知识管理	ai zhi shi guan li	200
+AI合规审查	ai he gui shen cha	200
+多任务学习	duo ren wu xue xi	200
+自监督学习	zi jian du xue xi	200
+弱监督学习	ruo jian du xue xi	200
+因果推断	yin guo tui duan	200
+束搜索	shu sou suo	200
+交叉熵损失	jiao cha shang sun shi	200
+参数服务器架构	can shu fu wu qi jia gou	200
+元学习	yuan xue xi	200
+持续学习	chi xu xue xi	200
+位置嵌入	wei zhi qian ru	200
+特殊标记	te shu biao ji	200
+掩码机制	yan ma ji zhi	200
+核采样	he cai yang	200
+贪心解码	tan xin jie ma	200
+重复惩罚	chong fu cheng fa	200
+对数似然	dui shu si ran	200
+困惑度	kun huo du	500
+学习率预热	xue xi lv yu re	200
+余弦退火	yu xian tui huo	200
+梯度裁剪	ti du cai jian	200
+张量核心	zhang liang he xin	200
+词表大小	ci biao da xiao	200
+因果掩码	yin guo yan ma	200
+梯度检查点	ti du jian cha dian	200
+优化器状态	you hua qi zhuang tai	200
+激活量化	ji huo liang hua	200
+分组量化	fen zu liang hua	200
+权重反量化	quan zhong fan liang hua	200
+互联带宽	hu lian dai kuan	200
+训练吞吐	xun lian tun tu	200
+数据加载器	shu ju jia zai qi	200
+检查点恢复	jian cha dian hui fu	200
+集合通信	ji he tong xin	200
+全归约	quan gui yue	200
+环形归约	huan xing gui yue	200
+抢占式调度	qiang zhan shi diao du	200
+推理引擎	tui li yin qing	200
+分页注意力	fen ye zhu yi li	200
+词元流式输出	ci yuan liu shi shu chu	200
+流式响应	liu shi xiang ying	200
+首包时间	shou bao shi jian	200
+可解释AI	ke jie shi ai	200
+模型评测	mo xing ping ce	200
+基准数据集	ji zhun shu ju ji	200
+人工评测	ren gong ping ce	200
+自动评测	zi dong ping ce	200
+有害内容检测	you hai nei rong jian ce	200
+模型可解释性	mo xing ke jie shi xing	200
+算法歧视	suan fa qi shi	200
+AI伦理	ai lun li	200
+科技伦理审查	ke ji lun li shen cha	200
+AI中台	ai zhong tai	200
+数据标注平台	shu ju biao zhu ping tai	200
+标注规范	biao zhu gui fan	200
+标注质量	biao zhu zhi liang	200
+众包标注	zhong bao biao zhu	200
+主动学习	zhu dong xue xi	200
+评测集构建	ping ce ji gou jian	200
+大模型竞技场	da mo xing jing ji chang	200
+偏好对齐评测	pian hao dui qi ping ce	200
+鲁棒性评测	lu bang xing ping ce	200
+公平性评测	gong ping xing ping ce	200
+价值观对齐	jia zhi guan dui qi	200
+内容安全护栏	nei rong an quan hu lan	200
+输入输出过滤	shu ru shu chu guo lv	200
+敏感内容识别	min gan nei rong shi bie	200
+隐式水印	yin shi shui yin	200
+内容溯源	nei rong su yuan	200
+决策透明	jue ce tou ming	200
+算法审计	suan fa shen ji	200
+算法责任	suan fa ze ren	200
+偏见缓解	pian jian huan jie	200
+人机边界	ren ji bian jie	200
+主体责任	zhu ti ze ren	200
+伦理委员会	lun li wei yuan hui	200
+训练数据版权	xun lian shu ju ban quan	200
+知识产权争议	zhi shi chan quan zheng yi	200
+合理使用边界	he li shi yong bian jie	200
+AI安全评估	ai an quan ping gu	200
+大模型安全测评	da mo xing an quan ce ping	200
+模型卡	mo xing ka	200
+模型版本管理	mo xing ban ben guan li	200
+模型服务监控	mo xing fu wu jian kong	200
+调用量统计	diao yong liang tong ji	200
+词元计费	ci yuan ji fei	200
+上下文计费	shang xia wen ji fei	200
+算力成本	suan li cheng ben	200
+单次推理成本	dan ci tui li cheng ben	200
+投资回报测算	tou zi hui bao ce suan	200
+AI应用落地	ai ying yong luo di	200
+场景适配	chang jing shi pei	200
+业务闭环	ye wu bi huan	200
+模型管理平台	mo xing guan li ping tai	200
+提示词管理	ti shi ci guan li	200
+版本灰度	ban ben hui du	200
+评测流水线	ping ce liu shui xian	200
+交叉校验	jiao cha jiao yan	200
+专家标注	zhuan jia biao zhu	200
+难例挖掘	nan li wa jue	200
+数据飞轮	shu ju fei lun	200
+标注一致性	biao zhu yi zhi xing	200
+AI责任保险	ai ze ren bao xian	200
+AI监管沙盒	ai jian guan sha he	200
+能力边界声明	neng li bian jie sheng ming	200
+智能代码补全	zhi neng dai ma bu quan	200
+代码解释	dai ma jie shi	200
+缺陷检测	que xian jian ce	200
+单元测试生成	dan yuan ce shi sheng cheng	200
+接口文档生成	jie kou wen dang sheng cheng	200
+自然语言转代码	zi ran yu yan zhuan dai ma	200
+命令行助手	ming ling hang zhu shou	200
+代码评审助手	dai ma ping shen zhu shou	200
+安全代码扫描	an quan dai ma sao miao	200
+氛围编程	fen wei bian cheng	200
+规格驱动开发	gui ge qu dong kai fa	200
+上下文工程	shang xia wen gong cheng	200
+仓库级理解	cang ku ji li jie	200
+多文件编辑	duo wen jian bian ji	200
+终端智能体	zhong duan zhi neng ti	200
+模型上下文协议	mo xing shang xia wen xie yi	500
+工具协议	gong ju xie yi	200
+代码解释器	dai ma jie shi qi	200
+流程自动化	liu cheng zi dong hua	200
+人机协同	ren ji xie tong	500
+规划能力	gui hua neng li	200
+行动空间	xing dong kong jian	200
+观察反馈	guan cha fan kui	200
+反思循环	fan si xun huan	200
+智能体协作	zhi neng ti xie zuo	200
+智能体编排	zhi neng ti bian pai	200
+角色扮演智能体	jue se ban yan zhi neng ti	200
+任务型智能体	ren wu xing zhi neng ti	200
+自主智能体	zi zhu zhi neng ti	200
+工作流智能体	gong zuo liu zhi neng ti	200
+记忆机制	ji yi ji zhi	200
+记忆检索	ji yi jian suo	200
+上下文压缩	shang xia wen ya suo	200
+沙箱执行	sha xiang zhi xing	200
+浏览器代理	liu lan qi dai li	200
+智能流程	zhi neng liu cheng	200
+人工确认	ren gong que ren	200
+权限边界	quan xian bian jie	200
+越权风险	yue quan feng xian	200
+智能体安全	zhi neng ti an quan	200
+计算机操作代理	ji suan ji cao zuo dai li	200
+客服机器人	ke fu ji qi ren	200
+实体识别	shi ti shi bie	200
+智能问答	zhi neng wen da	200
+检索增强	jian suo zeng qiang	500
+知识库问答	zhi shi ku wen da	200
+文档切分	wen dang qie fen	200
+文本分块	wen ben fen kuai	200
+嵌入模型	qian ru mo xing	200
+文本嵌入	wen ben qian ru	200
+向量检索	xiang liang jian suo	200
+语义检索	yu yi jian suo	200
+关键词检索	guan jian ci jian suo	200
+图谱问答	tu pu wen da	200
+本体建模	ben ti jian mo	200
+向量索引	xiang liang suo yin	200
+索引分片	suo yin fen pian	200
+企业知识库	qi ye zhi shi ku	200
+语义切分	yu yi qie fen	200
+块大小	kuai da xiao	200
+重叠窗口	chong die chuang kou	200
+混合检索	hun he jian suo	200
+稀疏检索	xi shu jian suo	200
+稠密检索	chou mi jian suo	200
+上下文注入	shang xia wen zhu ru	200
+引用溯源	yin yong su yuan	200
+答案溯源	da an su yuan	200
+知识切片	zhi shi qie pian	200
+图检索	tu jian suo	200
+多跳问答	duo tiao wen da	200
+查询改写	cha xun gai xie	200
+查询扩展	cha xun kuo zhan	200
+多查询生成	duo cha xun sheng cheng	200
+假设文档嵌入	jia she wen dang qian ru	200
+自反思检索	zi fan si jian suo	200
+增量索引	zeng liang suo yin	200
+近似最近邻	jin si zui jin lin	200
+多租户隔离	duo zu hu ge li	200
+权限过滤	quan xian guo lv	200
+文档权限	wen dang quan xian	200
+工单助手	gong dan zhu shou	200
+代理式检索	dai li shi jian suo	200
+协作机械臂	xie zuo ji xie bi	200
+自主导航	zi zhu dao hang	200
+同步定位与建图	tong bu ding wei yu jian tu	200
+机器人中间件	ji qi ren zhong jian jian	200
+通用人形机器人	tong yong ren xing ji qi ren	200
+轮式机器人	lun shi ji qi ren	200
+灵巧手	ling qiao shou	500
+力控	li kong	200
+力觉反馈	li jue fan kui	200
+触觉传感	chu jue chuan gan	200
+视觉伺服	shi jue si fu	200
+抓取策略	zhua qu ce lve	200
+操作策略学习	cao zuo ce lve xue xi	200
+示教学习	shi jiao xue xi	200
+仿真到现实	fang zhen dao xian shi	200
+域随机化	yu sui ji hua	200
+动作空间	dong zuo kong jian	200
+环境建模	huan jing jian mo	200
+空间智能	kong jian zhi neng	200
+空间推理	kong jian tui li	200
+场景理解	chang jing li jie	200
+任务规划	ren wu gui hua	200
+导航规划	dao hang gui hua	200
+硬实时	ying shi shi	200
+机器人数据集	ji qi ren shu ju ji	200
+遥操作	yao cao zuo	200
+遥操作采集	yao cao zuo cai ji	200
+人形机器人本体	ren xing ji qi ren ben ti	200
+关节模组	guan jie mo zu	200
+谐波减速器	xie bo jian su qi	200
+无框力矩电机	wu kuang li ju dian ji	200
+视频预测模型	shi pin yu ce mo xing	200
+长程任务	chang cheng ren wu	200
+人脸比对	ren lian bi dui	200
+语义分割	yu yi fen ge	200
+文本检测	wen ben jian ce	200
+人脸聚类	ren lian ju lei	200
+图像修复	tu xiang xiu fu	200
+图像去水印	tu xiang qu shui yin	200
+人像分割	ren xiang fen ge	200
+抠像分割	kou xiang fen ge	200
+实例分割	shi li fen ge	200
+关键点检测	guan jian dian jian ce	200
+姿态估计	zi tai gu ji	200
+深度估计	shen du gu ji	200
+光流估计	guang liu gu ji	200
+表格识别	biao ge shi bie	200
+票据识别	piao ju shi bie	200
+文档矫正	wen dang jiao zheng	200
+图像超分	tu xiang chao fen	200
+视觉问答	shi jue wen da	200
+版面分析	ban mian fen xi	200
+公式识别	gong shi shi bie	200
+以文搜图	yi wen sou tu	200
+语音转写	yu yin zhuan xie	200
+视觉语言模型	shi jue yu yan mo xing	200
+图文问答	tu wen wen da	200
+声音复刻	sheng yin fu ke	200
+文档理解	wen dang li jie	200
+视频理解	shi pin li jie	200
+音频理解	yin pin li jie	200
+语音大模型	yu yin da mo xing	200
+音色迁移	yin se qian yi	200
+视觉编码器	shi jue bian ma qi	200
+模态对齐	mo tai dui qi	200
+跨模态检索	kua mo tai jian suo	200
+统一表征	tong yi biao zheng	200
+注意力机制	zhu yi li ji zhi	200
+自注意力	zi zhu yi li	200
+知识蒸馏	zhi shi zheng liu	200
+通用大模型	tong yong da mo xing	200
+垂直大模型	chui zhi da mo xing	200
+专用模型	zhuan yong mo xing	200
+基座模型	ji zuo mo xing	200
+指令微调	zhi ling wei tiao	200
+监督微调	jian du wei tiao	200
+对齐训练	dui qi xun lian	200
+上下文学习	shang xia wen xue xi	200
+少量示例	shao liang shi li	200
+思维树	si wei shu	200
+自洽性	zi qia xing	200
+上下文窗口	shang xia wen chuang kou	200
+位置编码	wei zhi bian ma	200
+多头注意力	duo tou zhu yi li	200
+稀疏注意力	xi shu zhu yi li	200
+混合专家模型	hun he zhuan jia mo xing	200
+参数规模	can shu gui mo	200
+模型剪枝	mo xing jian zhi	200
+模型蒸馏	mo xing zheng liu	200
+量化压缩	liang hua ya suo	200
+低比特量化	di bi te liang hua	200
+权重压缩	quan zhong ya suo	200
+参数高效微调	can shu gao xiao wei tiao	200
+低秩适配	di zhi shi pei	200
+前缀微调	qian zhui wei tiao	200
+适配器微调	shi pei qi wei tiao	200
+提示微调	ti shi wei tiao	200
+持续预训练	chi xu yu xun lian	200
+语料清洗	yu liao qing xi	200
+数据配比	shu ju pei bi	200
+数据合成	shu ju he cheng	200
+合成数据	he cheng shu ju	500
+指令数据集	zhi ling shu ju ji	200
+评测基准	ping ce ji zhun	200
+评测榜单	ping ce bang dan	200
+能力涌现	neng li yong xian	200
+尺度定律	chi du ding lv	200
+缩放定律	suo fang ding lv	200
+知识截断	zhi shi jie duan	200
+灾难性遗忘	zai nan xing yi wang	200
+安全对齐	an quan dui qi	200
+越狱提示	yue yu ti shi	200
+提示注入	ti shi zhu ru	500
+对抗样本	dui kang yang ben	200
+红队测试	hong dui ce shi	200
+生成内容标识	sheng cheng nei rong biao shi	200
+大模型备案	da mo xing bei an	200
+闭源模型	bi yuan mo xing	200
+模型即服务	mo xing ji fu wu	200
+推理服务	tui li fu wu	200
+键值缓存	jian zhi huan cun	200
+张量并行	zhang liang bing xing	200
+流水线并行	liu shui xian bing xing	200
+推理延迟	tui li yan chi	200
+偏好优化	pian hao you hua	200
+自我反思	zi wo fan si	200
+推理链	tui li lian	200
+长上下文	chang shang xia wen	200
+滑动窗口注意力	hua dong chuang kou zhu yi li	200
+线性注意力	xian xing zhu yi li	200
+路由网络	lu you wang luo	200
+稀疏激活	xi shu ji huo	200
+激活参数	ji huo can shu	200
+稠密模型	chou mi mo xing	200
+领域自适应	ling yu zi shi ying	200
+偏好数据集	pian hao shu ju ji	200
+事实性幻觉	shi shi xing huan jue	200
+灾难性继承	zai nan xing ji cheng	200
+间接提示注入	jian jie ti shi zhu ru	200
+模型投毒	mo xing tou du	200
+后门攻击	hou men gong ji	200
+模型水印	mo xing shui yin	200
+语料合规	yu liao he gui	200
+开源权重	kai yuan quan zhong	200
+批处理推理	pi chu li tui li	200
+连续批处理	lian xu pi chu li	200
+前缀缓存	qian zhui huan cun	200
+投机解码	tou ji jie ma	200
+序列并行	xu lie bing xing	200
+显存优化	xian cun you hua	200
+显存碎片	xian cun sui pian	200
+算子融合	suan zi rong he	200
+图编译	tu bian yi	200
+推理框架	tui li kuang jia	200
+在线推理	zai xian tui li	200
+离线推理	li xian tui li	200
+首字延迟	shou zi yan chi	200
+每秒输出词元	mei miao shu chu ci yuan	200
+提示词库	ti shi ci ku	200
+场景模板	chang jing mu ban	200
+角色指令	jue se zhi ling	200
+输出格式约束	shu chu ge shi yue shu	200
+结构化输出	jie gou hua shu chu	200
+少样本示例	shao yang ben shi li	200
+思维链模板	si wei lian mu ban	200
+工具生态	gong ju sheng tai	200
+函数签名约束	han shu qian ming yue shu	200
+调用链编排	diao yong lian bian pai	200
+记忆库	ji yi ku	500
+工具描述规范	gong ju miao shu gui fan	200
+能力边界说明	neng li bian jie shuo ming	200
+向量化索引	xiang liang hua suo yin	200
+召回策略编排	zhao hui ce lve bian pai	200
+多轮工具调用	duo lun gong ju diao yong	200
+结果校验	jie guo jiao yan	200
+失败重规划	shi bai chong gui hua	200
+人工接管	ren gong jie guan	200
+权限最小化	quan xian zui xiao hua	200
+日志留痕	ri zhi liu hen	200
+可回溯执行	ke hui su zhi xing	200
+沙箱隔离环境	sha xiang ge li huan jing	200
+成本上限控制	cheng ben shang xian kong zhi	200
+API调用	api diao yong	500
+SDK集成	sdk ji cheng	500
+模型开源协议	mo xing kai yuan xie yi	200
+权重开放	quan zhong kai fang	200
+社区模型	she qu mo xing	200
+模型排行榜	mo xing pai hang bang	200
+模型选型	mo xing xuan xing	200
+多模型路由	duo mo xing lu you	200
+模型聚合平台	mo xing ju he ping tai	200
+模型即服务市场	mo xing ji fu wu shi chang	200
+接口限流	jie kou xian liu	200
+并发配额	bing fa pei e	200
+调用凭证	diao yong ping zheng	200
+私有化模型	si you hua mo xing	200
+本地部署模型	ben di bu shu mo xing	200
+推理一体机	tui li yi ti ji	200
+模型微调服务	mo xing wei tiao fu wu	200
+行业数据增强	hang ye shu ju zeng qiang	200
+知识注入	zhi shi zhu ru	200
+领域知识库	ling yu zhi shi ku	200
+上下文长度限制	shang xia wen chang du xian zhi	200
+并发能力	bing fa neng li	200
+稳定性保障	wen ding xing bao zhang	200
+模型灰度切换	mo xing hui du qie huan	200
+成本优化	cheng ben you hua	200
+缓存复用	huan cun fu yong	200
+批处理窗口	pi chu li chuang kou	200
+离线批量生成	li xian pi liang sheng cheng	200
+模型替换成本	mo xing ti huan cheng ben	200
+模型能力清单	mo xing neng li qing dan	200
+降级备用模型	jiang ji bei yong mo xing	200
+提示词缓存	ti shi ci huan cun	200
+NPU	npu	200
+端侧推理	duan ce tui li	200
+端云协同	duan yun xie tong	200
+模型量化部署	mo xing liang hua bu shu	200
+设备端推理	she bei duan tui li	200
+异构算力调度	yi gou suan li diao du	200
+AI电脑	ai dian nao	200
+AI眼镜	ai yan jing	200
+AI耳机	ai er ji	200
+AI玩具	ai wan ju	200
+本地知识库	ben di zhi shi ku	200
+离线模型	li xian mo xing	200
+隐私推理	yin si tui li	200
+蒸馏小模型	zheng liu xiao mo xing	200
+轻量化模型	qing liang hua mo xing	200
+智能体硬件	zhi neng ti ying jian	200
+随身智能体	sui shen zhi neng ti	200
+视频插帧	shi pin cha zhen	200
+视频去抖	shi pin qu dou	200
+视频超分	shi pin chao fen	200
+视频抠像	shi pin kou xiang	200
+事件检测	shi jian jian ce	200
+轨迹追踪	gui ji zhui zong	200
+视频修复	shi pin xiu fu	200
+视频摘要	shi pin zhai yao	200
+视频检索	shi pin jian suo	200
+视频生成模型	shi pin sheng cheng mo xing	200
+评测维度	ping ce wei du	200
+能力雷达	neng li lei da	200
+场景化评测	chang jing hua ping ce	200
+长文本评测	chang wen ben ping ce	200
+多语言评测	duo yu yan ping ce	200
+安全评测集	an quan ping ce ji	200
+语料库建设	yu liao ku jian she	200
+领域语料	ling yu yu liao	200
+指令数据构造	zhi ling shu ju gou zao	200
+对话数据	dui hua shu ju	200
+多轮对话样本	duo lun dui hua yang ben	200
+语音唤醒	yu yin huan xing	200
+语音降噪	yu yin jiang zao	200
+回声消除	hui sheng xiao chu	200
+实时转写	shi shi zhuan xie	200
+语音合成音库	yu yin he cheng yin ku	200
+说话人分离	shuo hua ren fen li	200
+语音情感识别	yu yin qing gan shi bie	200
+韵律控制	yun lv kong zhi	200
+缓存中间件	huan cun zhong jian jian	200
+缓存穿透	huan cun chuan tou	200
+缓存击穿	huan cun ji chuan	200
+缓存雪崩	huan cun xue beng	200
+API网关	api wang guan	500
+调度框架	diao du kuang jia	200
+RPC框架	rpc kuang jia	200
+分布式会话	fen bu shi hui hua	200
+分布式ID	fen bu shi id	200
+批流一体	pi liu yi ti	200
+分布式任务调度	fen bu shi ren wu diao du	200
+热点探测	re dian tan ce	200
+接口契约	jie kou qi yue	200
+分布式追踪系统	fen bu shi zhui zong xi tong	200
+特性开关平台	te xing kai guan ping tai	200
+任务编排	ren wu bian pai	200
+容器编排	rong qi bian pai	200
+镜像仓库	jing xiang cang ku	200
+容器镜像	rong qi jing xiang	200
+工作负载	gong zuo fu zai	200
+函数计算	han shu ji suan	200
+金丝雀发布	jin si que fa bu	200
+蓝绿部署	lan lv bu shu	200
+滚动发布	gun dong fa bu	200
+配置中心	pei zhi zhong xin	200
+注册中心	zhu ce zhong xin	200
+服务注册	fu wu zhu ce	200
+指标监控	zhi biao jian kong	200
+分布式追踪	fen bu shi zhui zong	200
+边车容器	bian che rong qi	200
+初始化容器	chu shi hua rong qi	200
+节点池	jie dian chi	200
+水平扩容	shui ping kuo rong	200
+垂直扩容	chui zhi kuo rong	200
+流量治理	liu liang zhi li	200
+流量染色	liu liang ran se	200
+就绪探针	jiu xu tan zhen	200
+存活探针	cun huo tan zhen	200
+资源配额	zi yuan pei e	200
+亲和性调度	qin he xing diao du	200
+污点容忍	wu dian rong ren	200
+集群联邦	ji qun lian bang	200
+多集群管理	duo ji qun guan li	200
+调用链分析	diao yong lian fen xi	200
+性能剖析	xing neng pou xi	200
+启动探针	qi dong tan zhen	200
+需求池	xu qiu chi	200
+需求优先级	xu qiu you xian ji	200
+需求评审会	xu qiu ping shen hui	200
+产品规划	chan pin gui hua	200
+产品原型	chan pin yuan xing	200
+交互说明	jiao hu shuo ming	200
+业务流程图	ye wu liu cheng tu	200
+产品验收	chan pin yan shou	200
+日活跃用户	ri huo yue yong hu	200
+月活跃用户	yue huo yue yong hu	200
+新增用户	xin zeng yong hu	200
+目标用户	mu biao yong hu	200
+最小可行产品	zui xiao ke xing chan pin	200
+敏捷迭代	min jie die dai	200
+产品路线图	chan pin lu xian tu	200
+版本节奏	ban ben jie zou	200
+功能清单	gong neng qing dan	200
+高保真原型	gao bao zhen yuan xing	200
+低保真原型	di bao zhen yuan xing	200
+异常流程	yi chang liu cheng	200
+验收清单	yan shou qing dan	200
+上线公告	shang xian gong gao	200
+工单跟进	gong dan gen jin	200
+产品数据	chan pin shu ju	200
+流失用户	liu shi yong hu	200
+召回策略	zhao hui ce lve	200
+冷启动方案	leng qi dong fang an	200
+价值主张	jia zhi zhu zhang	200
+差异化竞争	cha yi hua jing zheng	200
+竞品拆解	jing pin chai jie	200
+用户共创	yong hu gong chuang	200
+内测招募	nei ce zhao mu	200
+公测资格	gong ce zi ge	200
+种子用户	zhong zi yong hu	200
+启动页文案	qi dong ye wen an	200
+免费增值	mian fei zeng zhi	200
+付费转化	fu fei zhuan hua	200
+需求转化率	xu qiu zhuan hua lv	200
+功能使用率	gong neng shi yong lv	200
+增长实验	zeng zhang shi yan	200
+产品出海	chan pin chu hai	200
+订阅转化	ding yue zhuan hua	200
+试用期设计	shi yong qi she ji	200
+分层定价	fen ceng ding jia	200
+席位定价	xi wei ding jia	200
+合规适配	he gui shi pei	200
+开源商业化	kai yuan shang ye hua	200
+用量定价	yong liang ding jia	200
+专属云	zhuan shu yun	200
+实施交付	shi shi jiao fu	200
+交付周期	jiao fu zhou qi	200
+接口对接	jie kou dui jie	200
+单点登录对接	dan dian deng lu dui jie	200
+销售漏斗	xiao shou lou dou	200
+制造执行	zhi zao zhi xing	200
+物料清单	wu liao qing dan	200
+审批流	shen pi liu	500
+流程审批	liu cheng shen pi	200
+企业网盘	qi ye wang pan	200
+音视频会议	yin shi pin hui yi	200
+考勤打卡	kao qin da ka	200
+总账管理	zong zhang guan li	200
+应收应付	ying shou ying fu	200
+混合云部署	hun he yun bu shu	200
+云原生应用	yun yuan sheng ying yong	200
+席位授权	xi wei shou quan	200
+账号授权	zhang hao shou quan	200
+客户成功	ke hu cheng gong	200
+上线切换	shang xian qie huan	200
+数据初始化	shu ju chu shi hua	200
+主数据同步	zhu shu ju tong bu	200
+客户画像	ke hu hua xiang	200
+线索管理	xian suo guan li	200
+商机管理	shang ji guan li	200
+销售阶段	xiao shou jie duan	200
+公海池	gong hai chi	200
+客户池	ke hu chi	200
+跟进记录	gen jin ji lu	200
+拜访签到	bai fang qian dao	200
+报价管理	bao jia guan li	200
+合同审批	he tong shen pi	200
+合同归档	he tong gui dang	200
+回款管理	hui kuan guan li	200
+账龄分析	zhang ling fen xi	200
+开票管理	kai piao guan li	200
+发票查验	fa piao cha yan	200
+费用管控	fei yong guan kong	200
+差旅管理	chai lv guan li	200
+出差审批	chu chai shen pi	200
+采购申请	cai gou shen qing	200
+采购订单	cai gou ding dan	200
+询价比价	xun jia bi jia	200
+库存周转	ku cun zhou zhuan	200
+安全库存	an quan ku cun	200
+电子运单	dian zi yun dan	200
+生产工单	sheng chan gong dan	200
+工序管理	gong xu guan li	200
+生产排程	sheng chan pai cheng	200
+来料检验	lai liao jian yan	200
+首件检验	shou jian jian yan	200
+追溯体系	zhui su ti xi	200
+产品全生命周期	chan pin quan sheng ming zhou qi	200
+研发项目管理	yan fa xiang mu guan li	200
+立项管理	li xiang guan li	200
+项目里程碑	xiang mu li cheng bei	200
+任务拆解	ren wu chai jie	200
+工时填报	gong shi tian bao	200
+项目看板	xiang mu kan ban	200
+加签	jia qian	200
+文档协同	wen dang xie tong	200
+协作文档	xie zuo wen dang	200
+版本历史	ban ben li shi	200
+评论批注	ping lun pi zhu	200
+权限管控	quan xian guan kong	200
+水印保护	shui yin bao hu	200
+企业微信生态	qi ye wei xin sheng tai	200
+工作群	gong zuo qun	500
+会议室预定	hui yi shi yu ding	200
+弹性考勤	tan xing kao qin	200
+排班管理	pai ban guan li	200
+假勤管理	jia qin guan li	200
+招聘管理	zhao pin guan li	200
+入职办理	ru zhi ban li	200
+离职交接	li zhi jiao jie	200
+薪酬核算	xin chou he suan	200
+个税申报	ge shui shen bao	200
+财务共享中心	cai wu gong xiang zhong xin	200
+客户旅程	ke hu lv cheng	200
+客户分层	ke hu fen ceng	200
+客户标签	ke hu biao qian	200
+客户生命周期	ke hu sheng ming zhou qi	200
+流失预警	liu shi yu jing	200
+续费提醒	xu fei ti xing	200
+费控报销	fei kong bao xiao	200
+供应商准入	gong ying shang zhun ru	200
+供应商评级	gong ying shang ping ji	200
+供应链协同	gong ying lian xie tong	200
+产销协同	chan xiao xie tong	200
+仓储作业	cang chu zuo ye	200
+拣货路径	jian huo lu jing	200
+波次拣选	bo ci jian xuan	200
+运输调度	yun shu diao du	200
+车货匹配	che huo pi pei	200
+车间看板	che jian kan ban	200
+企业百科	qi ye bai ke	200
+敏感文件	min gan wen jian	200
+访客预约	fang ke yu yue	200
+电子工资单	dian zi gong zi dan	200
+SaaS化	saas hua	200
+无代码开发	wu dai ma kai fa	200
+可视化搭建	ke shi hua da jian	200
+拖拽式开发	tuo zhuai shi kai fa	200
+表单引擎	biao dan yin qing	200
+集成平台	ji cheng ping tai	200
+iPaaS	ipaas	200
+应用编排	ying yong bian pai	200
+私域流量池	si yu liu liang chi	200
+内容日历	nei rong ri li	200
+选题会	xuan ti hui	200
+标题优化	biao ti you hua	200
+转粉率	zhuan fen lv	200
+达人合作	da ren he zuo	200
+积分商城	ji fen shang cheng	200
+优惠券体系	you hui quan ti xi	200
+活动复盘	huo dong fu pan	200
+短信触达	duan xin chu da	200
+推送触达	tui song chu da	200
+公域投放	gong yu tou fang	200
+内容中台	nei rong zhong tai	200
+爆款选题	bao kuan xuan ti	200
+达人分销	da ren fen xiao	200
+带货佣金	dai huo yong jin	200
+选品池	xuan pin chi	200
+直播间话术	zhi bo jian hua shu	200
+直播中控	zhi bo zhong kong	200
+场控	chang kong	200
+ROI模型	roi mo xing	200
+转化率优化	zhuan hua lv you hua	200
+私信自动回复	si xin zi dong hui fu	200
+企微承接	qi wei cheng jie	200
+社群裂变	she qun lie bian	200
+数据看板运营	shu ju kan ban yun ying	200
+营销云	ying xiao yun	200
+触达策略	chu da ce lve	200
+千川投放	qian chuan tou fang	200
+素材起量	su cai qi liang	200
+计划衰退	ji hua shuai tui	200
+标题党检测	biao ti dang jian ce	200
+内容合规	nei rong he gui	200
+组件化开发	zu jian hua kai fa	200
+声明式渲染	sheng ming shi xuan ran	200
+单向数据流	dan xiang shu ju liu	200
+虚拟节点	xu ni jie dian	200
+差异比对	cha yi bi dui	200
+服务端渲染	fu wu duan xuan ran	200
+同构渲染	tong gou xuan ran	200
+样式方案	yang shi fang an	200
+主题定制	zhu ti ding zhi	200
+多语言切换	duo yu yan qie huan	200
+打包构建	da bao gou jian	200
+模块热替换	mo kuai re ti huan	200
+代码分割	dai ma fen ge	200
+首屏优化	shou ping you hua	200
+首屏时间	shou ping shi jian	200
+错误监控	cuo wu jian kong	200
+异常上报	yi chang shang bao	200
+埋点SDK	mai dian sdk	200
+静态站点生成	jing tai zhan dian sheng cheng	200
+模块联邦	mo kuai lian bang	200
+沙箱隔离	sha xiang ge li	200
+原子化样式	yuan zi hua yang shi	200
+样式隔离	yang shi ge li	200
+首次内容绘制	shou ci nei rong hui zhi	200
+真机性能	zhen ji xing neng	200
+白屏检测	bai ping jian ce	200
+无埋点	wu mai dian	200
+设计变量	she ji bian liang	200
+最大内容绘制	zui da nei rong hui zhi	200
+交互延迟	jiao hu yan chi	200
+累积布局偏移	lei ji bu ju pian yi	200
+核心网页指标	he xin wang ye zhi biao	200
+边缘渲染	bian yuan xuan ran	200
+岛屿架构	dao yu jia gou	200
+接口隔离	jie kou ge li	200
+服务注册发现	fu wu zhu ce fa xian	200
+重试机制	chong shi ji zhi	200
+消息堆积	xiao xi dui ji	200
+读写分离架构	du xie fen li jia gou	200
+多级缓存	duo ji huan cun	200
+批处理框架	pi chu li kuang jia	200
+离线计算	li xian ji suan	200
+配置热更新	pei zhi re geng xin	200
+流量网关	liu liang wang guan	200
+业务网关	ye wu wang guan	200
+请求聚合	qing qiu ju he	200
+异步编排	yi bu bian pai	200
+线程池隔离	xian cheng chi ge li	200
+信号量隔离	xin hao liang ge li	200
+资源隔离	zi yuan ge li	200
+幂等重试	mi deng chong shi	200
+对账系统	dui zhang xi tong	200
+定时对账	ding shi dui zhang	200
+消息幂等	xiao xi mi deng	200
+消息重投	xiao xi chong tou	200
+延时队列	yan shi dui lie	200
+顺序消息	shun xu xiao xi	200
+事务消息	shi wu xiao xi	200
+缓存一致性	huan cun yi zhi xing	200
+热点数据	re dian shu ju	200
+冷热数据分层	leng re shu ju fen ceng	200
+数据管道	shu ju guan dao	200
+实时数仓	shi shi shu cang	200
+用户标签	yong hu biao qian	200
+AB实验平台	ab shi yan ping tai	200
+灰度分流	hui du fen liu	200
+租户隔离	zu hu ge li	200
+多租户架构	duo zu hu jia gou	200
+事件溯源	shi jian su yuan	200
+指标平台	zhi biao ping tai	200
+圈选人群	quan xuan ren qun	200
+实验分流	shi yan fen liu	200
+互斥实验	hu chi shi yan	200
+实验显著性	shi yan xian zhu xing	200
+国产数据库	guo chan shu ju ku	200
+国产中间件	guo chan zhong jian jian	200
+国产芯片	guo chan xin pian	200
+去IOE	qu ioe	200
+整机适配	zheng ji shi pei	200
+兼容适配	jian rong shi pei	200
+适配认证	shi pei ren zheng	200
+产品兼容性	chan pin jian rong xing	200
+迁移改造	qian yi gai zao	200
+替代方案	ti dai fang an	200
+国产生态适配	guo chan sheng tai shi pei	200
+分支模型	fen zhi mo xing	200
+代码风格检查	dai ma feng ge jian cha	200
+格式化工具	ge shi hua gong ju	200
+接口调试工具	jie kou tiao shi gong ju	200
+单元测试框架	dan yuan ce shi kuang jia	200
+断言库	duan yan ku	200
+依赖锁定	yi lai suo ding	200
+提交规范	ti jiao gui fan	200
+静态类型检查	jing tai lei xing jian cha	200
+本地开发环境	ben di kai fa huan jing	200
+配置分离	pei zhi fen li	200
+接口模拟	jie kou mo ni	200
+数据Mock	shu ju mock	200
+接口文档生成器	jie kou wen dang sheng cheng qi	200
+测试覆盖率	ce shi fu gai lv	200
+火焰图	huo yan tu	500
+内存快照	nei cun kuai zhao	200
+堆栈分析	dui zhan fen xi	200
+版本回溯	ban ben hui su	200
+代码搜索	dai ma sou suo	200
+文档站点	wen dang zhan dian	200
+设计文档	she ji wen dang	200
+技术方案评审	ji shu fang an ping shen	200
+灰度验证	hui du yan zheng	200
+线上问题排查	xian shang wen ti pai cha	200
+问题复现	wen ti fu xian	200
+日志检索	ri zhi jian suo	200
+热修复补丁	re xiu fu bu ding	200
+云端开发环境	yun duan kai fa huan jing	200
+容器化开发环境	rong qi hua kai fa huan jing	200
+密钥注入	mi yao zhu ru	200
+线程转储	xian cheng zhuan chu	200
+代码度量	dai ma du liang	200
+重复代码检测	chong fu dai ma jian ce	200
+依赖漏洞检测	yi lai lou dong jian ce	200
+许可证扫描	xu ke zheng sao miao	200
+架构看板	jia gou kan ban	200
+接口契约文档	jie kou qi yue wen dang	200
+小步重构	xiao bu chong gou	200
+链路定位	lian lu ding wei	200
+智能补全插件	zhi neng bu quan cha jian	200
+技术债盘点	ji shu zhai pan dian	200
+开源治理	kai yuan zhi li	200
+开源贡献	kai yuan gong xian	200
+开源许可证	kai yuan xu ke zheng	200
+开源托管平台	kai yuan tuo guan ping tai	200
+社区版本	she qu ban ben	200
+商业发行版	shang ye fa xing ban	200
+分支维护	fen zhi wei hu	200
+长期支持版本	chang qi zhi chi ban ben	200
+许可证合规	xu ke zheng he gui	200
+双许可证	shuang xu ke zheng	200
+贡献者协议	gong xian zhe xie yi	200
+代码捐赠	dai ma juan zeng	200
+上游社区	shang you she qu	200
+下游衍生	xia you yan sheng	200
+开发者生态	kai fa zhe sheng tai	200
+编程语言生态	bian cheng yu yan sheng tai	200
+静态类型语言	jing tai lei xing yu yan	200
+动态类型语言	dong tai lei xing yu yan	200
+跨平台语言	kua ping tai yu yan	200
+接口与实现	jie kou yu shi xian	200
+注解驱动	zhu jie qu dong	200
+序列化框架	xu lie hua kuang jia	200
+数据库事务隔离	shu ju ku shi wu ge li	200
+限流算法	xian liu suan fa	200
+令牌桶	ling pai tong	500
+响应式网关	xiang ying shi wang guan	200
+雪崩效应	xue beng xiao ying	200
+零成本抽象	ling cheng ben chou xiang	200
+响应式编程模型	xiang ying shi bian cheng mo xing	200
+幂等令牌	mi deng ling pai	200
+滑动窗口限流	hua dong chuang kou xian liu	200
+请求链路	qing qiu lian lu	200
+超时降级	chao shi jiang ji	200
+重试退避	chong shi tui bi	200
+指数退避	zhi shu tui bi	200
+容量水位	rong liang shui wei	200
+资源画像	zi yuan hua xiang	200
+弹性容量	tan xing rong liang	200
+内存安全	nei cun an quan	200
+混部调度	hun bu diao du	200
+资源超卖	zi yuan chao mai	200
+容器密度	rong qi mi du	200
+绿色数据中心	lv se shu ju zhong xin	200
+模块化机房	mo kuai hua ji fang	200
+预制化	yu zhi hua	200
+电能利用效率	dian neng li yong xiao lv	200
+整机柜服务器	zheng ji gui fu wu qi	200
+间接蒸发冷却	jian jie zheng fa leng que	200
+余热回收	yu re hui shou	200
+机柜密度	ji gui mi du	200
+可再生能源占比	ke zai sheng neng yuan zhan bi	200
+浸没式液冷	jin mo shi ye leng	200
+风液混合	feng ye hun he	200
+水平拆分	shui ping chai fen	200
+垂直拆分	chui zhi chai fen	200
+数据归档	shu ju gui dang	200
+键值存储	jian zhi cun chu	200
+分片键	fen pian jian	200
+多副本	duo fu ben	200
+增量同步	zeng liang tong bu	200
+全量同步	quan liang tong bu	200
+冷热分离	leng re fen li	200
+数据仓	shu ju cang	200
+元数据管理	yuan shu ju guan li	200
+数据标准	shu ju biao zhun	200
+维度建模	wei du jian mo	200
+宽表	kuan biao	500
+数据脱敏	shu ju tuo min	500
+云原生数据库	yun yuan sheng shu ju ku	200
+宽列存储	kuan lie cun chu	200
+存算分离	cun suan fen li	200
+数据血缘	shu ju xue yuan	200
+差分隐私	cha fen yin si	200
+多模数据库	duo mo shu ju ku	200
+安全多方计算	an quan duo fang ji suan	200
+存算一体	cun suan yi ti	200
+数据编织	shu ju bian zhi	200
+数据要素流通	shu ju yao su liu tong	200
+数据共享交换	shu ju gong xiang jiao huan	200
+数据看板	shu ju kan ban	500
+可视化报表	ke shi hua bao biao	200
+RFM模型	rfm mo xing	200
+留存分析	liu cun fen xi	200
+数据融合	shu ju rong he	200
+数据增强	shu ju zeng qiang	200
+数据生命周期	shu ju sheng ming zhou qi	200
+数据开放平台	shu ju kai fang ping tai	200
+数据治理体系	shu ju zhi li ti xi	200
+数据管理能力成熟度	shu ju guan li neng li cheng shu du	200
+数据建模规范	shu ju jian mo gui fan	200
+指标字典	zhi biao zi dian	200
+业务口径	ye wu kou jing	200
+实时大屏	shi shi da ping	200
+自助分析	zi zhu fen xi	200
+拖拉拽分析	tuo la zhuai fen xi	200
+探索式分析	tan suo shi fen xi	200
+指标拆解	zhi biao chai jie	200
+归因分析	gui yin fen xi	200
+用户分群	yong hu fen qun	200
+生命周期价值	sheng ming zhou qi jia zhi	200
+会话分析	hui hua fen xi	200
+归因窗口	gui yin chuang kou	200
+全链路追踪	quan lian lu zhui zong	200
+数据埋点规范	shu ju mai dian gui fan	200
+用户属性	yong hu shu xing	200
+分群圈选	fen qun quan xuan	200
+AB测试平台	ab ce shi ping tai	200
+样本量计算	yang ben liang ji suan	200
+机器学习平台	ji qi xue xi ping tai	200
+调度编排	diao du bian pai	200
+任务依赖	ren wu yi lai	200
+数据质量监控	shu ju zhi liang jian kong	200
+稽核规则	ji he gui ze	200
+血缘分析	xue yuan fen xi	200
+影响分析	ying xiang fen xi	200
+数据脱敏规则	shu ju tuo min gui ze	200
+特征平台	te zheng ping tai	200
+模型工厂	mo xing gong chang	200
+数据标注	shu ju biao zhu	500
+数据集构建	shu ju ji gou jian	200
+数据确权登记	shu ju que quan deng ji	200
+数据经纪人	shu ju jing ji ren	200
+数据信托	shu ju xin tuo	200
+元宇宙空间	yuan yu zhou kong jian	200
+非同质化凭证	fei tong zhi hua ping zheng	200
+去中心化应用	qu zhong xin hua ying yong	200
+通证经济	tong zheng jing ji	200
+链上资产	lian shang zi chan	200
+隐私交易	yin si jiao yi	200
+数字身份	shu zi shen fen	200
+身份钱包	shen fen qian bao	200
+链上治理	lian shang zhi li	200
+积分通证	ji fen tong zheng	200
+价值互联网	jia zhi hu lian wang	200
+多链互通	duo lian hu tong	200
+跨链协议	kua lian xie yi	200
+链游	lian you	200
+数字资产托管	shu zi zi chan tuo guan	200
+智能合约审计	zhi neng he yue shen ji	200
+北斗应用	bei dou ying yong	200
+智能网联	zhi neng wang lian	500
+OTA升级	ota sheng ji	200
+火箭回收	huo jian hui shou	200
+感知融合	gan zhi rong he	200
+车云一体	che yun yi ti	200
+数据闭环	shu ju bi huan	500
+影子模式	ying zi mo shi	200
+场景库	chang jing ku	200
+端到端自动驾驶	duan dao duan zi dong jia shi	200
+服务拆分	fu wu chai fen	200
+最终一致性	zui zhong yi zhi xing	200
+幂等设计	mi deng she ji	200
+限流熔断	xian liu rong duan	200
+六边形架构	liu bian xing jia gou	200
+整洁架构	zheng jie jia gou	200
+事件驱动架构	shi jian qu dong jia gou	200
+响应式架构	xiang ying shi jia gou	200
+降级策略	jiang ji ce lve	200
+熔断降级	rong duan jiang ji	200
+多活容灾	duo huo rong zai	200
+容灾演练	rong zai yan lian	200
+智能音箱	zhi neng yin xiang	500
+VR一体机	vr yi ti ji	200
+智能家居网关	zhi neng jia ju wang guan	200
+便携屏	bian xie ping	200
+墨水屏	mo shui ping	200
+空间音频	kong jian yin pin	500
+AR眼镜	ar yan jing	200
+电子纸	dian zi zhi	500
+眼动追踪	yan dong zhui zong	200
+混合现实头显	hun he xian shi tou xian	200
+物联网平台	wu lian wang ping tai	200
+设备接入	she bei jie ru	200
+边缘网关	bian yuan wang guan	200
+空中下载	kong zhong xia zai	200
+低功耗广域网	di gong hao guang yu wang	200
+窄带物联网	zhai dai wu lian wang	200
+蓝牙信标	lan ya xin biao	200
+协议适配	xie yi shi pei	200
+时序采集	shi xu cai ji	200
+远程运维	yuan cheng yun wei	200
+端边云协同	duan bian yun xie tong	200
+设备孪生	she bei luan sheng	200
+超宽带定位	chao kuan dai ding wei	200
+无源物联网	wu yuan wu lian wang	200
+制品库	zhi pin ku	500
+代码扫描	dai ma sao miao	500
+静态扫描	jing tai sao miao	200
+分支策略	fen zhi ce lve	200
+容量规划	rong liang gui hua	200
+变更管理	bian geng guan li	500
+构建缓存	gou jian huan cun	200
+制品管理	zhi pin guan li	200
+动态扫描	dong tai sao miao	200
+合入检查	he ru jian cha	200
+主干开发	zhu gan kai fa	200
+特性开关	te xing kai guan	200
+契约测试	qi yue ce shi	200
+端到端测试	duan dao duan ce shi	200
+单元测试覆盖率	dan yuan ce shi fu gai lv	200
+测试左移	ce shi zuo yi	200
+环境隔离	huan jing ge li	200
+预发环境	yu fa huan jing	200
+故障演练	gu zhang yan lian	200
+混沌工程	hun dun gong cheng	500
+发布审批	fa bu shen pi	200
+研发效能	yan fa xiao neng	500
+单体仓库	dan ti cang ku	200
+多仓库管理	duo cang ku guan li	200
+测试右移	ce shi you yi	200
+影子流量	ying zi liu liang	200
+效能度量	xiao neng du liang	200
+快应用	kuai ying yong	200
+跨端框架	kua duan kuang jia	200
+原生渲染	yuan sheng xuan ran	200
+小程序容器	xiao cheng xu rong qi	200
+超级应用	chao ji ying yong	200
+息屏显示	xi ping xian shi	200
+推送通道	tui song tong dao	200
+包体积	bao ti ji	200
+分包加载	fen bao jia zai	200
+资源压缩	zi yuan ya suo	200
+崩溃率	beng kui lv	200
+ANR	anr	200
+应用保活	ying yong bao huo	200
+应用商店上架	ying yong shang dian shang jia	200
+签名校验	qian ming jiao yan	200
+渠道包	qu dao bao	200
+组件化架构	zu jian hua jia gou	200
+折叠屏适配	zhe die ping shi pei	200
+深色适配	shen se shi pei	200
+厂商通道	chang shang tong dao	200
+离线推送	li xian tui song	200
+启动耗时	qi dong hao shi	200
+图片格式优化	tu pian ge shi you hua	200
+网络请求优化	wang luo qing qiu you hua	200
+接口合并	jie kou he bing	200
+预请求	yu qing qiu	200
+弱网优化	ruo wang you hua	200
+卡顿率	ka dun lv	200
+耗电分析	hao dian fen xi	200
+后台限制	hou tai xian zhi	200
+权限申请	quan xian shen qing	200
+审核规范	shen he gui fan	200
+主线程卡顿	zhu xian cheng ka dun	200
+布局层级	bu ju ceng ji	200
+过度绘制	guo du hui zhi	200
+帧率监控	zhen lv jian kong	200
+分布式软总线	fen bu shi ruan zong xian	200
+折叠态	zhe die tai	200
+隐私合规检测	yin si he gui jian ce	200
+最小权限	zui xiao quan xian	500
+元服务	yuan fu wu	200
+原子化服务	yuan zi hua fu wu	200
+鸿蒙原生	hong meng yuan sheng	200
+实况窗	shi kuang chuang	200
+算力调度	suan li diao du	500
+GPU虚拟化	gpu xu ni hua	500
+算力并网	suan li bing wang	200
+算力租赁	suan li zu lin	200
+算力网络调度	suan li wang luo diao du	200
+异构算力池	yi gou suan li chi	200
+算力切分	suan li qie fen	200
+推理集群	tui li ji qun	200
+训练集群	xun lian ji qun	200
+多租户算力	duo zu hu suan li	200
+国产GPU	guo chan gpu	200
+加速卡集群	jia su ka ji qun	200
+液冷机柜	ye leng ji gui	200
+风冷改造	feng leng gai zao	200
+算力交易	suan li jiao yi	200
+模型服务编排	mo xing fu wu bian pai	200
+算力成本核算	suan li cheng ben he suan	200
+互联拓扑	hu lian tuo pu	200
+高速互联	gao su hu lian	200
+Web应用防火墙	web ying yong fang huo qiang	200
+安全加固	an quan jia gu	200
+补丁管理	bu ding guan li	200
+SSL证书	ssl zheng shu	500
+DNS污染	dns wu ran	200
+多因素认证	duo yin su ren zheng	200
+双因子认证	shuang yin zi ren zheng	200
+VPN隧道	vpn sui dao	200
+用户协议	yong hu xie yi	500
+零日漏洞	ling ri lou dong	500
+流量清洗	liu liang qing xi	200
+抗DDoS	kang ddos	200
+入侵防御	ru qin fang yu	200
+沙箱检测	sha xiang jian ce	200
+基线核查	ji xian he cha	200
+主机加固	zhu ji jia gu	200
+人机验证	ren ji yan zheng	500
+滑块验证	hua kuai yan zheng	200
+敏感词库	min gan ci ku	200
+撞库攻击	zhuang ku gong ji	200
+仿冒域名	fang mao yu ming	200
+域名劫持	yu ming jie chi	200
+权限提升	quan xian ti sheng	200
+运维审计	yun wei shen ji	200
+数据库审计	shu ju ku shen ji	200
+安全合规	an quan he gui	200
+安全边界	an quan bian jie	200
+统一身份	tong yi shen fen	200
+安全接入	an quan jie ru	200
+民用密码	min yong mi ma	200
+商用密码	shang yong mi ma	200
+密码应用	mi ma ying yong	200
+关基保护	guan ji bao hu	200
+关键信息基础设施	guan jian xin xi ji chu she shi	200
+告知同意	gao zhi tong yi	200
+红队演练	hong dui yan lian	200
+蓝队防守	lan dui fang shou	200
+漏洞披露	lou dong pi lu	200
+挖矿木马	wa kuang mu ma	200
+安全编排	an quan bian pai	200
+自动化响应	zi dong hua xiang ying	200
+威胁狩猎	wei xie shou lie	200
+隐私浏览器	yin si liu lan qi	200
+风控引擎	feng kong yin qing	200
+设备指纹	she bei zhi wen	200
+行为验证	xing wei yan zheng	200
+机审人审	ji shen ren shen	200
+文本审核	wen ben shen he	200
+图像审核	tu xiang shen he	200
+风险标签	feng xian biao qian	200
+账号安全	zhang hao an quan	500
+异常登录	yi chang deng lu	200
+密码喷洒	mi ma pen sa	200
+内网横向	nei wang heng xiang	200
+合规审计	he gui shen ji	200
+微隔离	wei ge li	200
+零信任网关	ling xin ren wang guan	200
+SASE	sase	200
+数据分类分级	shu ju fen lei fen ji	200
+最小必要原则	zui xiao bi yao yuan ze	200
+跨境数据	kua jing shu ju	200
+紫队协同	zi dui xie tong	200
+软件物料清单	ruan jian wu liao qing dan	200
+开源组件漏洞	kai yuan zu jian lou dong	200
+镜像安全	jing xiang an quan	200
+音视频审核	yin shi pin shen he	200
+变体识别	bian ti shi bie	200
+安全责任制	an quan ze ren zhi	200
+代码投毒	dai ma tou du	200
+SSL加密	ssl jia mi	200
+CDN加速	cdn jia su	500
+ICP备案	icp bei an	200
+带宽成本	dai kuan cheng ben	200
+服务器托管	fu wu qi tuo guan	200
+分发平台	fen fa ping tai	200
+应用分发	ying yong fen fa	200
+渠道统计	qu dao tong ji	200
+全球加速	quan qiu jia su	200
+裸金属服务器	luo jin shu fu wu qi	200
+试玩广告	shi wan guang gao	200
+热更新平台	re geng xin ping tai	200
+全球同服	quan qiu tong fu	200
+云手机	yun shou ji	500
+云电脑	yun dian nao	500
+归因平台	gui yin ping tai	200
+设备归因	she bei gui yin	200
+心跳机制	xin tiao ji zhi	200
+消息去重	xiao xi qu chong	200
+消息序号	xiao xi xu hao	200
+弱网重传	ruo wang chong chuan	200
+协议握手	xie yi wo shou	200
+封装测试	feng zhuang ce shi	200
+软件定义硬件	ruan jian ding yi ying jian	200
+通用计算	tong yong ji suan	200
+电子设计自动化	dian zi she ji zi dong hua	200
+类脑芯片	lei nao xin pian	200
+第三代半导体	di san dai ban dao ti	200
+氮化镓	dan hua jia	500
+车规芯片	che gui xin pian	200
+芯片短缺	xin pian duan que	200
+算力芯片	suan li xin pian	200
+存算一体芯片	cun suan yi ti xin pian	200
+碳基芯片	tan ji xin pian	200
+硅光	gui guang	200
+光子芯片	guang zi xin pian	200
+分支保护	fen zhi bao hu	200
+提交信息规范	ti jiao xin xi gui fan	200
+变更日志	bian geng ri zhi	500
+语义化版本	yu yi hua ban ben	200
+发布说明	fa bu shuo ming	500
+白名单策略	bai ming dan ce lve	200
+黑名单策略	hei ming dan ce lve	200
+灰度名单	hui du ming dan	200
+熔断阈值	rong duan yu zhi	200
+依赖升级	yi lai sheng ji	200
+架构评审	jia gou ping shen	200
+容量评估	rong liang ping gu	500
+性能预算	xing neng yu suan	200
+供应链审计	gong ying lian shen ji	200
+软件成分分析	ruan jian cheng fen fen xi	200
+开源合规检查	kai yuan he gui jian cha	200
+许可证冲突	xu ke zheng chong tu	200
+技术尽调	ji shu jin diao	200
+耗时分位	hao shi fen wei	200
+长尾请求	chang wei qing qiu	200
+抖动抑制	dou dong yi zhi	200
+尾延迟	wei yan chi	200
+SLA	sla	200
+IT运维	it yun wei	200
+机房巡检	ji fang xun jian	200
+日志规范	ri zhi gui fan	200
+备份策略	bei fen ce lve	500
+事件管理	shi jian guan li	200
+问题管理	wen ti guan li	200
+变更管理流程	bian geng guan li liu cheng	200
+发布管理	fa bu guan li	200
+配置管理数据库	pei zhi guan li shu ju ku	200
+资产台账	zi chan tai zhang	200
+告警收敛	gao jing shou lian	200
+值班值守	zhi ban zhi shou	200
+故障复盘	gu zhang fu pan	500
+根因分析	gen yin fen xi	200
+可用性指标	ke yong xing zhi biao	200
+故障恢复时间	gu zhang hui fu shi jian	200
+基础设施即代码	ji chu she shi ji dai ma	200
+配置即代码	pei zhi ji dai ma	200
+声明式配置	sheng ming shi pei zhi	200
+运维机器人	yun wei ji qi ren	200
+脚本编排	jiao ben bian pai	200
+日志分级	ri zhi fen ji	200
+日志留存	ri zhi liu cun	200
+审计留存期	shen ji liu cun qi	200
+双活中心	shuang huo zhong xin	200
+告警风暴	gao jing feng bao	200
+策略即代码	ce lve ji dai ma	200
+金库管理	jin ku guan li	200
+演练脚本	yan lian jiao ben	200
+服务目录	fu wu mu lu	200
+灾备等级	zai bei deng ji	200
+恢复时间目标	hui fu shi jian mu biao	200
+恢复点目标	hui fu dian mu biao	200
+灰度比例	hui du bi li	200
+回退方案	hui tui fang an	200
+演练计划	yan lian ji hua	200
+流量回放	liu liang hui fang	200
+影子库	ying zi ku	200
+风格迁移	feng ge qian yi	200
+智能抠图	zhi neng kou tu	500
+一键换背景	yi jian huan bei jing	200
+动作捕捉	dong zuo bu zhuo	500
+参考图生成	can kao tu sheng cheng	200
+人脸修复	ren lian xiu fu	200
+AI字幕	ai zi mu	500
+智能剪辑	zhi neng jian ji	500
+局部重绘	ju bu chong hui	200
+扩图	kuo tu	200
+消除笔	xiao chu bi	200
+风格参考	feng ge can kao	200
+线稿上色	xian gao shang se	200
+草图渲染	cao tu xuan ran	200
+效果图生成	xiao guo tu sheng cheng	200
+反向提示词	fan xiang ti shi ci	200
+负面词	fu mian ci	200
+采样步数	cai yang bu shu	200
+引导强度	yin dao qiang du	200
+种子值	zhong zi zhi	200
+随机种子	sui ji zhong zi	200
+控制网	kong zhi wang	200
+边缘控制	bian yuan kong zhi	200
+局部控制	ju bu kong zhi	200
+低秩微调	di zhi wei tiao	200
+模型微调	mo xing wei tiao	200
+风格模型	feng ge mo xing	200
+节点式工作流	jie dian shi gong zuo liu	200
+批量出图	pi liang chu tu	200
+生成批次	sheng cheng pi ci	200
+高清修复	gao qing xiu fu	200
+放大算法	fang da suan fa	200
+智能排版	zhi neng pai ban	500
+文案生成	wen an sheng cheng	500
+海报生成	hai bao sheng cheng	200
+商品图生成	shang pin tu sheng cheng	200
+模特换装	mo te huan zhuang	200
+数字模特	shu zi mo te	200
+视频换脸	shi pin huan lian	500
+口播视频	kou bo shi pin	200
+数字人口播	shu zi ren kou bo	200
+音色克隆	yin se ke long	500
+声音克隆	sheng yin ke long	500
+AI动画	ai dong hua	500
+转面图	zhuan mian tu	200
+白模	bai mo	200
+贴图生成	tie tu sheng cheng	200
+材质生成	cai zhi sheng cheng	200
+AI建模	ai jian mo	500
+无标记动捕	wu biao ji dong bu	200
+姿态迁移	zi tai qian yi	200
+AI设计工具	ai she ji gong ju	500
+灵感库	ling gan ku	200
+提示词模板	ti shi ci mu ban	200
+可商用授权	ke shang yong shou quan	200
+AI版权争议	ai ban quan zheng yi	200
+训练数据授权	xun lian shu ju shou quan	200
+视频续写	shi pin xu xie	500
+首尾帧	shou wei zhen	200
+运镜控制	yun jing kong zhi	200
+分镜生成	fen jing sheng cheng	200
+文生三维	wen sheng san wei	200
+图生三维	tu sheng san wei	200
+自动绑定	zi dong bang ding	200
+设计智能体	she ji zhi neng ti	200
+创意助手	chuang yi zhu shou	200
+生成式排版	sheng cheng shi pai ban	200
+智能配色	zhi neng pei se	200
+配色推荐	pei se tui jian	200
+色板生成	se ban sheng cheng	200
+设计稿还原	she ji gao huan yuan	200
+像素级还原	xiang su ji huan yuan	200
+智能标注	zhi neng biao zhu	200
+生成式品牌	sheng cheng shi pin pai	200
+批量物料生成	pi liang wu liao sheng cheng	200
+模板化生成	mu ban hua sheng cheng	200
+版式自动化	ban shi zi dong hua	200
+字体匹配	zi ti pi pei	200
+图像描述生成	tu xiang miao shu sheng cheng	200
+图片理解	tu pian li jie	200
+代码转设计	dai ma zhuan she ji	200
+设计转代码	she ji zhuan dai ma	200
+切图自动化	qie tu zi dong hua	200
+组件识别	zu jian shi bie	200
+设计资产搜索	she ji zi chan sou suo	200
+相似设计推荐	xiang si she ji tui jian	200
+灵感生成器	ling gan sheng cheng qi	200
+情绪板生成	qing xu ban sheng cheng	200
+文案配图	wen an pei tu	200
+图文一体生成	tu wen yi ti sheng cheng	200
+短视频脚本生成	duan shi pin jiao ben sheng cheng	200
+分镜描述	fen jing miao shu	200
+视频素材检索	shi pin su cai jian suo	200
+音乐配乐生成	yin yue pei yue sheng cheng	200
+音效匹配	yin xiao pi pei	200
+配音情绪	pei yin qing xu	200
+多语言物料	duo yu yan wu liao	200
+本地化适配	ben di hua shi pei	200
+版权检测	ban quan jian ce	200
+相似度比对	xiang si du bi dui	200
+AI创意总监	ai chuang yi zong jian	200
+品牌基因生成	pin pai ji yin sheng cheng	200
+设计评审AI	she ji ping shen ai	200
+需求转设计稿	xu qiu zhuan she ji gao	200
+草图转界面	cao tu zhuan jie mian	200
+界面生成	jie mian sheng cheng	200
+配色情绪分析	pei se qing xu fen xi	200
+品牌联想词	pin pai lian xiang ci	200
+原创性判断	yuan chuang xing pan duan	200
+吉祥物设计	ji xiang wu she ji	200
+IP形象	ip xing xiang	500
+表情包设计	biao qing bao she ji	200
+贴纸设计	tie zhi she ji	200
+贴图设计	tie tu she ji	200
+IP孵化	ip fu hua	200
+数字藏品设计	shu zi cang pin she ji	200
+三维渲染	san wei xuan ran	200
+三维扫描	san wei sao miao	200
+全局光照	quan ju guang zhao	200
+PBR材质	pbr cai zhi	200
+法线贴图	fa xian tie tu	200
+细分曲面	xi fen qu mian	200
+激光扫描	ji guang sao miao	200
+次表面散射	ci biao mian san she	200
+置换贴图	zhi huan tie tu	200
+粗糙度贴图	cu cao du tie tu	200
+环境光遮蔽	huan jing guang zhe bi	200
+减面	jian mian	200
+雕刻建模	diao ke jian mo	200
+全息投影	quan xi tou ying	200
+路径追踪	lu jing zhui zong	200
+烘焙贴图	hong bei tie tu	200
+重拓扑	chong tuo pu	200
+硬表面建模	ying biao mian jian mo	200
+程序化建模	cheng xu hua jian mo	200
+点云重建	dian yun chong jian	200
+裸眼三维	luo yan san wei	200
+虚拟展厅	xu ni zhan ting	200
+线上展厅	xian shang zhan ting	200
+生成式建模	sheng cheng shi jian mo	200
+用户旅程地图	yong hu lv cheng di tu	200
+场景化设计	chang jing hua she ji	200
+任务流	ren wu liu	200
+交互流程	jiao hu liu cheng	200
+手势交互	shou shi jiao hu	200
+分页器	fen ye qi	200
+开屏页	kai ping ye	200
+焦点小组	jiao dian xiao zu	200
+A/B测试	ab ce shi	200
+触点设计	chu dian she ji	200
+触点地图	chu dian di tu	200
+同理心地图	tong li xin di tu	200
+痛点分析	tong dian fen xi	200
+情境设计	qing jing she ji	200
+操作路径	cao zuo lu jing	200
+空状态	kong zhuang tai	200
+加载态	jia zai tai	200
+错误态	cuo wu tai	200
+骨架屏	gu jia ping	200
+动效反馈	dong xiao fan kui	200
+按压反馈	an ya fan kui	200
+多指手势	duo zhi shou shi	200
+左滑返回	zuo hua fan hui	200
+抽屉式导航	chou ti shi dao hang	200
+半屏弹窗	ban ping tan chuang	200
+气泡提示	qi pao ti shi	200
+轻提示	qing ti shi	200
+消息中心	xiao xi zhong xin	200
+红点提示	hong dian ti shi	200
+欢迎页	huan ying ye	200
+表单设计	biao dan she ji	200
+提示文案	ti shi wen an	200
+二次确认	er ci que ren	200
+操作反馈	cao zuo fan kui	200
+漏斗分析	lou dou fen xi	200
+留存曲线	liu cun qu xian	200
+净推荐值	jing tui jian zhi	200
+体验地图	ti yan di tu	200
+可学习性	ke xue xi xing	200
+状态设计	zhuang tai she ji	200
+功能引导	gong neng yin dao	200
+分步引导	fen bu yin dao	200
+错误提示文案	cuo wu ti shi wen an	200
+按钮层级	an niu ceng ji	200
+主要操作	zhu yao cao zuo	200
+次要操作	ci yao cao zuo	200
+危险操作	wei xian cao zuo	200
+撤销机制	che xiao ji zhi	200
+容错设计	rong cuo she ji	200
+读屏适配	du ping shi pei	200
+对比度检查	dui bi du jian cha	200
+大字号模式	da zi hao mo shi	200
+儿童模式	er tong mo shi	200
+适老化设计	shi lao hua she ji	200
+竖屏视频	shu ping shi pin	200
+横屏视频	heng ping shi pin	200
+竖版封面	shu ban feng mian	200
+卡点视频	ka dian shi pin	200
+音乐踩点	yin yue cai dian	200
+剪辑节奏	jian ji jie zou	200
+转场节奏	zhuan chang jie zou	200
+三秒法则	san miao fa ze	200
+黄金三秒	huang jin san miao	200
+口播脚本	kou bo jiao ben	200
+动效设计	dong xiao she ji	200
+二维动画	er wei dong hua	200
+转场设计	zhuan chang she ji	200
+转场特效	zhuan chang te xiao	200
+合成层	he cheng ceng	200
+MG动画	mg dong hua	200
+缓动曲线	huan dong qu xian	200
+弹簧动画	tan huang dong hua	200
+流体模拟	liu ti mo ni	200
+布料模拟	bu liao mo ni	200
+毛发系统	mao fa xi tong	200
+刚体破碎	gang ti po sui	200
+关键帧插值	guan jian zhen cha zhi	200
+表情捕捉	biao qing bu zhuo	500
+动画分镜	dong hua fen jing	200
+场景美术	chang jing mei shu	200
+原画设计	yuan hua she ji	200
+中间画	zhong jian hua	200
+动画节奏	dong hua jie zou	200
+表演参考	biao yan can kao	200
+循环动画	xun huan dong hua	200
+表情包动画	biao qing bao dong hua	200
+烫银	tang yin	200
+礼盒设计	li he she ji	200
+刀版图	dao ban tu	200
+击凸	ji tu	200
+压凹	ya ao	200
+UV上光	uv shang guang	200
+局部UV	ju bu uv	200
+哑膜	ya mo	200
+珠光纸	zhu guang zhi	200
+白卡纸	bai ka zhi	200
+灰板	hui ban	200
+手提袋设计	shou ti dai she ji	200
+吊牌设计	diao pai she ji	200
+标签设计	biao qian she ji	200
+极简包装	ji jian bao zhuang	200
+触感膜	chu gan mo	200
+镭射膜	lei she mo	200
+书型盒	shu xing he	200
+抽屉盒	chou ti he	200
+异形盒	yi xing he	200
+罐体设计	guan ti she ji	200
+瓶型设计	ping xing she ji	200
+国潮包装	guo chao bao zhuang	200
+环保包装	huan bao bao zhuang	200
+缓冲包装	huan chong bao zhuang	200
+礼盒工艺	li he gong yi	200
+白牌包装	bai pai bao zhuang	200
+可持续包装	ke chi xu bao zhuang	200
+可降解包装	ke jiang jie bao zhuang	200
+印刷工艺	yin shua gong yi	200
+柔版印刷	rou ban yin shua	200
+ICC特性文件	icc te xing wen jian	200
+骑马钉	qi ma ding	200
+胶装	jiao zhuang	200
+喷墨打样	pen mo da yang	200
+色差控制	se cha kong zhi	200
+锁线胶装	suo xian jiao zhuang	200
+标准字	biao zhun zi	200
+品牌手册	pin pai shou ce	200
+标志释义	biao zhi shi yi	200
+辅助图形	fu zhu tu xing	200
+品牌升级	pin pai sheng ji	200
+应用规范	ying yong gui fan	200
+品牌色	pin pai se	200
+品牌故事	pin pai gu shi	200
+年度流行色	nian du liu xing se	200
+品牌叙事	pin pai xu shi	200
+视觉叙事	shi jue xu shi	200
+设计趋势报告	she ji qu shi bao gao	200
+设计基因	she ji ji yin	200
+品牌焕新	pin pai huan xin	200
+设计叙事	she ji xu shi	200
+字体设计	zi ti she ji	200
+简体字库	jian ti zi ku	200
+字面率	zi mian lv	200
+繁体字库	fan ti zi ku	200
+字体授权	zi ti shou quan	200
+印刷字体	yin shua zi ti	200
+手写字体	shou xie zi ti	200
+书法字体	shu fa zi ti	200
+无衬线体	wu chen xian ti	200
+衬线体	chen xian ti	200
+字体特效	zi ti te xiao	200
+文字描边	wen zi miao bian	200
+超粗黑	chao cu hei	200
+骨架字	gu jia zi	200
+开源字库	kai yuan zi ku	200
+免费商用字体	mian fei shang yong zi ti	200
+字体侵权	zi ti qin quan	200
+矢量轮廓	shi liang lun kuo	200
+界面字体	jie mian zi ti	200
+展示字体	zhan shi zi ti	200
+像素字体	xiang su zi ti	200
+等宽字体	deng kuan zi ti	200
+文字变形	wen zi bian xing	200
+网格排版	wang ge pai ban	200
+中英混排	zhong ying hun pai	200
+字体检测	zi ti jian ce	200
+字形微调	zi xing wei tiao	200
+灰阶渲染	hui jie xuan ran	200
+标点挤压	biao dian ji ya	200
+字库打包	zi ku da bao	200
+产品造型	chan pin zao xing	200
+手板制作	shou ban zhi zuo	200
+注塑成型	zhu su cheng xing	200
+电镀工艺	dian du gong yi	200
+CMF设计	cmf she ji	200
+色彩材质工艺	se cai cai zhi gong yi	200
+可用性工程	ke yong xing gong cheng	200
+快速打样	kuai su da yang	200
+阳极氧化	yang ji yang hua	200
+拉丝工艺	la si gong yi	200
+镭雕	lei diao	200
+结构可行性	jie gou ke xing xing	200
+装配公差	zhuang pei gong cha	200
+信封设计	xin feng she ji	200
+信纸设计	xin zhi she ji	200
+工作服设计	gong zuo fu she ji	200
+方案汇报册	fang an hui bao ce	200
+内刊设计	nei kan she ji	200
+年报设计	nian bao she ji	200
+信息图表	xin xi tu biao	200
+PPT美化	ppt mei hua	200
+白皮书设计	bai pi shu she ji	200
+数据可视化设计	shu ju ke shi hua she ji	200
+插画图表	cha hua tu biao	200
+路演材料	lu yan cai liao	200
+BP设计	bp she ji	200
+瑞士风格	rui shi feng ge	200
+包豪斯风格	bao hao si feng ge	200
+孟菲斯风格	meng fei si feng ge	200
+折页设计	zhe ye she ji	200
+单页设计	dan ye she ji	200
+展架设计	zhan jia she ji	200
+正负形	zheng fu xing	200
+图形创意	tu xing chuang yi	200
+蒸汽波	zheng qi bo	200
+KV设计	kv she ji	200
+负空间	fu kong jian	200
+同构图形	tong gou tu xing	200
+异质同构	yi zhi tong gou	200
+杂志风	za zhi feng	200
+拼贴海报	pin tie hai bao	200
+字体海报	zi ti hai bao	200
+字标	zi biao	200
+图形标	tu xing biao	200
+组合标	zu he biao	200
+渐变标志	jian bian biao zhi	200
+动态标志	dong tai biao zhi	200
+印章风标志	yin zhang feng biao zhi	200
+响应式标志	xiang ying shi biao zhi	200
+新丑风	xin chou feng	200
+酸性设计	suan xing she ji	200
+H5互动	h5 hu dong	200
+创意脚本	chuang yi jiao ben	200
+创意概念	chuang yi gai nian	200
+消费者洞察	xiao fei zhe dong cha	200
+品牌主张	pin pai zhu zhang	200
+贴片广告	tie pian guang gao	200
+植入广告	zhi ru guang gao	200
+事件营销	shi jian ying xiao	200
+口碑营销	kou bei ying xiao	200
+创意洞察	chuang yi dong cha	200
+用户洞察	yong hu dong cha	200
+短片广告	duan pian guang gao	200
+原生广告	yuan sheng guang gao	200
+互动广告	hu dong guang gao	200
+互动长图	hu dong chang tu	200
+social海报	social hai bao	200
+悬念营销	xuan nian ying xiao	200
+话题营销	hua ti ying xiao	200
+内容营销	nei rong ying xiao	500
+投放策略	tou fang ce lve	200
+公域流量	gong yu liu liang	200
+人群包	ren qun bao	200
+素材测款	su cai ce kuan	200
+广告合规	guang gao he gui	200
+极限词	ji xian ci	200
+版权素材	ban quan su cai	200
+图库授权	tu ku shou quan	200
+创意审核	chuang yi shen he	200
+绝对化用语	jue dui hua yong yu	200
+沙盘模型	sha pan mo xing	200
+建筑可视化	jian zhu ke shi hua	200
+建筑动画	jian zhu dong hua	200
+夜景照明	ye jing zhao ming	200
+绿幕拍摄	lv mu pai she	200
+抠像	kou xiang	200
+校色	jiao se	200
+粗剪	cu jian	200
+精剪	jing jian	200
+摄像机跟踪	she xiang ji gen zong	200
+反求摄像机	fan qiu she xiang ji	200
+一级调色	yi ji tiao se	200
+二级调色	er ji tiao se	200
+LUT调色	lut tiao se	200
+高动态范围	gao dong tai fan wei	200
+多机位剪辑	duo ji wei jian ji	200
+音效设计	yin xiao she ji	200
+字幕包装	zi mu bao zhuang	200
+代理剪辑	dai li jian ji	200
+杜比全景声	du bi quan jing sheng	200
+LED虚拟棚	led xu ni peng	200
+户外大牌	hu wai da pai	200
+楼宇广告	lou yu guang gao	200
+机场广告	ji chang guang gao	200
+霓虹灯招牌	ni hong deng zhao pai	200
+户外LED屏	hu wai led ping	200
+矢量插画	shi liang cha hua	200
+厚涂	hou tu	200
+国风插画	guo feng cha hua	200
+扁平插画	bian ping cha hua	200
+二次元插画	er ci yuan cha hua	200
+绘本创作	hui ben chuang zuo	200
+噪点插画	zao dian cha hua	200
+肌理插画	ji li cha hua	200
+短篇漫画	duan pian man hua	200
+动态绘本	dong tai hui ben	200
+商业摄影	shang ye she ying	200
+产品摄影	chan pin she ying	200
+棚拍	peng pai	200
+延时摄影	yan shi she ying	200
+人像精修	ren xiang jing xiu	200
+高帧率拍摄	gao zhen lv pai she	200
+皮肤质感	pi fu zhi gan	200
+胶片质感	jiao pian zhi gan	200
+摄影棚灯位	she ying peng deng wei	200
+柔光箱	rou guang xiang	200
+高定	gao ding	200
+打版	da ban	200
+样衣	yang yi	200
+独立设计	du li she ji	200
+设计师联名	she ji shi lian ming	200
+秀场设计	xiu chang she ji	200
+款式开发	kuan shi kai fa	200
+工艺单	gong yi dan	200
+单品企划	dan pin qi hua	200
+爆款企划	bao kuan qi hua	200
+面料企划	mian liao qi hua	200
+构图法则	gou tu fa ze	200
+对角线构图	dui jiao xian gou tu	200
+框架构图	kuang jia gou tu	200
+引导线	yin dao xian	200
+前景遮挡	qian jing zhe dang	200
+动势	dong shi	200
+夸张变形	kua zhang bian xing	200
+图形同构	tu xing tong gou	200
+正负空间	zheng fu kong jian	200
+视觉动线	shi jue dong xian	200
+尺度对比	chi du dui bi	200
+疏密对比	shu mi dui bi	200
+虚实对比	xu shi dui bi	200
+明暗对比	ming an dui bi	200
+游戏美术	you xi mei shu	200
+概念原画	gai nian yuan hua	200
+场景概念	chang jing gai nian	200
+UI界面美术	ui jie mian mei shu	200
+低多边形风格	di duo bian xing feng ge	200
+像素风	xiang su feng	200
+二次元美术	er ci yuan mei shu	200
+写实风格	xie shi feng ge	200
+特效美术	te xiao mei shu	200
+光效设计	guang xiao she ji	200
+卡通渲染	ka tong xuan ran	200
+风格化渲染	feng ge hua xuan ran	200
+用户研究	yong hu yan jiu	500
+用户招募	yong hu zhao mu	500
+访谈提纲	fang tan ti gang	200
+可用性实验室	ke yong xing shi yan shi	200
+眼动实验	yan dong shi yan	200
+竞品走查	jing pin zou cha	200
+概念测试	gai nian ce shi	200
+可用性测试脚本	ke yong xing ce shi jiao ben	200
+用户画像卡	yong hu hua xiang ka	200
+脑电实验	nao dian shi yan	200
+情绪测量	qing xu ce liang	200
+用户日记法	yong hu ri ji fa	200
+文化探察	wen hua tan cha	200
+体验基准	ti yan ji zhun	200
+影子跟随	ying zi gen sui	200
+电商主图	dian shang zhu tu	200
+白底图	bai di tu	200
+买家秀	mai jia xiu	200
+店铺装修	dian pu zhuang xiu	200
+页面装修	ye mian zhuang xiu	200
+首页海报	shou ye hai bao	200
+专题页	zhuan ti ye	200
+促销海报	cu xiao hai bao	200
+卖点提炼	mai dian ti lian	200
+场景图	chang jing tu	200
+场景化拍摄	chang jing hua pai she	200
+透明底图	tou ming di tu	200
+主图视频	zhu tu shi pin	200
+品牌联名	pin pai lian ming	200
+联名款	lian ming kuan	200
+节日营销	jie ri ying xiao	200
+定向海报	ding xiang hai bao	200
+利益点排版	li yi dian pai ban	200
+种草图	zhong cao tu	200
+信息长图	xin xi chang tu	200
+拼图排版	pin tu pai ban	200
+贴片设计	tie pian she ji	200
+节气营销	jie qi ying xiao	200
+大促视觉	da cu shi jue	200
+素材投放	su cai tou fang	200
+短图文	duan tu wen	200
+橱窗图	chu chuang tu	200
+直播间布景	zhi bo jian bu jing	200
+直播贴片	zhi bo tie pian	200
+挂件设计	gua jian she ji	200
+氛围图	fen wei tu	200
+按钮设计	an niu she ji	200
+标签页设计	biao qian ye she ji	200
+控件设计	kong jian she ji	200
+输入框设计	shu ru kuang she ji	200
+下拉选择	xia la xuan ze	200
+开关控件	kai guan kong jian	200
+滑块控件	hua kuai kong jian	200
+步进器	bu jin qi	200
+表格设计	biao ge she ji	200
+穿梭框	chuan suo kuang	200
+折叠面板	zhe die mian ban	200
+警告提示	jing gao ti shi	200
+购物车设计	gou wu che she ji	200
+搜索框设计	sou suo kuang she ji	200
+搜索结果页	sou suo jie guo ye	200
+个人中心	ge ren zhong xin	200
+设置页	she zhi ye	200
+授权登录	shou quan deng lu	200
+级联选择	ji lian xuan ze	200
+气泡卡片	qi pao ka pian	200
+抽屉组件	chou ti zu jian	200
+底部弹层	di bu tan ceng	200
+全局提示	quan ju ti shi	200
+结果页	jie guo ye	200
+异常页	yi chang ye	200
+无权限页	wu quan xian ye	200
+支付结果页	zhi fu jie guo ye	200
+订单详情页	ding dan xiang qing ye	200
+结算流程	jie suan liu cheng	200
+发票信息	fa piao xin xi	200
+筛选排序	shai xuan pai xu	200
+账号安全页	zhang hao an quan ye	200
+引导绑定	yin dao bang ding	200
+验证码登录	yan zheng ma deng lu	200
+免密登录	mian mi deng lu	200
+活体检测	huo ti jian ce	200
+新媒体艺术	xin mei ti yi shu	200
+展位设计	zhan wei she ji	200
+店铺陈列	dian pu chen lie	200
+标识设计	biao shi she ji	200
+平面布置图	ping mian bu zhi tu	200
+效果图表现	xiao guo tu biao xian	200
+展厅设计	zhan ting she ji	200
+交互装置	jiao hu zhuang zhi	200
+数字艺术	shu zi yi shu	500
+投影映射	tou ying ying she	200
+灯光秀设计	deng guang xiu she ji	200
+快闪店设计	kuai shan dian she ji	200
+城市家具	cheng shi jia ju	200
+景观装置	jing guan zhuang zhi	200
+门店形象	men dian xing xiang	200
+SI设计	si she ji	200
+陈列道具	chen lie dao ju	200
+软装搭配	ruan zhuang da pei	200
+硬装设计	ying zhuang she ji	200
+材料样板	cai liao yang ban	200
+灯光设计	deng guang she ji	200
+庭院设计	ting yuan she ji	200
+餐饮空间设计	can yin kong jian she ji	200
+展馆设计	zhan guan she ji	200
+沉浸式空间	chen jin shi kong jian	200
+建筑投影	jian zhu tou ying	200
+样机展示	yang ji zhan shi	200
+主题空间	zhu ti kong jian	200
+沉浸式展陈	chen jin shi zhan chen	200
+生成艺术	sheng cheng yi shu	200
+色彩心理学	se cai xin li xue	200
+明度	ming du	200
+莫兰迪色	mo lan di se	200
+马卡龙色	ma ka long se	200
+品牌色系	pin pai se xi	200
+辅助色	fu zhu se	200
+低饱和色	di bao he se	200
+高饱和色	gao bao he se	200
+功能色	gong neng se	200
+状态色	zhuang tai se	200
+语义色	yu yi se	200
+色板管理	se ban guan li	200
+广色域	guang se yu	200
+色彩配置文件	se cai pei zhi wen jian	200
+滤镜预设	lv jing yu she	200
+材质表现	cai zhi biao xian	200
+体积感	ti ji gan	200
+质感渲染	zhi gan xuan ran	200
+AE	ae	200
+商务对接	shang wu dui jie	200
+需求沟通	xu qiu gou tong	500
+项目制	xiang mu zhi	200
+外包团队	wai bao tuan dui	200
+设计师社区	she ji shi she qu	200
+图片版权	tu pian ban quan	200
+素材授权	su cai shou quan	200
+设计工作室运营	she ji gong zuo shi yun ying	200
+交付清单	jiao fu qing dan	500
+交付物规范	jiao fu wu gui fan	200
+素材交接	su cai jiao jie	200
+二次修改	er ci xiu gai	200
+顾问服务	gu wen fu wu	200
+年框	nian kuang	200
+月度服务	yue du fu wu	200
+驻场设计	zhu chang she ji	200
+设计众包	she ji zhong bao	200
+比价平台	bi jia ping tai	200
+设计师认证	she ji shi ren zheng	200
+版权交易	ban quan jiao yi	500
+商业授权	shang ye shou quan	500
+授权期限	shou quan qi xian	200
+侵权投诉	qin quan tou su	200
+下架处理	xia jia chu li	200
+危机公关	wei ji gong guan	500
+品牌一致性	pin pai yi zhi xing	200
+消费者访谈	xiao fei zhe fang tan	200
+市场测试	shi chang ce shi	200
+追加需求	zhui jia xu qiu	200
+设计合伙人制	she ji he huo ren zhi	200
+设计师经纪	she ji shi jing ji	200
+二次创作授权	er ci chuang zuo shou quan	200
+平台申诉	ping tai shen su	200
+舆情监测	yu qing jian ce	200
+负面舆情	fu mian yu qing	200
+声明稿	sheng ming gao	200
+致歉信	zhi qian xin	200
+品牌审计	pin pai shen ji	200
+品牌健康度	pin pai jian kang du	200
+品牌联想度	pin pai lian xiang du	200
+在线设计工具	zai xian she ji gong ju	200
+设计素材站	she ji su cai zhan	200
+作品社区	zuo pin she qu	200
+模板平台	mu ban ping tai	200
+模板商城	mu ban shang cheng	200
+版权素材库	ban quan su cai ku	200
+接单平台	jie dan ping tai	200
+众包设计平台	zhong bao she ji ping tai	200
+自由职业平台	zi you zhi ye ping tai	200
+iF设计奖	if she ji jiang	200
+设计竞赛	she ji jing sai	200
+站酷推荐	zhan ku tui jian	200
+UI设计师	ui she ji shi	500
+UX设计师	ux she ji shi	500
+插画师	cha hua shi	500
+设计考研	she ji kao yan	200
+IDA设计奖	ida she ji jiang	200
+设计社区	she ji she qu	200
+设计教程	she ji jiao cheng	200
+设计岗位	she ji gang wei	200
+体验设计师	ti yan she ji shi	200
+品牌设计师	pin pai she ji shi	200
+包装设计师	bao zhuang she ji shi	200
+电商设计师	dian shang she ji shi	200
+三维设计师	san wei she ji shi	200
+原画师	yuan hua shi	500
+作品集辅导	zuo pin ji fu dao	200
+留学作品集	liu xue zuo pin ji	200
+设计博主	she ji bo zhu	200
+线上课程	xian shang ke cheng	200
+设计思维课	she ji si wei ke	200
+认证设计师	ren zheng she ji shi	200
+动效设计师	dong xiao she ji shi	200
+字体设计师	zi ti she ji shi	200
+设计训练营	she ji xun lian ying	200
+概念稿	gai nian gao	200
+出血位	chu xue wei	200
+裁切线	cai qie xian	200
+设计归档	she ji gui dang	200
+源文件整理	yuan wen jian zheng li	200
+输出印刷文件	shu chu yin shua wen jian	200
+安全边距	an quan bian ju	200
+配色校对	pei se jiao dui	200
+预检报告	yu jian bao gao	200
+标注稿	biao zhu gao	200
+原子设计	yuan zi she ji	200
+视觉层级	shi jue ceng ji	200
+设计流程	she ji liu cheng	200
+设计提案	she ji ti an	200
+比稿	bi gao	200
+双钻模型	shuang zuan mo xing	200
+头脑风暴会	tou nao feng bao hui	200
+情绪板	qing xu ban	500
+独立设计师	du li she ji shi	200
+设计经理	she ji jing li	200
+设计协作	she ji xie zuo	200
+设计交付	she ji jiao fu	200
+倍图	bei tu	200
+样式库	yang shi ku	200
+插画库	cha hua ku	200
+信息层级	xin xi ceng ji	200
+心智占位	xin zhi zhan wei	200
+设计管理	she ji guan li	200
+提案汇报	ti an hui bao	200
+设计需求单	she ji xu qiu dan	200
+需求评审	xu qiu ping shen	200
+设计排期	she ji pai qi	200
+设计外包	she ji wai bao	200
+按件计价	an jian ji jia	200
+设计报价	she ji bao jia	200
+设计合同	she ji he tong	200
+版权归属	ban quan gui shu	200
+源文件交付	yuan wen jian jiao fu	200
+创意评审	chuang yi ping shen	200
+设计策略	she ji ce lve	200
+设计冲刺	she ji chong ci	200
+设计师品牌	she ji shi pin pai	200
+自由设计师	zi you she ji shi	200
+设计负责人	she ji fu ze ren	200
+跨职能团队	kua zhi neng tuan dui	200
+设计走查	she ji zou cha	200
+组件化设计	zu jian hua she ji	200
+设计令牌	she ji ling pai	200
+多端适配	duo duan shi pei	200
+设计产能	she ji chan neng	200
+设计外包服务	she ji wai bao fu wu	200
+包月设计	bao yue she ji	200
+修改轮次	xiu gai lun ci	200
+设计复盘	she ji fu pan	200
+共创工作坊	gong chuang gong zuo fang	200
+设计合伙人	she ji he huo ren	200
+设计KPI	she ji kpi	200
+设计价值	she ji jia zhi	200
+设计驱动	she ji qu dong	200
+订阅式设计	ding yue shi she ji	200
+设计赋能	she ji fu neng	200
+设计资产化	she ji zi chan hua	200
+设计ROI	she ji roi	200
+设计即服务	she ji ji fu wu	200
+人机界面指南	ren ji jie mian zhi nan	200
+设计一致性	she ji yi zhi xing	200
+界面规范落地	jie mian gui fan luo di	200
+设计对照表	she ji dui zhao biao	200
+规范落地检查	gui fan luo di jian cha	200
+场景一致性	chang jing yi zhi xing	200
+跨端一致性	kua duan yi zhi xing	200
+品牌一致性检查	pin pai yi zhi xing jian cha	200
+组件验收	zu jian yan shou	200
+视觉还原度	shi jue huan yuan du	200
+低多边形	di duo bian xing	200
+轻奢风	qing she feng	200
+像素艺术	xiang su yi shu	200
+轻拟物	qing ni wu	200
+复古未来	fu gu wei lai	200
+故障艺术	gu zhang yi shu	200
+渐变网格	jian bian wang ge	200
+反设计	fan she ji	200
+弥散光	mi san guang	200
+Y2K	y2k	200
+复古像素	fu gu xiang su	200
+极简奶油风	ji jian nai you feng	200
+失独	shi du	500
+丰收节	feng shou jie	500
+止暴	zhi bao	100
+制乱	zhi luan	100
+接诉	jie su	100
+即办	ji ban	100
+无接触	wu jie chu	200
+十二五	shi er wu	200
+欧债	ou zhai	200
+德班	de ban	200
+端稳	duan wen	100
+新质	xin zhi	500
+十五五	shi wu wu	200
+千万条	qian wan tiao	100
+护旗手	hu qi shou	200
+第一杯	di yi bei	100
+爱达	ai da	100
+数智	shu zhi	500
+浓人	nong ren	200
+淡人	dan ren	200
+浪浪山	lang lang shan	200
+丁宠	ding chong	100
+返券	fan quan	200
+驻虫	zhu chong	100
+李娅	li ya	100
+墓产	mu chan	100
+暖巢	nuan chao	100
+幻听症	huan ting zheng	200
+囤房	tun fang	200
+巫毒	wu du	200
+超男	chao nan	100
+商街	shang jie	200
+魔丸	mo wan	100
+天家	tian jia	200
+野奢	ye she	200
+腰旗	yao qi	200
+品效	pin xiao	200
+具身	ju shen	200
+配送车	pei song che	200
+零碳	ling tan	500
+月背	yue bei	200
+现制	xian zhi	200
+首店	shou dian	200
+冷静期	leng jing qi	500
+美拉德	mei la de	200
+活态	huo tai	200
+强基	qiang ji	200
+产教	chan jiao	200
+罕见病	han jian bing	500
+药食	yao shi	100
+友好型	you hao xing	200
+代厨	dai chu	200
+照护师	zhao hu shi	200
+指导师	zhi dao shi	100
+飞手	fei shou	200
+标注师	biao zhu shi	200
+市域	shi yu	200
+通勤圈	tong qin quan	200
+深远海	shen yuan hai	200
+整县	zheng xian	200
+整村	zheng cun	200
+碳排放	tan pai fang	500
+碳账户	tan zhang hu	200
+回音室	hui yin shi	200
+郭言	guo yan	100
+郭语	guo yu	100
+爹系	die xi	200
+文旅	wen lv	500
+预约制	yu yue zhi	200
+煮酒	zhu jiu	200
+零售化	ling shou hua	200
+自热	zi re	200
+洗烘	xi hong	200
+适老	shi lao	500
+无主灯	wu zhu deng	200
+整家	zheng jia	200
+家校	jia xiao	500
+体教	ti jiao	200
+填报师	tian bao shi	100
+职普	zhi pu	100
+通办	tong ban	200
+不扰	bu rao	100
+容缺	rong que	200
+免申	mian shen	100
+即享	ji xiang	100
+惠企	hui qi	200
+链主	lian zhu	200
+投早	tou zao	100
+投小	tou xiao	100
+硬科技	ying ke ji	500
+破净	po jing	200
+认房	ren fang	100
+不认贷	bu ren dai	100
+配售型	pei shou xing	200
+平急	ping ji	100
+改善型	gai shan xing	200
+团店	tuan dian	100
+情感化	qing gan hua	200
+入表	ru biao	200
+票决制	piao jue zhi	200
+秒办	miao ban	200
+亲清	qin qing	200
+留抵	liu di	200
+六稳	liu wen	200
+六保	liu bao	200
+助餐	zhu can	200
+体卫	ti wei	200
+医养	yi yang	200
+医共体	yi gong ti	200
+带量	dai liang	100
+追溯码	zhui su ma	200
+网售	wang shou	200
+早筛	zao shai	500
+序贯	xu guan	200
+院感	yuan gan	200
+无废	wu fei	200
+厨余	chu yu	500
+代塑	dai su	100
+沙戈荒	sha ge huang	200
+微网	wei wang	200
+漂浮式	piao fu shi	200
+农光	nong guang	100
+渔光	yu guang	100
+碳资产	tan zi chan	200
+综试区	zong shi qu	200
+理财通	li cai tong	200
+货币桥	huo bi qiao	200
+题材剧	ti cai ju	200
+国创	guo chuang	200
+得瓜	de gua	100
+垂类	chui lei	200
+短道	duan dao	200
+蓝瘦	lan shou	100
+爱住	ai zhu	100
+任嘲	ren chao	100
+早八	zao ba	200
+热岛	re dao	200
+拉通	la tong	200
+存证	cun zheng	200
+低轨	di gui	200
+四足	si zu	200
+牛逼症	niu bi zheng	100
+星人	xing ren	100
+九型	jiu xing	100
+圈层	quan ceng	200
+得舒	de shu	100
+减油	jian you	200
+三减	san jian	100
+三健	san jian	100
+黑臭	hei chou	200
+还林	huan lin	200
+回用	hui yong	200
+抛物	pao wu	200
+坠物	zhui wu	200
+明厨	ming chu	100
+亮灶	liang zao	100
+食安	shi an	200
+诉源	su yuan	200
+三调	san diao	100
+解纷	jie fen	200
+强军	qiang jun	200
+演训	yan xun	200
+实战化	shi zhan hua	200
+新域	xin yu	100
+碳边境	tan bian jing	200
+高价值	gao jia zhi	200
+全链路	quan lian lu	500
+端侧	duan ce	500
+湖仓	hu cang	200
+等保	deng bao	200
+指令式	zhi ling shi	200
+生图	sheng tu	200
+拒答	ju da	200
+续训	xu xun	200
+投顾	tou gu	200
+排产	pai chan	500
+投研	tou yan	500
+研报	yan bao	500
+半监督	ban jian du	200
+自监督	zi jian du	200
+弱监督	ruo jian du	200
+交叉熵	jiao cha shang	500
+似然	si ran	200
+优化器	you hua qi	500
+反量化	fan liang hua	200
+首包	shou bao	200
+评测集	ping ce ji	200
+难例	nan li	200
+任务型	ren wu xing	200
+倒排	dao pai	200
+最近邻	zui jin lin	500
+代理式	dai li shi	100
+建图	jian tu	200
+力觉	li jue	200
+示教	shi jiao	200
+超分	chao fen	200
+低秩	di zhi	500
+少样本	shao yang ben	200
+重规划	chong gui hua	200
+多模型	duo mo xing	200
+端云	duan yun	100
+设备端	she bei duan	200
+去抖	qu dou	200
+场景化	chang jing hua	200
+音库	yin ku	200
+批流	pi liu	100
+边车	bian che	200
+多集群	duo ji qun	200
+日活跃	ri huo yue	100
+月活跃	yue huo yue	100
+账龄	zhang ling	200
+排程	pai cheng	200
+首件	shou jian	200
+假勤	jia qin	200
+费控	fei kong	200
+波次	bo ci	200
+车货	che huo	100
+拖拽式	tuo zhuai shi	200
+企微	qi wei	500
+千川	qian chuan	200
+起量	qi liang	200
+声明式	sheng ming shi	200
+热替换	re ti huan	200
+首屏	shou ping	500
+原子化	yuan zi hua	200
+解释型	jie shi xing	200
+漏桶	lou tong	200
+混部	hun bu	200
+整机柜	zheng ji gui	200
+宽列	kuan lie	100
+拖拉拽	tuo la zhuai	200
+探索式	tan suo shi	200
+通证	tong zheng	200
+链上	lian shang	200
+多链	duo lian	200
+跨链	kua lian	200
+车云	che yun	100
+眼动	yan dong	200
+端边云	duan bian yun	200
+超宽带	chao kuan dai	200
+多仓库	duo cang ku	200
+跨端	kua duan	500
+息屏	xi ping	200
+软总线	ruan zong xian	200
+算力池	suan li chi	200
+多因素	duo yin su	200
+双因子	shuang yin zi	200
+零日	ling ri	200
+关基	guan ji	200
+机审	ji shen	200
+人审	ren shen	200
+紫队	zi dui	200
+裸金属	luo jin shu	500
+同服	tong fu	100
+类脑	lei nao	200
+车规	che gui	200
+分位	fen wei	100
+根因	gen yin	200
+留存期	liu cun qi	200
+双活	shuang huo	500
+节点式	jie dian shi	200
+商品图	shang pin tu	200
+可商用	ke shang yong	200
+像素级	xiang su ji	200
+联想词	lian xiang ci	200
+次表面	ci biao mian	100
+硬表面	ying biao mian	200
+左滑	zuo hua	200
+半屏	ban ping	200
+学习性	xue xi xing	100
+读屏	du ping	200
+大字号	da zi hao	200
+瓶型	ping xing	200
+柔版	rou ban	200
+锁线	suo xian	200
+汇报册	hui bao ce	200
+测款	ce kuan	200
+反求	fan qiu	200
+灯位	deng wei	200
+走查	zou cha	200
+画像卡	hua xiang ka	200
+脑电	nao dian	200
+日记法	ri ji fa	200
+利益点	li yi dian	200
+弹层	tan ceng	200
+莫兰迪	mo lan di	200
+马卡龙	ma ka long	200
+交付物	jiao fu wu	500
+联想度	lian xiang du	100
+素材站	su cai zhan	200
+站酷	zhan ku	200
+思维课	si wei ke	100
+双钻	shuang zuan	200
+需求单	xu qiu dan	500
+按件	an jian	200
+跨职能	kua zhi neng	200
+订阅式	ding yue shi	200
+Pre-IPO	preipo	200
+5G	5g	500
+360度评估	360 du ping gu	200
+拼好	pin hao	100
+美拉德反应	mei la de fan ying	200
+分位数	fen wei shu	500
