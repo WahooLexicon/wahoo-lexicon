@@ -1,11 +1,11 @@
 {
   "baseline": "traditional",
   "source": "luna",
-  "method": "Retain the reviewed OpenCC conversion; apply exact Luna source-record historical decisions; retain source membership on equal-weight duplicate keys. Append separately attributed user-prepared traditional entries; preserve all prior records and weights.",
+  "method": "保留既有审校结果与历史收录记录；仅对 v0.5.0 两批补充词修正词频存放位置，字典普通权重留空，基础词频取自 essay。",
   "parent_conversion_metadata": "metadata/parent-conversion-changes.json",
   "historical_review_decisions": "review_changes.json",
   "output_provenance": "provenance.tsv",
-  "weight_policy": "Preserve existing source weights without addition or transfer; each supplemental admission records its explicit weights and assignment policy in per-record provenance.",
+  "weight_policy": "百分比权重仅按需调整特定读音；普通新增词的字典权重留空。既有 essay 值、原百分比及固定权重例外保持原样；缺失词使用明确标注依据的初始估值。",
   "luna_reviewed_overrides": [
     {
       "source_line": 49062,
@@ -1677,6 +1677,15 @@
       "source_lock": "metadata/supplement-20261215/source.lock.json",
       "records": "metadata/supplement-20261215/entries.tsv",
       "provenance": "metadata/supplement-20261215/provenance.jsonl"
+    }
+  ],
+  "frequency_revisions": [
+    {
+      "id": "frequency-policy-20261216",
+      "source_lock": "metadata/frequency-policy-20261216/source.lock.json",
+      "records": "metadata/frequency-policy-20261216/records.jsonl",
+      "essay_additions": "metadata/frequency-policy-20261216/essay-additions.tsv",
+      "assessment_policy": "metadata/frequency-policy-20261216/assessment-policy.json"
     }
   ]
 }

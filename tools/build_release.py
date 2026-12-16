@@ -128,6 +128,10 @@ TRADITIONAL_METADATA = (
     'metadata/supplement-20261215/entries.tsv',
     'metadata/supplement-20261215/provenance.jsonl',
     'metadata/supplement-20261215/source.lock.json',
+    'metadata/frequency-policy-20261216/records.jsonl',
+    'metadata/frequency-policy-20261216/essay-additions.tsv',
+    'metadata/frequency-policy-20261216/assessment-policy.json',
+    'metadata/frequency-policy-20261216/source.lock.json',
 )
 TRADITIONAL_LICENSES = (
     'licenses/luna/LICENSE', 'licenses/luna/AUTHORS',
@@ -232,7 +236,7 @@ def build(destination):
             if baseline == 'simplified':
                 details = ('简体入口只加载 wahoo_ice_8105 和 wahoo_main。升级时请移除旧方案中对前三批候选库的导入，以免重复加载。\n\n'
                            '主词库以雾凇为基线，保留既有记录，并接入独立署名的简体新词及初始权重。'
-                           '本版新增简体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。'
+                           'v0.6.0 新增简体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。'
                            '新增词的精确来源及修改见 metadata/wahoo_main/metadata/doubao-simplified-20261215/。'
                            '部分词条保留英文或数字编码；随包最小测试方案仅配置字母输入，含数字编码的词条需要输入方案另行支持。'
                            '逐行来源和改动记录位于 metadata/wahoo_main/ 下的 provenance.tsv.gz 和 changes.json.gz。'
@@ -244,6 +248,7 @@ def build(destination):
                            '词典和 essay 已按批准方案完成 OpenCC s2t 字形整理及本体系内去重；'
                            '词典另有精确记录字形例外、读音修正和不收录决定。发布构建不再运行转换。\n\n'
                            'v0.5.0 新增繁体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。\n\n'
+                           'v0.7.0 清空普通补充词的字典固定权重，基础词频改由 essay 提供；原词频值保留，缺失词补充分档初始估值，并非实测频次。实际排序仍需验证。\n\n'
                            '逐条来源和改动见 metadata/wahoo_main_traditional/ 的 provenance.tsv、'
                            'essay.provenance.tsv、changes.json、review_changes.json 及 metadata/ 下各补充批次。'
                            '其中 metadata/ 保存历史来源锁和转换记录，历史路径及哈希指向当时快照；'

@@ -1,0 +1,47 @@
+{
+  "schema": "wahoo-traditional-frequency-revision-v1",
+  "id": "frequency-policy-20261216",
+  "baseline": "traditional",
+  "date": "2026-12-16",
+  "target_version": "0.7.0",
+  "parent_commit": "13d4326ea058ba2cd2e9ad1533fe277b453be6d7",
+  "parent_files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "sha256": "7d526e570247f64b7728a66b4b996faacbc6e5471f00fd9de46484051dd65d31",
+      "bytes": 1109883
+    },
+    "provenance.tsv": {
+      "sha256": "d2233e3bb11e30b778b6c6b942baeb673d0e376e3ca66d7e175b8363eae65c73",
+      "bytes": 3756149
+    },
+    "essay.txt": {
+      "sha256": "8dd4bb5a200eecbfe1d333b329f464cccad70dea2269d18d7f1f077f202d90bb",
+      "bytes": 5857272
+    },
+    "essay.provenance.tsv": {
+      "sha256": "a9df8706bb9e73ef9059ddf588b06cf7c22a75d79460b74514641d8e512be36f",
+      "bytes": 16108336
+    }
+  },
+  "files": {
+    "records.jsonl": "bdd8a704b1518d944b5e1285df94b10b83599d53ce5964b673c0481b56b11a92",
+    "essay-additions.tsv": "7b8462da4d983a17f2de88f614377534a0bc89071918f99dcc6238f21b7d2272",
+    "assessment-policy.json": "ef6653c4cdc36a73760b0ea9c06cc9f83d25f012673f36ca39e211cfcd0f2c8a"
+  },
+  "operations": [
+    "仅清空本次补充词条的字典固定权重，词形、拼音、顺序与原始来源不变。",
+    "原词频表所有记录和值原样保留，包括零；缺失词以单独注明依据的初始估值追加。",
+    "原始收录元数据保持历史原样，修正前后精确记录另存，不伪造历史。",
+    "按用户要求，将本次追加词频统一乘以10；原词频表记录、字典词形与读音不变。"
+  ],
+  "reproduction": "按 records.jsonl 的行号和修改前值精确核对父字典、来源表，再写入修改后值。按 essay-additions.tsv 顺序追加词频；essay.provenance.tsv 用新记录编号关联 records.jsonl。父文件哈希和字节长度用于核验原始前缀。",
+  "frequency_scope": "词频为编辑判断与繁体同体系构词参照形成的初始估值，不是语料计数。简体数据不参与，未做字形转换，实际排序仍需试用验证。",
+  "post_assessment_adjustment": {
+    "operation": "user_requested_multiply",
+    "factor": 10,
+    "scope": "仅本次新增且原词频表缺失的6130个词",
+    "date": "2026-12-16",
+    "basis": "用户明确要求全部乘以10；仍为初始估值，不是实测频次。",
+    "pre_adjustment_essay_sha256": "327bbcab1073cc9fd5a23aac54e0fe21a23c31a93bd7dfbdfddf0f9b54a91ade"
+  }
+}

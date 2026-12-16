@@ -13,6 +13,7 @@
 
 ## 仅保留本地
 
+- `AGENTS.md` 本地代理规范。
 - `tests/` 下的内部测试。
 - `.github/workflows/` 下的 CI 配置。
 - `tools/scan_quality.py`、`tools/scan_baselines.py` 和 `quality/rules-v1.json`。
@@ -33,4 +34,4 @@
 
 本规范不改变第三方许可证、已经授出的许可或源代码提供要求。若实际发行形式或构建方式变化，应重新核对需要提供的源码及脚本；需要公开的支持优先于“仅本地”分类。
 
-公开范围规则及其链接不写入主 README.md；统一维护在本规范和 AGENTS.md，主 README 专注词库介绍、使用、来源和构建方法。
+公开范围规则及其链接不写入主 README.md；对外说明统一维护在本规范，主 README 专注词库介绍、使用、来源和构建方法。

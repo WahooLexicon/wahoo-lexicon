@@ -39,3 +39,6 @@ docs/ice-common-candidate-*.md
 /tools/build_ice_batch6.py
 /tools/build_reviewed_workcopies.py
 /tools/build_traditional_opencc.py
+
+# 本地代理规范不纳入版本控制。
+/AGENTS.md

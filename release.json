@@ -1,19 +1,19 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "channel": "release",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "inputs": {
     "quality/wahoo-user-exclusions-v1.json": "2a07466de88dda3eccc06fc48e2212f652dbf4d9cce3ceac1cda5b616db66319",
     "sources.lock.json": "956516af376758f9982cdb36e894f9fd8bf116eea5620731e6d4ffcc82bd4795",
     "quality/wahoo-release-overrides-v0.2.0.json": "1e195cf1f8b7d316806b7ff749e33196da6ce28ce751585acb500000991b8453",
-    "sources-8105.lock.json": "b2ded904a150c122fdeee146c1c5e5dbdc4b06cec92aca46b411f0101c3632cb",
-    "candidates/wahoo_ice_8105/manifest.json": "99ea9606d9cfba2e737c9c656973cc5ac58b8678bc0d01360e3ed60b2d7778d7",
+    "sources-8105.lock.json": "8233d9e18fea0b5299417a507673f7126ae6802c8e58dff9e9ec2e6f954d6a91",
+    "candidates/wahoo_ice_8105/manifest.json": "9d4ee75adb6a96b3fd4d5abf20e628252a89f5da605a5ce0ef745d907b1145b5",
     "data/upstream/rime-ice-chars/NOTICE.md": "4724e178c674528bc3fc89a144d741911f732e5f1b21b71c1574c77b769f2c81",
     "candidates/wahoo_main/manifest.json": "0401d1fc51c4f25e9011bf6b735020a3ca9366f21da9785eb47a2a7b8dfffb01",
-    "candidates/wahoo_main_traditional/manifest.json": "00dbcf03831511dc89af7e718988163b38fa6976973124d9df6ea633f3b2166d"
+    "candidates/wahoo_main_traditional/manifest.json": "eaf79b673ec05b11fd50a97ae72008769dabb0a452b0fd09e4276dbcaed5b7cc"
   },
   "dictionary_payload_sha256": {
-    "luna": "9c2fa3133d096ebb5ed4d1a351f2c2f555f5770efffbc2604c4b24819127c73c",
+    "luna": "c4cbd9b0bff4cce56dc5fed229d18591c8a4620bd497ae9118bf52aab59336be",
     "wahoo_ice_8105": "e76a95e4dabada97e8b171f6e0a9ae6ad9b0463f16e0d884d9b09506d3d11cac",
     "wahoo_main": "a0a307477b3b951f7ab7147ae0d2a236a7276f3c1cec8311188af9fbb781e4f2"
   },
@@ -25,12 +25,12 @@
     "automatic_script_conversion": false,
     "cross_baseline_weight_merge": false
   },
-  "essay_sha256": "8dd4bb5a200eecbfe1d333b329f464cccad70dea2269d18d7f1f077f202d90bb",
+  "essay_sha256": "3b4ea5d1d48c3d7bfa7c112ae58385ae6f6d8d7a3d11bb4e46bc31474055ec35",
   "traditional_preparation": {
     "source": "luna",
     "text_conversion": "OpenCC s2t",
     "opencc_version": "1.4.2",
-    "scope": "Prebuilt reviewed Luna dictionary and essay, plus separately attributed user-prepared traditional additions.",
+    "scope": "已审校繁体固定副本及独立署名的补充词；普通补充词的字典权重留空，基础词频由 essay 提供，缺失词采用明确标注的初始估值。",
     "exact_record_exceptions": true,
     "historical_review_decisions": true,
     "cross_baseline_conversion": false

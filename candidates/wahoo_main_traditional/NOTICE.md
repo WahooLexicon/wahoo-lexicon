@@ -18,3 +18,9 @@ The project also includes user-supplied prepared word-list entries, separate fro
 In provenance.tsv, numeric source_lines retain the historical Luna meaning. Namespaced doubao-20261215 IDs refer to entries.tsv and provenance.jsonl; they are not Luna source line numbers. Existing license and upstream notices remain in effect for their respective material.
 
 The subsequent user-supplied supplement from 補充.txt (original filename: 补充.txt) is recorded in metadata/supplement-20261215/. Its namespaced source IDs refer to original text-file line numbers. Pinyin assignment and weight origins are recorded per entry: exact traditional essay frequencies where available, otherwise the preceding supplement default of 500. The user requested admission of all missing exact forms, including the previously deferred 鬥內 and 綜閤家居照顧 spellings; their earlier concerns remain documented in the provenance. All prior entries and essay bytes are preserved.
+
+# v0.7.0 繁体词频修订
+
+以上补充批次说明记录其历史收录状态。本次保持词形和拼音，清空这些普通新词的字典固定权重，基础词频改由 essay 提供。已有 essay 值（包括零）原样保留；缺失词使用繁体同体系构词参照与编辑判断形成的分档初始估值，并非语料实测频次。原有百分比权重及固定零权重例外保留。精确修改、逐词依据与来源锁见 metadata/frequency-policy-20261216/。这次更新未完成实际输入排序验收。
+
+本次新增词频在原评估值基础上，按用户要求统一乘以 10，最终档位为 200、500、1,000、2,000、5,000。原评估依据和调整前后值均保留，既有 essay 记录不参与此次调整。
