@@ -1,0 +1,35 @@
+{
+  "schema": "wahoo-numeric-exclusions-source-lock-v1",
+  "baseline": "traditional",
+  "parent_files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "sha256": "c47277a6fb0dae3ce53ca4a6c4bec4d7b2eb8645e5f1b0a04b6b64b3fd5aa634",
+      "bytes": 1079532
+    },
+    "manifest.json": {
+      "sha256": "c900664b0e66982b94e4fd999345cadf3880add509451b9b76c8e4050631a58d",
+      "bytes": 3886
+    },
+    "NOTICE.md": {
+      "sha256": "ad294972341e124f3f4531ee85f209bda14e8c04966ae47ebcff16bfe154d215",
+      "bytes": 3188
+    },
+    "provenance.tsv": {
+      "sha256": "cf8464fff38c9c7883e57731424830bd8ec6bc3b4a3b6420519679300ed49f1a",
+      "bytes": 4087683
+    },
+    "changes.json": {
+      "sha256": "a336b0ecc738b737e56af6abd4f374d19dc98f05811143464ed327ba1d5b4a74",
+      "bytes": 59079
+    },
+    "wahoo_traditional_essay.txt": {
+      "sha256": "3b4ea5d1d48c3d7bfa7c112ae58385ae6f6d8d7a3d11bb4e46bc31474055ec35",
+      "bytes": 5964790
+    },
+    "essay.provenance.tsv": {
+      "sha256": "51be742782e6d39df1987b1772aa7e868473f65cadacdb35b7350acd3c1c53d6",
+      "bytes": 16627541
+    }
+  },
+  "records_sha256": "0e5398317177e0634741b327ddcc0595f294315b0cc4afea1df1405e7e3cf203"
+}

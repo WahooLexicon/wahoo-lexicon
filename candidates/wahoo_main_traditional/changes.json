@@ -1686,6 +1686,53 @@
       "records": "metadata/frequency-policy-20261216/records.jsonl",
       "essay_additions": "metadata/frequency-policy-20261216/essay-additions.tsv",
       "assessment_policy": "metadata/frequency-policy-20261216/assessment-policy.json"
+    },
+    {
+      "id": "frequency-calibration-20261216",
+      "operation": "revise_exact_essay_frequencies",
+      "records": "metadata/frequency-calibration-20261216.json"
+    },
+    {
+      "id": "frequency-calibration-20261217",
+      "operation": "revise_exact_essay_frequencies",
+      "records": "metadata/frequency-calibration-20261217.json"
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "numeric-text-exclusions-20261216",
+      "operation": "exclude_digit_containing_text",
+      "authorization": "用户要求从繁简主词库和词频表删除全部中文数字混合、字母数字混合及纯数字词，以后不再收录。",
+      "baseline": "traditional",
+      "records": "metadata/numeric-text-exclusions-20261216/records.json",
+      "source_lock": "metadata/numeric-text-exclusions-20261216/source.lock.json",
+      "historical_line_numbers": "历史收录与修正记录中的行号仍对应各自锁定快照；当前行号以provenance为准。"
+    }
+  ],
+  "reading_weight_revisions": [
+    {
+      "id": "tiao-reading-20261216",
+      "operation": "clear_exact_reading_weight",
+      "records": "metadata/tiao-reading-20261216.json"
+    }
+  ],
+  "reading_revisions": [
+    {
+      "id": "likelihood-reading-20261216",
+      "operation": "replace_exact_reading",
+      "records": "metadata/likelihood-reading-20261216.json"
+    }
+  ],
+  "exact_source_form_revisions": [
+    {
+      "id": "source-character-restoration-20261216",
+      "operation": "restore_exact_source_character",
+      "records": "metadata/source-character-restoration-20261216.json"
+    },
+    {
+      "id": "source-character-restoration-20261217",
+      "operation": "restore_exact_source_character",
+      "records": "metadata/source-character-restoration-20261217.json"
     }
   ]
 }

@@ -1,0 +1,295 @@
+{
+  "schema": "wahoo-exact-numeric-text-exclusions-v1",
+  "baseline": "simplified",
+  "authorization": "用户要求从繁简主词库和词频表删除全部中文数字混合、字母数字混合及纯数字词，以后不再收录。",
+  "predicate": "词条文本包含Unicode十进制数字（Python str.isdecimal），包括ASCII与全角数字；不检查编码、权重或历史来源。",
+  "reason": "用户收录范围决定，不表示词语或读音错误。",
+  "files": {
+    "wahoo_main.dict.yaml": {
+      "before_sha256": "5c79f9c9f618dafc39eaf1b19229f7f7f63992f3c898209c89651d2bf8082418",
+      "after_sha256": "22c24e9015439ae020669b27b4bc7557ba47410b84d986104023f7bc63b8afbf",
+      "removed": [
+        {
+          "line": 603941,
+          "raw": "H7N9禽流感\th7n9 qin liu gan\t200\n"
+        },
+        {
+          "line": 603955,
+          "raw": "5G元年\t5g yuan nian\t200\n"
+        },
+        {
+          "line": 603987,
+          "raw": "改革开放30周年\tgai ge kai fang 30 zhou nian\t100\n"
+        },
+        {
+          "line": 603988,
+          "raw": "新中国成立60周年\txin zhong guo cheng li 60 zhou nian\t100\n"
+        },
+        {
+          "line": 603989,
+          "raw": "G20峰会\tg20 feng hui\t200\n"
+        },
+        {
+          "line": 603995,
+          "raw": "中国共产党建党90周年\tzhong guo gong chan dang jian dang 90 zhou nian\t100\n"
+        },
+        {
+          "line": 604013,
+          "raw": "2020东京奥运会\t2020 dong jing ao yun hui\t100\n"
+        },
+        {
+          "line": 604065,
+          "raw": "996\t996\t200\n"
+        },
+        {
+          "line": 604066,
+          "raw": "14亿护旗手\t14 yi hu qi shou\t200\n"
+        },
+        {
+          "line": 604525,
+          "raw": "15分钟生活圈\t15 fen zhong sheng huo quan\t200\n"
+        },
+        {
+          "line": 604799,
+          "raw": "0糖0卡\t0 tang 0 ka\t200\n"
+        },
+        {
+          "line": 605040,
+          "raw": "AI4S\tai4s\t200\n"
+        },
+        {
+          "line": 605089,
+          "raw": "民营经济31条\tmin ying jing ji 31 tiao\t200\n"
+        },
+        {
+          "line": 605275,
+          "raw": "Web3\tweb3\t200\n"
+        },
+        {
+          "line": 605441,
+          "raw": "B2B\tb2b\t200\n"
+        },
+        {
+          "line": 605442,
+          "raw": "B2C\tb2c\t200\n"
+        },
+        {
+          "line": 605443,
+          "raw": "O2O\to2o\t200\n"
+        },
+        {
+          "line": 605444,
+          "raw": "C2M\tc2m\t200\n"
+        },
+        {
+          "line": 605477,
+          "raw": "H5\th5\t200\n"
+        },
+        {
+          "line": 605592,
+          "raw": "6G\t6g\t200\n"
+        },
+        {
+          "line": 607688,
+          "raw": "H5互动\th5 hu dong\t200\n"
+        },
+        {
+          "line": 608089,
+          "raw": "Y2K\ty2k\t200\n"
+        },
+        {
+          "line": 608390,
+          "raw": "5G\t5g\t500\n"
+        },
+        {
+          "line": 608391,
+          "raw": "360度评估\t360 du ping gu\t200\n"
+        },
+        {
+          "line": 608395,
+          "raw": "改革开放30周年\tgai ge kai fang san shi zhou nian\t100\n"
+        },
+        {
+          "line": 608396,
+          "raw": "新中国成立60周年\txin zhong guo cheng li liu shi zhou nian\t100\n"
+        },
+        {
+          "line": 608397,
+          "raw": "中国共产党建党90周年\tzhong guo gong chan dang jian dang jiu shi zhou nian\t100\n"
+        },
+        {
+          "line": 608398,
+          "raw": "2020东京奥运会\ter ling er ling dong jing ao yun hui\t100\n"
+        },
+        {
+          "line": 608399,
+          "raw": "996\tjiu jiu liu\t200\n"
+        },
+        {
+          "line": 608400,
+          "raw": "14亿护旗手\tshi si yi hu qi shou\t200\n"
+        },
+        {
+          "line": 608401,
+          "raw": "15分钟生活圈\tshi wu fen zhong sheng huo quan\t200\n"
+        },
+        {
+          "line": 608402,
+          "raw": "0糖0卡\tling tang ling ka\t200\n"
+        },
+        {
+          "line": 608403,
+          "raw": "民营经济31条\tmin ying jing ji san shi yi tiao\t200\n"
+        },
+        {
+          "line": 608404,
+          "raw": "360度评估\tsan bai liu shi du ping gu\t200\n"
+        }
+      ]
+    },
+    "provenance.tsv.gz": {
+      "before_sha256": "f05adf67e986616731e07d295cc6b1e753beeeb5d1fe87a9eb3ee60e4c513446",
+      "after_sha256": "12793a391c82ebe5798d0f5a722b78cf4deb5b550fd809eb73a34651548a0959",
+      "target": "wahoo_main.dict.yaml",
+      "removed": [
+        {
+          "line": 603928,
+          "raw": "603941\tH7N9禽流感\th7n9 qin liu gan\t200\tdoubao-simplified-20261215:23\t\tdoubao-simplified-20261215:23\t\t3000新词词表.csv\t23\th7n9 qin liu gan\t\tdoubao-simplified-20261215:23\tdoubao-simplified-20261215\t20\n"
+        },
+        {
+          "line": 603942,
+          "raw": "603955\t5G元年\t5g yuan nian\t200\tdoubao-simplified-20261215:42\t\tdoubao-simplified-20261215:42\t\t3000新词词表.csv\t42\t5g yuan nian\t\tdoubao-simplified-20261215:42\tdoubao-simplified-20261215\t34\n"
+        },
+        {
+          "line": 603974,
+          "raw": "603987\t改革开放30周年\tgai ge kai fang 30 zhou nian\t100\tdoubao-simplified-20261215:99\t\tdoubao-simplified-20261215:99\t\t3000新词词表.csv\t99\tgai ge kai fang 30 zhou nian\t\tdoubao-simplified-20261215:99\tdoubao-simplified-20261215\t66\n"
+        },
+        {
+          "line": 603975,
+          "raw": "603988\t新中国成立60周年\txin zhong guo cheng li 60 zhou nian\t100\tdoubao-simplified-20261215:103\t\tdoubao-simplified-20261215:103\t\t3000新词词表.csv\t103\txin zhong guo cheng li 60 zhou nian\t\tdoubao-simplified-20261215:103\tdoubao-simplified-20261215\t67\n"
+        },
+        {
+          "line": 603976,
+          "raw": "603989\tG20峰会\tg20 feng hui\t200\tdoubao-simplified-20261215:109\t\tdoubao-simplified-20261215:109\t\t3000新词词表.csv\t109\tg20 feng hui\t\tdoubao-simplified-20261215:109\tdoubao-simplified-20261215\t68\n"
+        },
+        {
+          "line": 603982,
+          "raw": "603995\t中国共产党建党90周年\tzhong guo gong chan dang jian dang 90 zhou nian\t100\tdoubao-simplified-20261215:122\t\tdoubao-simplified-20261215:122\t\t3000新词词表.csv\t122\tzhong guo gong chan dang jian dang 90 zhou nian\t\tdoubao-simplified-20261215:122\tdoubao-simplified-20261215\t74\n"
+        },
+        {
+          "line": 604000,
+          "raw": "604013\t2020东京奥运会\t2020 dong jing ao yun hui\t100\tdoubao-simplified-20261215:160\t\tdoubao-simplified-20261215:160\t\t3000新词词表.csv\t160\t2020 dong jing ao yun hui\t\tdoubao-simplified-20261215:160\tdoubao-simplified-20261215\t92\n"
+        },
+        {
+          "line": 604052,
+          "raw": "604065\t996\t996\t200\tdoubao-simplified-20261215:265\t\tdoubao-simplified-20261215:265\t\t3000新词词表.csv\t265\t996\t\tdoubao-simplified-20261215:265\tdoubao-simplified-20261215\t144\n"
+        },
+        {
+          "line": 604053,
+          "raw": "604066\t14亿护旗手\t14 yi hu qi shou\t200\tdoubao-simplified-20261215:266\t\tdoubao-simplified-20261215:266\t\t3000新词词表.csv\t266\t14 yi hu qi shou\t\tdoubao-simplified-20261215:266\tdoubao-simplified-20261215\t145\n"
+        },
+        {
+          "line": 604512,
+          "raw": "604525\t15分钟生活圈\t15 fen zhong sheng huo quan\t200\tdoubao-simplified-20261215:1006\t\tdoubao-simplified-20261215:1006\t\t3000新词词表.csv\t1012\t15 fen zhong sheng huo quan\t\tdoubao-simplified-20261215:1006\tdoubao-simplified-20261215\t604\n"
+        },
+        {
+          "line": 604786,
+          "raw": "604799\t0糖0卡\t0 tang 0 ka\t200\tdoubao-simplified-20261215:1420\t\tdoubao-simplified-20261215:1420\t\t3000新词词表.csv\t1427\t0 tang 0 ka\t\tdoubao-simplified-20261215:1420\tdoubao-simplified-20261215\t878\n"
+        },
+        {
+          "line": 605027,
+          "raw": "605040\tAI4S\tai4s\t200\tdoubao-simplified-20261215:1738\t\tdoubao-simplified-20261215:1738\t\t3000新词词表.csv\t1745\tai4s\t\tdoubao-simplified-20261215:1738\tdoubao-simplified-20261215\t1119\n"
+        },
+        {
+          "line": 605076,
+          "raw": "605089\t民营经济31条\tmin ying jing ji 31 tiao\t200\tdoubao-simplified-20261215:1799\t\tdoubao-simplified-20261215:1799\t\t3000新词词表.csv\t1806\tmin ying jing ji 31 tiao\t\tdoubao-simplified-20261215:1799\tdoubao-simplified-20261215\t1168\n"
+        },
+        {
+          "line": 605262,
+          "raw": "605275\tWeb3\tweb3\t200\tdoubao-simplified-20261215:2043\t\tdoubao-simplified-20261215:2043\t\t3000新词词表.csv\t2051\tweb3\t\tdoubao-simplified-20261215:2043\tdoubao-simplified-20261215\t1354\n"
+        },
+        {
+          "line": 605428,
+          "raw": "605441\tB2B\tb2b\t200\tdoubao-simplified-20261215:2329\t\tdoubao-simplified-20261215:2329\t\t3000新词词表.csv\t2339\tb2b\t\tdoubao-simplified-20261215:2329\tdoubao-simplified-20261215\t1520\n"
+        },
+        {
+          "line": 605429,
+          "raw": "605442\tB2C\tb2c\t200\tdoubao-simplified-20261215:2330\t\tdoubao-simplified-20261215:2330\t\t3000新词词表.csv\t2340\tb2c\t\tdoubao-simplified-20261215:2330\tdoubao-simplified-20261215\t1521\n"
+        },
+        {
+          "line": 605430,
+          "raw": "605443\tO2O\to2o\t200\tdoubao-simplified-20261215:2331\t\tdoubao-simplified-20261215:2331\t\t3000新词词表.csv\t2341\to2o\t\tdoubao-simplified-20261215:2331\tdoubao-simplified-20261215\t1522\n"
+        },
+        {
+          "line": 605431,
+          "raw": "605444\tC2M\tc2m\t200\tdoubao-simplified-20261215:2332\t\tdoubao-simplified-20261215:2332\t\t3000新词词表.csv\t2342\tc2m\t\tdoubao-simplified-20261215:2332\tdoubao-simplified-20261215\t1523\n"
+        },
+        {
+          "line": 605464,
+          "raw": "605477\tH5\th5\t200\tdoubao-simplified-20261215:2365\t\tdoubao-simplified-20261215:2365\t\t3000新词词表.csv\t2375\th5\t\tdoubao-simplified-20261215:2365\tdoubao-simplified-20261215\t1556\n"
+        },
+        {
+          "line": 605579,
+          "raw": "605592\t6G\t6g\t200\tdoubao-simplified-20261215:2600\t\tdoubao-simplified-20261215:2600\t\t3000新词词表.csv\t2612\t6g\t\tdoubao-simplified-20261215:2600\tdoubao-simplified-20261215\t1671\n"
+        },
+        {
+          "line": 607675,
+          "raw": "607688\tH5互动\th5 hu dong\t200\tdoubao-simplified-20261215:5294\t\tdoubao-simplified-20261215:5294\t\t行业新词3000词表.csv\t2470\th wu hu dong\t\tdoubao-simplified-20261215:5294\tdoubao-simplified-20261215\t3767\n"
+        },
+        {
+          "line": 608076,
+          "raw": "608089\tY2K\ty2k\t200\tdoubao-simplified-20261215:5802\t\tdoubao-simplified-20261215:5802\t\t行业新词3000词表.csv\t2998\ty er k\t\tdoubao-simplified-20261215:5802\tdoubao-simplified-20261215\t4168\n"
+        },
+        {
+          "line": 608377,
+          "raw": "608390\t5G\t5g\t500\tdoubao-simplified-20261215:6103\t\tdoubao-simplified-20261215:6103\t\t补充.txt\t补充.txt:5\t\t\tdoubao-simplified-20261215:6103\tdoubao-simplified-20261215\t4469\n"
+        },
+        {
+          "line": 608378,
+          "raw": "608391\t360度评估\t360 du ping gu\t200\tdoubao-simplified-20261215:6104\t\tdoubao-simplified-20261215:6104\t\t补充.txt\t补充.txt:6\t\t\tdoubao-simplified-20261215:6104\tdoubao-simplified-20261215\t4470\n"
+        },
+        {
+          "line": 608382,
+          "raw": "608395\t改革开放30周年\tgai ge kai fang san shi zhou nian\t100\tdoubao-simplified-20261215:99\t603987\tnumeric-pinyin-aliases-20261216:01\t\twahoo_main.dict.yaml\t603987\tgai ge kai fang 30 zhou nian\t\tnumeric-pinyin-aliases-20261216:01\tnumeric-pinyin-aliases-20261216\t1\n"
+        },
+        {
+          "line": 608383,
+          "raw": "608396\t新中国成立60周年\txin zhong guo cheng li liu shi zhou nian\t100\tdoubao-simplified-20261215:103\t603988\tnumeric-pinyin-aliases-20261216:02\t\twahoo_main.dict.yaml\t603988\txin zhong guo cheng li 60 zhou nian\t\tnumeric-pinyin-aliases-20261216:02\tnumeric-pinyin-aliases-20261216\t2\n"
+        },
+        {
+          "line": 608384,
+          "raw": "608397\t中国共产党建党90周年\tzhong guo gong chan dang jian dang jiu shi zhou nian\t100\tdoubao-simplified-20261215:122\t603995\tnumeric-pinyin-aliases-20261216:03\t\twahoo_main.dict.yaml\t603995\tzhong guo gong chan dang jian dang 90 zhou nian\t\tnumeric-pinyin-aliases-20261216:03\tnumeric-pinyin-aliases-20261216\t3\n"
+        },
+        {
+          "line": 608385,
+          "raw": "608398\t2020东京奥运会\ter ling er ling dong jing ao yun hui\t100\tdoubao-simplified-20261215:160\t604013\tnumeric-pinyin-aliases-20261216:04\t\twahoo_main.dict.yaml\t604013\t2020 dong jing ao yun hui\t\tnumeric-pinyin-aliases-20261216:04\tnumeric-pinyin-aliases-20261216\t4\n"
+        },
+        {
+          "line": 608386,
+          "raw": "608399\t996\tjiu jiu liu\t200\tdoubao-simplified-20261215:265\t604065\tnumeric-pinyin-aliases-20261216:05\t\twahoo_main.dict.yaml\t604065\t996\t\tnumeric-pinyin-aliases-20261216:05\tnumeric-pinyin-aliases-20261216\t5\n"
+        },
+        {
+          "line": 608387,
+          "raw": "608400\t14亿护旗手\tshi si yi hu qi shou\t200\tdoubao-simplified-20261215:266\t604066\tnumeric-pinyin-aliases-20261216:06\t\twahoo_main.dict.yaml\t604066\t14 yi hu qi shou\t\tnumeric-pinyin-aliases-20261216:06\tnumeric-pinyin-aliases-20261216\t6\n"
+        },
+        {
+          "line": 608388,
+          "raw": "608401\t15分钟生活圈\tshi wu fen zhong sheng huo quan\t200\tdoubao-simplified-20261215:1006\t604525\tnumeric-pinyin-aliases-20261216:07\t\twahoo_main.dict.yaml\t604525\t15 fen zhong sheng huo quan\t\tnumeric-pinyin-aliases-20261216:07\tnumeric-pinyin-aliases-20261216\t7\n"
+        },
+        {
+          "line": 608389,
+          "raw": "608402\t0糖0卡\tling tang ling ka\t200\tdoubao-simplified-20261215:1420\t604799\tnumeric-pinyin-aliases-20261216:08\t\twahoo_main.dict.yaml\t604799\t0 tang 0 ka\t\tnumeric-pinyin-aliases-20261216:08\tnumeric-pinyin-aliases-20261216\t8\n"
+        },
+        {
+          "line": 608390,
+          "raw": "608403\t民营经济31条\tmin ying jing ji san shi yi tiao\t200\tdoubao-simplified-20261215:1799\t605089\tnumeric-pinyin-aliases-20261216:09\t\twahoo_main.dict.yaml\t605089\tmin ying jing ji 31 tiao\t\tnumeric-pinyin-aliases-20261216:09\tnumeric-pinyin-aliases-20261216\t9\n"
+        },
+        {
+          "line": 608391,
+          "raw": "608404\t360度评估\tsan bai liu shi du ping gu\t200\tdoubao-simplified-20261215:6104\t608391\tnumeric-pinyin-aliases-20261216:10\t\twahoo_main.dict.yaml\t608391\t360 du ping gu\t\tnumeric-pinyin-aliases-20261216:10\tnumeric-pinyin-aliases-20261216\t10\n"
+        }
+      ]
+    }
+  },
+  "provenance_reindex": "保留记录顺序，output_line对应删除后的字典物理行号；output_entry连续重排；所有source及parent字段保持原值。"
+}

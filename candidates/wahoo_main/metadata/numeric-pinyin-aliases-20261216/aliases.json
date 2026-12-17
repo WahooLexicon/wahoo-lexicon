@@ -1,0 +1,427 @@
+{
+  "schema": "wahoo-exact-pinyin-aliases-v1",
+  "package": "wahoo_main",
+  "baseline": "simplified",
+  "changes": [
+    {
+      "id": "numeric-pinyin-aliases-20261216:01",
+      "operation": "add_pinyin_input_alias",
+      "authorization": "用户同意：保留原记录，为读法明确的中文数字词补充全拼输入编码；字母数字混合词暂缓。",
+      "reason": "原编码含数字，当前全拼方案无法完整输入；新增编辑整理的全拼别名，不标为上游原始读音。",
+      "baseline": "simplified",
+      "record_id": "numeric-pinyin-aliases-20261216:01",
+      "admission_package": "numeric-pinyin-aliases-20261216",
+      "admission_source_line": 1,
+      "working_input_sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
+      "expected": {
+        "text": "改革开放30周年",
+        "code": "gai ge kai fang 30 zhou nian",
+        "weight": "100",
+        "output_line": 603987
+      },
+      "parent_record_id": "doubao-simplified-20261215:99",
+      "parent_provenance": {
+        "output_line": "603987",
+        "text": "改革开放30周年",
+        "code": "gai ge kai fang 30 zhou nian",
+        "weight": "100",
+        "parent_record_id": "doubao-simplified-20261215:99",
+        "parent_reviewed_line": "",
+        "change_id": "doubao-simplified-20261215:99",
+        "source_commit": "",
+        "source_path": "3000新词词表.csv",
+        "source_line": "99",
+        "original_source_code": "gai ge kai fang 30 zhou nian",
+        "comparison_membership": "",
+        "admission_id": "doubao-simplified-20261215:99",
+        "admission_package": "doubao-simplified-20261215",
+        "admission_source_line": "66"
+      },
+      "added": {
+        "text": "改革开放30周年",
+        "code": "gai ge kai fang san shi zhou nian",
+        "weight": "100"
+      },
+      "output_line": 608395,
+      "source_lock": "metadata/numeric-pinyin-aliases-20261216/source.lock.json"
+    },
+    {
+      "id": "numeric-pinyin-aliases-20261216:02",
+      "operation": "add_pinyin_input_alias",
+      "authorization": "用户同意：保留原记录，为读法明确的中文数字词补充全拼输入编码；字母数字混合词暂缓。",
+      "reason": "原编码含数字，当前全拼方案无法完整输入；新增编辑整理的全拼别名，不标为上游原始读音。",
+      "baseline": "simplified",
+      "record_id": "numeric-pinyin-aliases-20261216:02",
+      "admission_package": "numeric-pinyin-aliases-20261216",
+      "admission_source_line": 2,
+      "working_input_sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
+      "expected": {
+        "text": "新中国成立60周年",
+        "code": "xin zhong guo cheng li 60 zhou nian",
+        "weight": "100",
+        "output_line": 603988
+      },
+      "parent_record_id": "doubao-simplified-20261215:103",
+      "parent_provenance": {
+        "output_line": "603988",
+        "text": "新中国成立60周年",
+        "code": "xin zhong guo cheng li 60 zhou nian",
+        "weight": "100",
+        "parent_record_id": "doubao-simplified-20261215:103",
+        "parent_reviewed_line": "",
+        "change_id": "doubao-simplified-20261215:103",
+        "source_commit": "",
+        "source_path": "3000新词词表.csv",
+        "source_line": "103",
+        "original_source_code": "xin zhong guo cheng li 60 zhou nian",
+        "comparison_membership": "",
+        "admission_id": "doubao-simplified-20261215:103",
+        "admission_package": "doubao-simplified-20261215",
+        "admission_source_line": "67"
+      },
+      "added": {
+        "text": "新中国成立60周年",
+        "code": "xin zhong guo cheng li liu shi zhou nian",
+        "weight": "100"
+      },
+      "output_line": 608396,
+      "source_lock": "metadata/numeric-pinyin-aliases-20261216/source.lock.json"
+    },
+    {
+      "id": "numeric-pinyin-aliases-20261216:03",
+      "operation": "add_pinyin_input_alias",
+      "authorization": "用户同意：保留原记录，为读法明确的中文数字词补充全拼输入编码；字母数字混合词暂缓。",
+      "reason": "原编码含数字，当前全拼方案无法完整输入；新增编辑整理的全拼别名，不标为上游原始读音。",
+      "baseline": "simplified",
+      "record_id": "numeric-pinyin-aliases-20261216:03",
+      "admission_package": "numeric-pinyin-aliases-20261216",
+      "admission_source_line": 3,
+      "working_input_sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
+      "expected": {
+        "text": "中国共产党建党90周年",
+        "code": "zhong guo gong chan dang jian dang 90 zhou nian",
+        "weight": "100",
+        "output_line": 603995
+      },
+      "parent_record_id": "doubao-simplified-20261215:122",
+      "parent_provenance": {
+        "output_line": "603995",
+        "text": "中国共产党建党90周年",
+        "code": "zhong guo gong chan dang jian dang 90 zhou nian",
+        "weight": "100",
+        "parent_record_id": "doubao-simplified-20261215:122",
+        "parent_reviewed_line": "",
+        "change_id": "doubao-simplified-20261215:122",
+        "source_commit": "",
+        "source_path": "3000新词词表.csv",
+        "source_line": "122",
+        "original_source_code": "zhong guo gong chan dang jian dang 90 zhou nian",
+        "comparison_membership": "",
+        "admission_id": "doubao-simplified-20261215:122",
+        "admission_package": "doubao-simplified-20261215",
+        "admission_source_line": "74"
+      },
+      "added": {
+        "text": "中国共产党建党90周年",
+        "code": "zhong guo gong chan dang jian dang jiu shi zhou nian",
+        "weight": "100"
+      },
+      "output_line": 608397,
+      "source_lock": "metadata/numeric-pinyin-aliases-20261216/source.lock.json"
+    },
+    {
+      "id": "numeric-pinyin-aliases-20261216:04",
+      "operation": "add_pinyin_input_alias",
+      "authorization": "用户同意：保留原记录，为读法明确的中文数字词补充全拼输入编码；字母数字混合词暂缓。",
+      "reason": "原编码含数字，当前全拼方案无法完整输入；新增编辑整理的全拼别名，不标为上游原始读音。",
+      "baseline": "simplified",
+      "record_id": "numeric-pinyin-aliases-20261216:04",
+      "admission_package": "numeric-pinyin-aliases-20261216",
+      "admission_source_line": 4,
+      "working_input_sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
+      "expected": {
+        "text": "2020东京奥运会",
+        "code": "2020 dong jing ao yun hui",
+        "weight": "100",
+        "output_line": 604013
+      },
+      "parent_record_id": "doubao-simplified-20261215:160",
+      "parent_provenance": {
+        "output_line": "604013",
+        "text": "2020东京奥运会",
+        "code": "2020 dong jing ao yun hui",
+        "weight": "100",
+        "parent_record_id": "doubao-simplified-20261215:160",
+        "parent_reviewed_line": "",
+        "change_id": "doubao-simplified-20261215:160",
+        "source_commit": "",
+        "source_path": "3000新词词表.csv",
+        "source_line": "160",
+        "original_source_code": "2020 dong jing ao yun hui",
+        "comparison_membership": "",
+        "admission_id": "doubao-simplified-20261215:160",
+        "admission_package": "doubao-simplified-20261215",
+        "admission_source_line": "92"
+      },
+      "added": {
+        "text": "2020东京奥运会",
+        "code": "er ling er ling dong jing ao yun hui",
+        "weight": "100"
+      },
+      "output_line": 608398,
+      "source_lock": "metadata/numeric-pinyin-aliases-20261216/source.lock.json"
+    },
+    {
+      "id": "numeric-pinyin-aliases-20261216:05",
+      "operation": "add_pinyin_input_alias",
+      "authorization": "用户同意：保留原记录，为读法明确的中文数字词补充全拼输入编码；字母数字混合词暂缓。",
+      "reason": "原编码含数字，当前全拼方案无法完整输入；新增编辑整理的全拼别名，不标为上游原始读音。",
+      "baseline": "simplified",
+      "record_id": "numeric-pinyin-aliases-20261216:05",
+      "admission_package": "numeric-pinyin-aliases-20261216",
+      "admission_source_line": 5,
+      "working_input_sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
+      "expected": {
+        "text": "996",
+        "code": "996",
+        "weight": "200",
+        "output_line": 604065
+      },
+      "parent_record_id": "doubao-simplified-20261215:265",
+      "parent_provenance": {
+        "output_line": "604065",
+        "text": "996",
+        "code": "996",
+        "weight": "200",
+        "parent_record_id": "doubao-simplified-20261215:265",
+        "parent_reviewed_line": "",
+        "change_id": "doubao-simplified-20261215:265",
+        "source_commit": "",
+        "source_path": "3000新词词表.csv",
+        "source_line": "265",
+        "original_source_code": "996",
+        "comparison_membership": "",
+        "admission_id": "doubao-simplified-20261215:265",
+        "admission_package": "doubao-simplified-20261215",
+        "admission_source_line": "144"
+      },
+      "added": {
+        "text": "996",
+        "code": "jiu jiu liu",
+        "weight": "200"
+      },
+      "output_line": 608399,
+      "source_lock": "metadata/numeric-pinyin-aliases-20261216/source.lock.json"
+    },
+    {
+      "id": "numeric-pinyin-aliases-20261216:06",
+      "operation": "add_pinyin_input_alias",
+      "authorization": "用户同意：保留原记录，为读法明确的中文数字词补充全拼输入编码；字母数字混合词暂缓。",
+      "reason": "原编码含数字，当前全拼方案无法完整输入；新增编辑整理的全拼别名，不标为上游原始读音。",
+      "baseline": "simplified",
+      "record_id": "numeric-pinyin-aliases-20261216:06",
+      "admission_package": "numeric-pinyin-aliases-20261216",
+      "admission_source_line": 6,
+      "working_input_sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
+      "expected": {
+        "text": "14亿护旗手",
+        "code": "14 yi hu qi shou",
+        "weight": "200",
+        "output_line": 604066
+      },
+      "parent_record_id": "doubao-simplified-20261215:266",
+      "parent_provenance": {
+        "output_line": "604066",
+        "text": "14亿护旗手",
+        "code": "14 yi hu qi shou",
+        "weight": "200",
+        "parent_record_id": "doubao-simplified-20261215:266",
+        "parent_reviewed_line": "",
+        "change_id": "doubao-simplified-20261215:266",
+        "source_commit": "",
+        "source_path": "3000新词词表.csv",
+        "source_line": "266",
+        "original_source_code": "14 yi hu qi shou",
+        "comparison_membership": "",
+        "admission_id": "doubao-simplified-20261215:266",
+        "admission_package": "doubao-simplified-20261215",
+        "admission_source_line": "145"
+      },
+      "added": {
+        "text": "14亿护旗手",
+        "code": "shi si yi hu qi shou",
+        "weight": "200"
+      },
+      "output_line": 608400,
+      "source_lock": "metadata/numeric-pinyin-aliases-20261216/source.lock.json"
+    },
+    {
+      "id": "numeric-pinyin-aliases-20261216:07",
+      "operation": "add_pinyin_input_alias",
+      "authorization": "用户同意：保留原记录，为读法明确的中文数字词补充全拼输入编码；字母数字混合词暂缓。",
+      "reason": "原编码含数字，当前全拼方案无法完整输入；新增编辑整理的全拼别名，不标为上游原始读音。",
+      "baseline": "simplified",
+      "record_id": "numeric-pinyin-aliases-20261216:07",
+      "admission_package": "numeric-pinyin-aliases-20261216",
+      "admission_source_line": 7,
+      "working_input_sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
+      "expected": {
+        "text": "15分钟生活圈",
+        "code": "15 fen zhong sheng huo quan",
+        "weight": "200",
+        "output_line": 604525
+      },
+      "parent_record_id": "doubao-simplified-20261215:1006",
+      "parent_provenance": {
+        "output_line": "604525",
+        "text": "15分钟生活圈",
+        "code": "15 fen zhong sheng huo quan",
+        "weight": "200",
+        "parent_record_id": "doubao-simplified-20261215:1006",
+        "parent_reviewed_line": "",
+        "change_id": "doubao-simplified-20261215:1006",
+        "source_commit": "",
+        "source_path": "3000新词词表.csv",
+        "source_line": "1012",
+        "original_source_code": "15 fen zhong sheng huo quan",
+        "comparison_membership": "",
+        "admission_id": "doubao-simplified-20261215:1006",
+        "admission_package": "doubao-simplified-20261215",
+        "admission_source_line": "604"
+      },
+      "added": {
+        "text": "15分钟生活圈",
+        "code": "shi wu fen zhong sheng huo quan",
+        "weight": "200"
+      },
+      "output_line": 608401,
+      "source_lock": "metadata/numeric-pinyin-aliases-20261216/source.lock.json"
+    },
+    {
+      "id": "numeric-pinyin-aliases-20261216:08",
+      "operation": "add_pinyin_input_alias",
+      "authorization": "用户同意：保留原记录，为读法明确的中文数字词补充全拼输入编码；字母数字混合词暂缓。",
+      "reason": "原编码含数字，当前全拼方案无法完整输入；新增编辑整理的全拼别名，不标为上游原始读音。",
+      "baseline": "simplified",
+      "record_id": "numeric-pinyin-aliases-20261216:08",
+      "admission_package": "numeric-pinyin-aliases-20261216",
+      "admission_source_line": 8,
+      "working_input_sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
+      "expected": {
+        "text": "0糖0卡",
+        "code": "0 tang 0 ka",
+        "weight": "200",
+        "output_line": 604799
+      },
+      "parent_record_id": "doubao-simplified-20261215:1420",
+      "parent_provenance": {
+        "output_line": "604799",
+        "text": "0糖0卡",
+        "code": "0 tang 0 ka",
+        "weight": "200",
+        "parent_record_id": "doubao-simplified-20261215:1420",
+        "parent_reviewed_line": "",
+        "change_id": "doubao-simplified-20261215:1420",
+        "source_commit": "",
+        "source_path": "3000新词词表.csv",
+        "source_line": "1427",
+        "original_source_code": "0 tang 0 ka",
+        "comparison_membership": "",
+        "admission_id": "doubao-simplified-20261215:1420",
+        "admission_package": "doubao-simplified-20261215",
+        "admission_source_line": "878"
+      },
+      "added": {
+        "text": "0糖0卡",
+        "code": "ling tang ling ka",
+        "weight": "200"
+      },
+      "output_line": 608402,
+      "source_lock": "metadata/numeric-pinyin-aliases-20261216/source.lock.json"
+    },
+    {
+      "id": "numeric-pinyin-aliases-20261216:09",
+      "operation": "add_pinyin_input_alias",
+      "authorization": "用户同意：保留原记录，为读法明确的中文数字词补充全拼输入编码；字母数字混合词暂缓。",
+      "reason": "原编码含数字，当前全拼方案无法完整输入；新增编辑整理的全拼别名，不标为上游原始读音。",
+      "baseline": "simplified",
+      "record_id": "numeric-pinyin-aliases-20261216:09",
+      "admission_package": "numeric-pinyin-aliases-20261216",
+      "admission_source_line": 9,
+      "working_input_sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
+      "expected": {
+        "text": "民营经济31条",
+        "code": "min ying jing ji 31 tiao",
+        "weight": "200",
+        "output_line": 605089
+      },
+      "parent_record_id": "doubao-simplified-20261215:1799",
+      "parent_provenance": {
+        "output_line": "605089",
+        "text": "民营经济31条",
+        "code": "min ying jing ji 31 tiao",
+        "weight": "200",
+        "parent_record_id": "doubao-simplified-20261215:1799",
+        "parent_reviewed_line": "",
+        "change_id": "doubao-simplified-20261215:1799",
+        "source_commit": "",
+        "source_path": "3000新词词表.csv",
+        "source_line": "1806",
+        "original_source_code": "min ying jing ji 31 tiao",
+        "comparison_membership": "",
+        "admission_id": "doubao-simplified-20261215:1799",
+        "admission_package": "doubao-simplified-20261215",
+        "admission_source_line": "1168"
+      },
+      "added": {
+        "text": "民营经济31条",
+        "code": "min ying jing ji san shi yi tiao",
+        "weight": "200"
+      },
+      "output_line": 608403,
+      "source_lock": "metadata/numeric-pinyin-aliases-20261216/source.lock.json"
+    },
+    {
+      "id": "numeric-pinyin-aliases-20261216:10",
+      "operation": "add_pinyin_input_alias",
+      "authorization": "用户同意：保留原记录，为读法明确的中文数字词补充全拼输入编码；字母数字混合词暂缓。",
+      "reason": "原编码含数字，当前全拼方案无法完整输入；新增编辑整理的全拼别名，不标为上游原始读音。",
+      "baseline": "simplified",
+      "record_id": "numeric-pinyin-aliases-20261216:10",
+      "admission_package": "numeric-pinyin-aliases-20261216",
+      "admission_source_line": 10,
+      "working_input_sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
+      "expected": {
+        "text": "360度评估",
+        "code": "360 du ping gu",
+        "weight": "200",
+        "output_line": 608391
+      },
+      "parent_record_id": "doubao-simplified-20261215:6104",
+      "parent_provenance": {
+        "output_line": "608391",
+        "text": "360度评估",
+        "code": "360 du ping gu",
+        "weight": "200",
+        "parent_record_id": "doubao-simplified-20261215:6104",
+        "parent_reviewed_line": "",
+        "change_id": "doubao-simplified-20261215:6104",
+        "source_commit": "",
+        "source_path": "补充.txt",
+        "source_line": "补充.txt:6",
+        "original_source_code": "",
+        "comparison_membership": "",
+        "admission_id": "doubao-simplified-20261215:6104",
+        "admission_package": "doubao-simplified-20261215",
+        "admission_source_line": "4470"
+      },
+      "added": {
+        "text": "360度评估",
+        "code": "san bai liu shi du ping gu",
+        "weight": "200"
+      },
+      "output_line": 608404,
+      "source_lock": "metadata/numeric-pinyin-aliases-20261216/source.lock.json"
+    }
+  ]
+}

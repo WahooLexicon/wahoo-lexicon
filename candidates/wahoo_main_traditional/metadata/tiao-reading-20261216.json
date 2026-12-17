@@ -1,0 +1,29 @@
+{
+  "schema": "wahoo-exact-reading-weight-revision-v1",
+  "id": "tiao-reading-20261216",
+  "baseline": "traditional",
+  "authorization": "用户要求按既定优化计划执行下一步；计划下一项为复核已确认有效的絛 tiao读音权重。",
+  "reason": "取消已确认有效读音的0%限制，权重留空，使用现有基础词频；不编造读音比例。",
+  "text": "絛",
+  "code": "tiao",
+  "weight_before": "0%",
+  "weight_after": "",
+  "essay_frequency": 655,
+  "essay_sha256": "30216b4672daff6ba49fe4d62b0b500f0db6ebc277d57125125de69c9ee7389f",
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "line": 20909,
+      "before": "絛\ttiao\t0%\n",
+      "after": "絛\ttiao\n",
+      "before_sha256": "b08b8bedd966bf5486f714d2814382407eac5ae191013fa8b18deb40c9b2b7b2",
+      "after_sha256": "6c2cb1fe65a3107f0cc1970070d3f7b9a6aa39b5fee492f220f3f9654a8e12b2"
+    },
+    "provenance.tsv": {
+      "line": 20874,
+      "before": "20873\t22078\t絛\t絛\ttiao\t0%\t20909\t20922\t\n",
+      "after": "20873\t22078\t絛\t絛\ttiao\t\t20909\t20922\ttiao-reading-20261216\n",
+      "before_sha256": "d9c58733939771e3799a82a69470db163ac775d0f9ba171739ed413cc936bf4d",
+      "after_sha256": "f00d1e8f84ea16b712aa4c8bceb20b3d3eac10e7f9aac7f6f247dde0f0a02ecc"
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "schema": "wahoo-exact-frequency-revision-v1",
+  "id": "frequency-calibration-20261216",
+  "baseline": "traditional",
+  "authorization": "用户要求继续执行实际输入验收与词频校准计划。",
+  "operation": "revise_exact_essay_frequencies",
+  "policy": "仅修改列出的基础词频；词形、拼音及主词库读音权重保持原值。历史初始估值与乘十记录保留。",
+  "records": [
+    {
+      "text": "三檢視",
+      "frequency_before": 1000,
+      "frequency_after": 500,
+      "preferred_candidate": "三件事",
+      "reason": "行业界面术语与普通短语同码，先保留普通短语首选",
+      "basis": "同体系候选排序验证及通用表达优先的编辑判断；当前数值仍为估值，不是语料实测频次。"
+    },
+    {
+      "text": "思維樹",
+      "frequency_before": 1000,
+      "frequency_after": 500,
+      "preferred_candidate": "四位數",
+      "reason": "技术术语与普通数词表达同码，优先普通表达",
+      "basis": "同体系候选排序验证及通用表达优先的编辑判断；当前数值仍为估值，不是语料实测频次。"
+    },
+    {
+      "text": "控件設計",
+      "frequency_before": 500,
+      "frequency_after": 200,
+      "preferred_candidate": "空間設計",
+      "reason": "较窄的界面设计术语，降低到另一设计领域用语之后，属于编辑取舍",
+      "basis": "同体系候选排序验证及通用表达优先的编辑判断；当前数值仍为估值，不是语料实测频次。"
+    },
+    {
+      "text": "去抖",
+      "frequency_before": 2000,
+      "frequency_after": 500,
+      "preferred_candidate": "祛痘",
+      "reason": "技术缩略词与日常表达同码，避免缩略词直接占首选",
+      "basis": "同体系候选排序验证及通用表达优先的编辑判断；当前数值仍为估值，不是语料实测频次。"
+    },
+    {
+      "text": "概似",
+      "frequency_before": 2000,
+      "frequency_after": 1000,
+      "preferred_candidate": "該市",
+      "reason": "统计术语与常见指代表达同码，普通表达优先",
+      "basis": "同体系候选排序验证及通用表达优先的编辑判断；当前数值仍为估值，不是语料实测频次。"
+    },
+    {
+      "text": "識讀",
+      "frequency_before": 2000,
+      "frequency_after": 1500,
+      "preferred_candidate": "適度",
+      "reason": "教育阅读术语与普通形容词同码，普通用法优先；试验1000会降至第4，改试1500以保留第2候选",
+      "basis": "同体系候选排序验证及通用表达优先的编辑判断；当前数值仍为估值，不是语料实测频次。"
+    },
+    {
+      "text": "資恐",
+      "frequency_before": 2000,
+      "frequency_after": 500,
+      "preferred_candidate": "自控",
+      "reason": "专业缩略词与通用词同码，通用词优先",
+      "basis": "同体系候选排序验证及通用表达优先的编辑判断；当前数值仍为估值，不是语料实测频次。"
+    },
+    {
+      "text": "大字級",
+      "frequency_before": 1000,
+      "frequency_after": 500,
+      "preferred_candidate": "打字機",
+      "reason": "排版术语与通用名词同码，通用名词优先",
+      "basis": "同体系候选排序验证及通用表达优先的编辑判断；当前数值仍为估值，不是语料实测频次。"
+    }
+  ],
+  "files": {
+    "wahoo_traditional_essay.txt": {
+      "before_sha256": "30216b4672daff6ba49fe4d62b0b500f0db6ebc277d57125125de69c9ee7389f",
+      "after_sha256": "347fa26b4f0a1880161dddb05e3e094d16341120f4da44e598837331cc5b8cad",
+      "edits": [
+        {
+          "text": "三檢視",
+          "line": 440981,
+          "before": "三檢視\t1000\n",
+          "after": "三檢視\t500\n"
+        },
+        {
+          "text": "思維樹",
+          "line": 443213,
+          "before": "思維樹\t1000\n",
+          "after": "思維樹\t500\n"
+        },
+        {
+          "text": "控件設計",
+          "line": 441608,
+          "before": "控件設計\t500\n",
+          "after": "控件設計\t200\n"
+        },
+        {
+          "text": "去抖",
+          "line": 444790,
+          "before": "去抖\t2000\n",
+          "after": "去抖\t500\n"
+        },
+        {
+          "text": "概似",
+          "line": 444797,
+          "before": "概似\t2000\n",
+          "after": "概似\t1000\n"
+        },
+        {
+          "text": "識讀",
+          "line": 444934,
+          "before": "識讀\t2000\n",
+          "after": "識讀\t1500\n"
+        },
+        {
+          "text": "資恐",
+          "line": 445001,
+          "before": "資恐\t2000\n",
+          "after": "資恐\t500\n"
+        },
+        {
+          "text": "大字級",
+          "line": 444855,
+          "before": "大字級\t1000\n",
+          "after": "大字級\t500\n"
+        }
+      ]
+    },
+    "essay.provenance.tsv": {
+      "before_sha256": "62754f3c48ade6adfb8cc679449c642a3027228b8c6e85453720df24341ddc55",
+      "after_sha256": "a760ff5d5f1e574a03c7fd1be89af4aeb8e54ec91f8edab5789ad06f0ede4881",
+      "edits": [
+        {
+          "text": "三檢視",
+          "line": 440982,
+          "before": "440981\tfrequency-policy-20261216:doubao-20261215:3103\t三檢視\t三檢視\t1000\n",
+          "after": "440981\tfrequency-policy-20261216:doubao-20261215:3103\t三檢視\t三檢視\t500\n"
+        },
+        {
+          "text": "思維樹",
+          "line": 443214,
+          "before": "443213\tfrequency-policy-20261216:doubao-20261215:5688\t思維樹\t思維樹\t1000\n",
+          "after": "443213\tfrequency-policy-20261216:doubao-20261215:5688\t思維樹\t思維樹\t500\n"
+        },
+        {
+          "text": "控件設計",
+          "line": 441609,
+          "before": "441608\tfrequency-policy-20261216:doubao-20261215:3851\t控件設計\t控件設計\t500\n",
+          "after": "441608\tfrequency-policy-20261216:doubao-20261215:3851\t控件設計\t控件設計\t200\n"
+        },
+        {
+          "text": "去抖",
+          "line": 444791,
+          "before": "444790\tfrequency-policy-20261216:doubao-20261215:7356\t去抖\t去抖\t2000\n",
+          "after": "444790\tfrequency-policy-20261216:doubao-20261215:7356\t去抖\t去抖\t500\n"
+        },
+        {
+          "text": "概似",
+          "line": 444798,
+          "before": "444797\tfrequency-policy-20261216:doubao-20261215:7363\t概似\t概似\t2000\n",
+          "after": "444797\tfrequency-policy-20261216:doubao-20261215:7363\t概似\t概似\t1000\n"
+        },
+        {
+          "text": "識讀",
+          "line": 444935,
+          "before": "444934\tfrequency-policy-20261216:doubao-20261215:7500\t識讀\t識讀\t2000\n",
+          "after": "444934\tfrequency-policy-20261216:doubao-20261215:7500\t識讀\t識讀\t1500\n"
+        },
+        {
+          "text": "資恐",
+          "line": 445002,
+          "before": "445001\tfrequency-policy-20261216:doubao-20261215:7567\t資恐\t資恐\t2000\n",
+          "after": "445001\tfrequency-policy-20261216:doubao-20261215:7567\t資恐\t資恐\t500\n"
+        },
+        {
+          "text": "大字級",
+          "line": 444856,
+          "before": "444855\tfrequency-policy-20261216:doubao-20261215:7421\t大字級\t大字級\t1000\n",
+          "after": "444855\tfrequency-policy-20261216:doubao-20261215:7421\t大字級\t大字級\t500\n"
+        }
+      ]
+    }
+  }
+}

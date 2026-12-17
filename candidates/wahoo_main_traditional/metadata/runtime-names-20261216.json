@@ -1,0 +1,22 @@
+{
+  "schema": "wahoo-runtime-names-v1",
+  "date": "2026-12-16",
+  "dictionary_header_change": {
+    "before": "use_preset_vocabulary: true",
+    "after": "vocabulary: wahoo_traditional_essay",
+    "before_sha256": "7b8e9825ef34d11ce6079b8a7a228b432947ec3194b7f32e0c550f0851e60172",
+    "after_sha256": "c47277a6fb0dae3ce53ca4a6c4bec4d7b2eb8645e5f1b0a04b6b64b3fd5aa634",
+    "physical_line_count_preserved": true
+  },
+  "frequency_file_rename": {
+    "before": "essay.txt",
+    "after": "wahoo_traditional_essay.txt",
+    "unchanged_content_sha256": "3b4ea5d1d48c3d7bfa7c112ae58385ae6f6d8d7a3d11bb4e46bc31474055ec35"
+  },
+  "release_schema_names": {
+    "wahoo_simplified.schema.yaml": "万豪简体",
+    "wahoo_traditional.schema.yaml": "萬豪繁體"
+  },
+  "reproduction": "将繁体字典头部的指定行精确替换，保持行数及正文不变；将配套词频文件改名，内容不变。发布构建输出固定方案名称。历史来源锁中的 essay.txt 仍指历史快照。",
+  "runtime_setting": "字典头 vocabulary: wahoo_traditional_essay 指定词频资源名，加载对应 .txt 文件。"
+}

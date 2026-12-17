@@ -1,0 +1,412 @@
+{
+  "schema": "wahoo-exact-numeric-text-exclusions-v1",
+  "baseline": "traditional",
+  "authorization": "用户要求从繁简主词库和词频表删除全部中文数字混合、字母数字混合及纯数字词，以后不再收录。",
+  "predicate": "词条文本包含Unicode十进制数字（Python str.isdecimal），包括ASCII与全角数字；不检查编码、权重或历史来源。",
+  "reason": "用户收录范围决定，不表示词语或读音错误。",
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "c47277a6fb0dae3ce53ca4a6c4bec4d7b2eb8645e5f1b0a04b6b64b3fd5aa634",
+      "after_sha256": "b08b8bedd966bf5486f714d2814382407eac5ae191013fa8b18deb40c9b2b7b2",
+      "removed": [
+        {
+          "line": 67585,
+          "raw": "108課綱\tyi ling ba ke gang\n"
+        },
+        {
+          "line": 67593,
+          "raw": "長照2.0\tzhang zhao er ling\n"
+        },
+        {
+          "line": 67594,
+          "raw": "長照3.0\tzhang zhao san ling\n"
+        },
+        {
+          "line": 67623,
+          "raw": "2050淨零\ter ling wu ling jing ling\n"
+        },
+        {
+          "line": 67999,
+          "raw": "94狂\tjiu si kuang\n"
+        },
+        {
+          "line": 68001,
+          "raw": "8+9\tba jiu\n"
+        },
+        {
+          "line": 68005,
+          "raw": "森77\tsen qi qi\n"
+        },
+        {
+          "line": 68006,
+          "raw": "8787\tba qi ba qi\n"
+        },
+        {
+          "line": 68009,
+          "raw": "484\tsi ba si\n"
+        },
+        {
+          "line": 68114,
+          "raw": "1922\tyi jiu er er\n"
+        },
+        {
+          "line": 68277,
+          "raw": "臺美21世紀貿易倡議\ttai mei er yi shi ji mao yi chang yi\n"
+        },
+        {
+          "line": 68419,
+          "raw": "2030雙語政策\ter ling san ling shuang yu zheng ce\n"
+        },
+        {
+          "line": 69218,
+          "raw": "PM2.5\tp m er wu\n"
+        },
+        {
+          "line": 69370,
+          "raw": "工業4.0\tgong ye si ling\n"
+        },
+        {
+          "line": 69629,
+          "raw": "5G專網\twu g zhuan wang\n"
+        },
+        {
+          "line": 69715,
+          "raw": "中國+1\tzhong guo yi\n"
+        },
+        {
+          "line": 69977,
+          "raw": "T1聯盟\tt yi lian meng\n"
+        },
+        {
+          "line": 69982,
+          "raw": "12強\tyi er qiang\n"
+        },
+        {
+          "line": 70133,
+          "raw": "P2P借貸\tp er p jie dai\n"
+        },
+        {
+          "line": 71130,
+          "raw": "H5互動\th wu hu dong\n"
+        },
+        {
+          "line": 71580,
+          "raw": "Web3\tw e b san\n"
+        },
+        {
+          "line": 71933,
+          "raw": "360度評估\tsan liu ling du ping gu\n"
+        },
+        {
+          "line": 74691,
+          "raw": "Y2K\ty er k\n"
+        }
+      ]
+    },
+    "wahoo_traditional_essay.txt": {
+      "before_sha256": "3b4ea5d1d48c3d7bfa7c112ae58385ae6f6d8d7a3d11bb4e46bc31474055ec35",
+      "after_sha256": "30216b4672daff6ba49fe4d62b0b500f0db6ebc277d57125125de69c9ee7389f",
+      "removed": [
+        {
+          "line": 318491,
+          "raw": "美國５１區\t0\n"
+        },
+        {
+          "line": 438962,
+          "raw": "108課綱\t200\n"
+        },
+        {
+          "line": 438970,
+          "raw": "長照2.0\t5000\n"
+        },
+        {
+          "line": 438971,
+          "raw": "長照3.0\t5000\n"
+        },
+        {
+          "line": 438998,
+          "raw": "2050淨零\t200\n"
+        },
+        {
+          "line": 439248,
+          "raw": "94狂\t500\n"
+        },
+        {
+          "line": 439249,
+          "raw": "8+9\t500\n"
+        },
+        {
+          "line": 439251,
+          "raw": "森77\t500\n"
+        },
+        {
+          "line": 439252,
+          "raw": "8787\t500\n"
+        },
+        {
+          "line": 439255,
+          "raw": "484\t500\n"
+        },
+        {
+          "line": 439339,
+          "raw": "1922\t500\n"
+        },
+        {
+          "line": 439426,
+          "raw": "臺美21世紀貿易倡議\t200\n"
+        },
+        {
+          "line": 439520,
+          "raw": "2030雙語政策\t200\n"
+        },
+        {
+          "line": 440067,
+          "raw": "PM2.5\t200\n"
+        },
+        {
+          "line": 440167,
+          "raw": "工業4.0\t500\n"
+        },
+        {
+          "line": 440358,
+          "raw": "5G專網\t500\n"
+        },
+        {
+          "line": 440422,
+          "raw": "中國+1\t500\n"
+        },
+        {
+          "line": 440571,
+          "raw": "T1聯盟\t500\n"
+        },
+        {
+          "line": 440574,
+          "raw": "12強\t500\n"
+        },
+        {
+          "line": 440656,
+          "raw": "P2P借貸\t500\n"
+        },
+        {
+          "line": 441438,
+          "raw": "H5互動\t500\n"
+        },
+        {
+          "line": 441825,
+          "raw": "Web3\t500\n"
+        },
+        {
+          "line": 442119,
+          "raw": "360度評估\t500\n"
+        },
+        {
+          "line": 444656,
+          "raw": "Y2K\t500\n"
+        }
+      ]
+    },
+    "provenance.tsv": {
+      "before_sha256": "cf8464fff38c9c7883e57731424830bd8ec6bc3b4a3b6420519679300ed49f1a",
+      "after_sha256": "d9c58733939771e3799a82a69470db163ac775d0f9ba171739ed413cc936bf4d",
+      "target": "wahoo_main_traditional.dict.yaml",
+      "removed": [
+        {
+          "line": 67550,
+          "raw": "67549\tdoubao-20261215:25\t108課綱\t108課綱\tyi ling ba ke gang\t\t67585\t\tdoubao-20261215:25;frequency-policy-20261216:doubao-20261215:25\n"
+        },
+        {
+          "line": 67558,
+          "raw": "67557\tdoubao-20261215:34\t長照2.0\t長照2.0\tzhang zhao er ling\t\t67593\t\tdoubao-20261215:34;frequency-policy-20261216:doubao-20261215:34\n"
+        },
+        {
+          "line": 67559,
+          "raw": "67558\tdoubao-20261215:35\t長照3.0\t長照3.0\tzhang zhao san ling\t\t67594\t\tdoubao-20261215:35;frequency-policy-20261216:doubao-20261215:35\n"
+        },
+        {
+          "line": 67588,
+          "raw": "67587\tdoubao-20261215:64\t2050淨零\t2050淨零\ter ling wu ling jing ling\t\t67623\t\tdoubao-20261215:64;frequency-policy-20261216:doubao-20261215:64\n"
+        },
+        {
+          "line": 67964,
+          "raw": "67963\tdoubao-20261215:445\t94狂\t94狂\tjiu si kuang\t\t67999\t\tdoubao-20261215:445;frequency-policy-20261216:doubao-20261215:445\n"
+        },
+        {
+          "line": 67966,
+          "raw": "67965\tdoubao-20261215:447\t8+9\t8+9\tba jiu\t\t68001\t\tdoubao-20261215:447;frequency-policy-20261216:doubao-20261215:447\n"
+        },
+        {
+          "line": 67970,
+          "raw": "67969\tdoubao-20261215:451\t森77\t森77\tsen qi qi\t\t68005\t\tdoubao-20261215:451;frequency-policy-20261216:doubao-20261215:451\n"
+        },
+        {
+          "line": 67971,
+          "raw": "67970\tdoubao-20261215:452\t8787\t8787\tba qi ba qi\t\t68006\t\tdoubao-20261215:452;frequency-policy-20261216:doubao-20261215:452\n"
+        },
+        {
+          "line": 67974,
+          "raw": "67973\tdoubao-20261215:455\t484\t484\tsi ba si\t\t68009\t\tdoubao-20261215:455;frequency-policy-20261216:doubao-20261215:455\n"
+        },
+        {
+          "line": 68079,
+          "raw": "68078\tdoubao-20261215:561\t1922\t1922\tyi jiu er er\t\t68114\t\tdoubao-20261215:561;frequency-policy-20261216:doubao-20261215:561\n"
+        },
+        {
+          "line": 68242,
+          "raw": "68241\tdoubao-20261215:730\t臺美21世紀貿易倡議\t臺美21世紀貿易倡議\ttai mei er yi shi ji mao yi chang yi\t\t68277\t\tdoubao-20261215:730;frequency-policy-20261216:doubao-20261215:730\n"
+        },
+        {
+          "line": 68384,
+          "raw": "68383\tdoubao-20261215:878\t2030雙語政策\t2030雙語政策\ter ling san ling shuang yu zheng ce\t\t68419\t\tdoubao-20261215:878;frequency-policy-20261216:doubao-20261215:878\n"
+        },
+        {
+          "line": 69183,
+          "raw": "69182\tdoubao-20261215:1691\tPM2.5\tPM2.5\tp m er wu\t\t69218\t\tdoubao-20261215:1691;frequency-policy-20261216:doubao-20261215:1691\n"
+        },
+        {
+          "line": 69335,
+          "raw": "69334\tdoubao-20261215:1844\t工業4.0\t工業4.0\tgong ye si ling\t\t69370\t\tdoubao-20261215:1844;frequency-policy-20261216:doubao-20261215:1844\n"
+        },
+        {
+          "line": 69594,
+          "raw": "69593\tdoubao-20261215:2104\t5G專網\t5G專網\twu g zhuan wang\t\t69629\t\tdoubao-20261215:2104;frequency-policy-20261216:doubao-20261215:2104\n"
+        },
+        {
+          "line": 69680,
+          "raw": "69679\tdoubao-20261215:2191\t中國+1\t中國+1\tzhong guo yi\t\t69715\t\tdoubao-20261215:2191;frequency-policy-20261216:doubao-20261215:2191\n"
+        },
+        {
+          "line": 69942,
+          "raw": "69941\tdoubao-20261215:2467\tT1聯盟\tT1聯盟\tt yi lian meng\t\t69977\t\tdoubao-20261215:2467;frequency-policy-20261216:doubao-20261215:2467\n"
+        },
+        {
+          "line": 69947,
+          "raw": "69946\tdoubao-20261215:2472\t12強\t12強\tyi er qiang\t\t69982\t\tdoubao-20261215:2472;frequency-policy-20261216:doubao-20261215:2472\n"
+        },
+        {
+          "line": 70098,
+          "raw": "70097\tdoubao-20261215:2628\tP2P借貸\tP2P借貸\tp er p jie dai\t\t70133\t\tdoubao-20261215:2628;frequency-policy-20261216:doubao-20261215:2628\n"
+        },
+        {
+          "line": 71095,
+          "raw": "71094\tdoubao-20261215:3631\tH5互動\tH5互動\th wu hu dong\t\t71130\t\tdoubao-20261215:3631;frequency-policy-20261216:doubao-20261215:3631\n"
+        },
+        {
+          "line": 71545,
+          "raw": "71544\tdoubao-20261215:4082\tWeb3\tWeb3\tw e b san\t\t71580\t\tdoubao-20261215:4082;frequency-policy-20261216:doubao-20261215:4082\n"
+        },
+        {
+          "line": 71898,
+          "raw": "71897\tdoubao-20261215:4435\t360度評估\t360度評估\tsan liu ling du ping gu\t\t71933\t\tdoubao-20261215:4435;frequency-policy-20261216:doubao-20261215:4435\n"
+        },
+        {
+          "line": 74656,
+          "raw": "74655\tdoubao-20261215:7198\tY2K\tY2K\ty er k\t\t74691\t\tdoubao-20261215:7198;frequency-policy-20261216:doubao-20261215:7198\n"
+        }
+      ]
+    },
+    "essay.provenance.tsv": {
+      "before_sha256": "51be742782e6d39df1987b1772aa7e868473f65cadacdb35b7350acd3c1c53d6",
+      "after_sha256": "62754f3c48ade6adfb8cc679449c642a3027228b8c6e85453720df24341ddc55",
+      "target": "wahoo_traditional_essay.txt",
+      "removed": [
+        {
+          "line": 318492,
+          "raw": "318491\t320253\t美國５１區\t美國５１區\t0\n"
+        },
+        {
+          "line": 438963,
+          "raw": "438962\tfrequency-policy-20261216:doubao-20261215:25\t108課綱\t108課綱\t200\n"
+        },
+        {
+          "line": 438971,
+          "raw": "438970\tfrequency-policy-20261216:doubao-20261215:34\t長照2.0\t長照2.0\t5000\n"
+        },
+        {
+          "line": 438972,
+          "raw": "438971\tfrequency-policy-20261216:doubao-20261215:35\t長照3.0\t長照3.0\t5000\n"
+        },
+        {
+          "line": 438999,
+          "raw": "438998\tfrequency-policy-20261216:doubao-20261215:64\t2050淨零\t2050淨零\t200\n"
+        },
+        {
+          "line": 439249,
+          "raw": "439248\tfrequency-policy-20261216:doubao-20261215:445\t94狂\t94狂\t500\n"
+        },
+        {
+          "line": 439250,
+          "raw": "439249\tfrequency-policy-20261216:doubao-20261215:447\t8+9\t8+9\t500\n"
+        },
+        {
+          "line": 439252,
+          "raw": "439251\tfrequency-policy-20261216:doubao-20261215:451\t森77\t森77\t500\n"
+        },
+        {
+          "line": 439253,
+          "raw": "439252\tfrequency-policy-20261216:doubao-20261215:452\t8787\t8787\t500\n"
+        },
+        {
+          "line": 439256,
+          "raw": "439255\tfrequency-policy-20261216:doubao-20261215:455\t484\t484\t500\n"
+        },
+        {
+          "line": 439340,
+          "raw": "439339\tfrequency-policy-20261216:doubao-20261215:561\t1922\t1922\t500\n"
+        },
+        {
+          "line": 439427,
+          "raw": "439426\tfrequency-policy-20261216:doubao-20261215:730\t臺美21世紀貿易倡議\t臺美21世紀貿易倡議\t200\n"
+        },
+        {
+          "line": 439521,
+          "raw": "439520\tfrequency-policy-20261216:doubao-20261215:878\t2030雙語政策\t2030雙語政策\t200\n"
+        },
+        {
+          "line": 440068,
+          "raw": "440067\tfrequency-policy-20261216:doubao-20261215:1691\tPM2.5\tPM2.5\t200\n"
+        },
+        {
+          "line": 440168,
+          "raw": "440167\tfrequency-policy-20261216:doubao-20261215:1844\t工業4.0\t工業4.0\t500\n"
+        },
+        {
+          "line": 440359,
+          "raw": "440358\tfrequency-policy-20261216:doubao-20261215:2104\t5G專網\t5G專網\t500\n"
+        },
+        {
+          "line": 440423,
+          "raw": "440422\tfrequency-policy-20261216:doubao-20261215:2191\t中國+1\t中國+1\t500\n"
+        },
+        {
+          "line": 440572,
+          "raw": "440571\tfrequency-policy-20261216:doubao-20261215:2467\tT1聯盟\tT1聯盟\t500\n"
+        },
+        {
+          "line": 440575,
+          "raw": "440574\tfrequency-policy-20261216:doubao-20261215:2472\t12強\t12強\t500\n"
+        },
+        {
+          "line": 440657,
+          "raw": "440656\tfrequency-policy-20261216:doubao-20261215:2628\tP2P借貸\tP2P借貸\t500\n"
+        },
+        {
+          "line": 441439,
+          "raw": "441438\tfrequency-policy-20261216:doubao-20261215:3631\tH5互動\tH5互動\t500\n"
+        },
+        {
+          "line": 441826,
+          "raw": "441825\tfrequency-policy-20261216:doubao-20261215:4082\tWeb3\tWeb3\t500\n"
+        },
+        {
+          "line": 442120,
+          "raw": "442119\tfrequency-policy-20261216:doubao-20261215:4435\t360度評估\t360度評估\t500\n"
+        },
+        {
+          "line": 444657,
+          "raw": "444656\tfrequency-policy-20261216:doubao-20261215:7198\tY2K\tY2K\t500\n"
+        }
+      ]
+    }
+  },
+  "provenance_reindex": "保留记录顺序，output_line对应删除后的字典物理行号；output_entry连续重排；所有source及parent字段保持原值。"
+}

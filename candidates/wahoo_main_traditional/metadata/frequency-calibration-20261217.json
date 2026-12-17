@@ -1,0 +1,254 @@
+{
+  "schema": "wahoo-exact-frequency-revision-v1",
+  "id": "frequency-calibration-20261217",
+  "baseline": "traditional",
+  "operation": "revise_exact_essay_frequencies",
+  "policy": "仅调整所列补充词的基础词频，不合并字形、读音或权重。历史估值与倍率见 metadata/frequency-policy-20261216/records.jsonl。",
+  "records": [
+    {
+      "text": "好衰",
+      "frequency_before": 500,
+      "frequency_after": 400,
+      "preferred_candidate": "好帥",
+      "preferred_frequency": 434,
+      "reference_text": "好帥啊",
+      "source_record_id": "frequency-policy-20261216:doubao-20261215:1301",
+      "reason": "保留感叹表达好帥的原首选，口语好衰仍可选。",
+      "basis": "繁体本库已有的构词参照及同码候选实测；编辑估值，非语料计数。"
+    },
+    {
+      "text": "鬼咁",
+      "frequency_before": 500,
+      "frequency_after": 450,
+      "preferred_candidate": "貴幹",
+      "preferred_frequency": 483,
+      "reference_text": "有何貴幹",
+      "source_record_id": "frequency-policy-20261216:doubao-20261215:1335",
+      "reason": "保留问候用语中的貴幹，鬼咁保留为另一口语用法。",
+      "basis": "繁体本库已有的构词参照及同码候选实测；编辑估值，非语料计数。"
+    },
+    {
+      "text": "唔識死",
+      "frequency_before": 200,
+      "frequency_after": 40,
+      "preferred_candidate": "五十四",
+      "preferred_frequency": 50,
+      "reference_text": "第五十四條",
+      "source_record_id": "frequency-policy-20261216:doubao-20261215:1438",
+      "reason": "汉字数词五十四与条次组合，保留数词的原首选。",
+      "basis": "繁体本库已有的构词参照及同码候选实测；编辑估值，非语料计数。"
+    },
+    {
+      "text": "溫拿",
+      "frequency_before": 500,
+      "frequency_after": 450,
+      "preferred_candidate": "穩拿",
+      "preferred_frequency": 472,
+      "reference_text": "穩拿到",
+      "source_record_id": "frequency-policy-20261216:doubao-20261215:2215",
+      "reason": "保留动词用法穩拿的原首选，專名溫拿仍可选。",
+      "basis": "繁体本库已有的构词参照及同码候选实测；编辑估值，非语料计数。"
+    },
+    {
+      "text": "詞元",
+      "frequency_before": 2000,
+      "frequency_after": 800,
+      "preferred_candidate": "次元",
+      "preferred_frequency": 819,
+      "reference_text": "二次元",
+      "source_record_id": "frequency-policy-20261216:doubao-20261215:7328",
+      "reason": "保留次元的原首选，技术词詞元继续独立收录。",
+      "basis": "繁体本库已有的构词参照及同码候选实测；编辑估值，非语料计数。"
+    },
+    {
+      "text": "優才",
+      "frequency_before": 2000,
+      "frequency_after": 1200,
+      "preferred_candidate": "有才",
+      "preferred_frequency": 1300,
+      "reference_text": "有才幹",
+      "source_record_id": "frequency-policy-20261216:doubao-20261215:7470",
+      "reason": "保留描述能力的有才，優才作为另一表达保留。",
+      "basis": "繁体本库已有的构词参照及同码候选实测；编辑估值，非语料计数。"
+    },
+    {
+      "text": "書簿",
+      "frequency_before": 2000,
+      "frequency_after": 600,
+      "preferred_candidate": "恕不",
+      "preferred_frequency": 627,
+      "reference_text": "恕不奉陪",
+      "source_record_id": "frequency-policy-20261216:doubao-20261215:7507",
+      "reason": "保留常见句首恕不，书面名词書簿保留。",
+      "basis": "繁体本库已有的构词参照及同码候选实测；编辑估值，非语料计数。"
+    },
+    {
+      "text": "訂閲制",
+      "frequency_before": 500,
+      "frequency_after": 250,
+      "preferred_candidate": "訂閱制",
+      "preferred_frequency": 286,
+      "reference_text": "訂閱",
+      "source_record_id": "frequency-policy-20261216:doubao-20261215:4286",
+      "reason": "与同一词族訂閱一致，优先已有閱字形。",
+      "basis": "繁体本库已有的构词参照及同码候选实测；编辑估值，非语料计数。"
+    },
+    {
+      "text": "訂閲",
+      "frequency_before": 5000,
+      "frequency_after": 4000,
+      "preferred_candidate": "訂閱",
+      "preferred_frequency": 4345,
+      "reference_text": "線上訂閱",
+      "source_record_id": "frequency-policy-20261216:doubao-20261215:7270",
+      "reason": "优先保留既有詞族使用的閱，保留閲字形。",
+      "basis": "繁体本库已有的构词参照及同码候选实测；编辑估值，非语料计数。"
+    },
+    {
+      "text": "説話人",
+      "frequency_before": 500,
+      "frequency_after": 180,
+      "preferred_candidate": "說話人",
+      "preferred_frequency": 194,
+      "reference_text": "說話人識別",
+      "source_record_id": "frequency-policy-20261216:doubao-20261215:7360",
+      "reason": "同一词族优先既有說字形，保留説字形。",
+      "basis": "繁体本库已有的构词参照及同码候选实测；编辑估值，非语料计数。"
+    },
+    {
+      "text": "掛鈎",
+      "frequency_before": 5000,
+      "frequency_after": 4300,
+      "preferred_candidate": "掛鉤",
+      "preferred_frequency": 4406,
+      "reference_text": "廠校掛鉤",
+      "source_record_id": "frequency-policy-20261216:doubao-20261215:7578",
+      "reason": "同一词族优先既有鉤字形，保留鈎字形。",
+      "basis": "繁体本库已有的构词参照及同码候选实测；编辑估值，非语料计数。"
+    }
+  ],
+  "files": {
+    "wahoo_traditional_essay.txt": {
+      "before_sha256": "347fa26b4f0a1880161dddb05e3e094d16341120f4da44e598837331cc5b8cad",
+      "after_sha256": "2a2ffa21f0143bad048c8abc5135e2b0a128d83b6b6da9966714287a0456d442",
+      "edits": [
+        {
+          "line": 439762,
+          "before": "好衰\t500\n",
+          "after": "好衰\t400\n"
+        },
+        {
+          "line": 439781,
+          "before": "鬼咁\t500\n",
+          "after": "鬼咁\t450\n"
+        },
+        {
+          "line": 439856,
+          "before": "唔識死\t200\n",
+          "after": "唔識死\t40\n"
+        },
+        {
+          "line": 440420,
+          "before": "溫拿\t500\n",
+          "after": "溫拿\t450\n"
+        },
+        {
+          "line": 441976,
+          "before": "訂閲制\t500\n",
+          "after": "訂閲制\t250\n"
+        },
+        {
+          "line": 444704,
+          "before": "訂閲\t5000\n",
+          "after": "訂閲\t4000\n"
+        },
+        {
+          "line": 444762,
+          "before": "詞元\t2000\n",
+          "after": "詞元\t800\n"
+        },
+        {
+          "line": 444794,
+          "before": "説話人\t500\n",
+          "after": "説話人\t180\n"
+        },
+        {
+          "line": 444904,
+          "before": "優才\t2000\n",
+          "after": "優才\t1200\n"
+        },
+        {
+          "line": 444941,
+          "before": "書簿\t2000\n",
+          "after": "書簿\t600\n"
+        },
+        {
+          "line": 445012,
+          "before": "掛鈎\t5000\n",
+          "after": "掛鈎\t4300\n"
+        }
+      ]
+    },
+    "essay.provenance.tsv": {
+      "before_sha256": "a760ff5d5f1e574a03c7fd1be89af4aeb8e54ec91f8edab5789ad06f0ede4881",
+      "after_sha256": "d31e1b6e6339f078fb990481e75bb3f830f155f1cfe47e3e2be7308c2f070e0a",
+      "edits": [
+        {
+          "line": 439763,
+          "before": "439762\tfrequency-policy-20261216:doubao-20261215:1301\t好衰\t好衰\t500\n",
+          "after": "439762\tfrequency-policy-20261216:doubao-20261215:1301\t好衰\t好衰\t400\n"
+        },
+        {
+          "line": 439782,
+          "before": "439781\tfrequency-policy-20261216:doubao-20261215:1335\t鬼咁\t鬼咁\t500\n",
+          "after": "439781\tfrequency-policy-20261216:doubao-20261215:1335\t鬼咁\t鬼咁\t450\n"
+        },
+        {
+          "line": 439857,
+          "before": "439856\tfrequency-policy-20261216:doubao-20261215:1438\t唔識死\t唔識死\t200\n",
+          "after": "439856\tfrequency-policy-20261216:doubao-20261215:1438\t唔識死\t唔識死\t40\n"
+        },
+        {
+          "line": 440421,
+          "before": "440420\tfrequency-policy-20261216:doubao-20261215:2215\t溫拿\t溫拿\t500\n",
+          "after": "440420\tfrequency-policy-20261216:doubao-20261215:2215\t溫拿\t溫拿\t450\n"
+        },
+        {
+          "line": 441977,
+          "before": "441976\tfrequency-policy-20261216:doubao-20261215:4286\t訂閲制\t訂閲制\t500\n",
+          "after": "441976\tfrequency-policy-20261216:doubao-20261215:4286\t訂閲制\t訂閲制\t250\n"
+        },
+        {
+          "line": 444705,
+          "before": "444704\tfrequency-policy-20261216:doubao-20261215:7270\t訂閲\t訂閲\t5000\n",
+          "after": "444704\tfrequency-policy-20261216:doubao-20261215:7270\t訂閲\t訂閲\t4000\n"
+        },
+        {
+          "line": 444763,
+          "before": "444762\tfrequency-policy-20261216:doubao-20261215:7328\t詞元\t詞元\t2000\n",
+          "after": "444762\tfrequency-policy-20261216:doubao-20261215:7328\t詞元\t詞元\t800\n"
+        },
+        {
+          "line": 444795,
+          "before": "444794\tfrequency-policy-20261216:doubao-20261215:7360\t説話人\t説話人\t500\n",
+          "after": "444794\tfrequency-policy-20261216:doubao-20261215:7360\t説話人\t説話人\t180\n"
+        },
+        {
+          "line": 444905,
+          "before": "444904\tfrequency-policy-20261216:doubao-20261215:7470\t優才\t優才\t2000\n",
+          "after": "444904\tfrequency-policy-20261216:doubao-20261215:7470\t優才\t優才\t1200\n"
+        },
+        {
+          "line": 444942,
+          "before": "444941\tfrequency-policy-20261216:doubao-20261215:7507\t書簿\t書簿\t2000\n",
+          "after": "444941\tfrequency-policy-20261216:doubao-20261215:7507\t書簿\t書簿\t600\n"
+        },
+        {
+          "line": 445013,
+          "before": "445012\tfrequency-policy-20261216:doubao-20261215:7578\t掛鈎\t掛鈎\t5000\n",
+          "after": "445012\tfrequency-policy-20261216:doubao-20261215:7578\t掛鈎\t掛鈎\t4300\n"
+        }
+      ]
+    }
+  }
+}

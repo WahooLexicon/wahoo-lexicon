@@ -1,0 +1,67 @@
+{
+  "schema": "wahoo-exact-reading-revision-v1",
+  "id": "likelihood-reading-20261216",
+  "baseline": "traditional",
+  "reason": "统计学似然及對數似然中的似取相似义，拼音为si；原整词误码shi被切分词继承。只更正这两条读音，基础词频及空权重字段保持原样。",
+  "evidence": [
+    {
+      "url": "https://dict.concised.moe.edu.tw/search.jsp?word=%E4%BC%BC",
+      "publisher": "中华民国教育部《国语辞典简编本》",
+      "finding": "似及相似、類似等词标音ㄙˋ；据此对统计学词义作编辑判定。",
+      "accessed": "2026-12-16"
+    },
+    {
+      "file": "metadata/doubao-20261215/provenance.jsonl",
+      "finding": "两词同源，似然从對數似然切分并继承shi ran。"
+    }
+  ],
+  "essay_sha256": "347fa26b4f0a1880161dddb05e3e094d16341120f4da44e598837331cc5b8cad",
+  "records": [
+    {
+      "text": "似然",
+      "code_before": "shi ran",
+      "code_after": "si ran",
+      "source_record": "doubao-20261215:7322"
+    },
+    {
+      "text": "對數似然",
+      "code_before": "dui shu shi ran",
+      "code_after": "dui shu si ran",
+      "source_record": "doubao-20261215:5316"
+    }
+  ],
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "6c2cb1fe65a3107f0cc1970070d3f7b9a6aa39b5fee492f220f3f9654a8e12b2",
+      "after_sha256": "43889946b739566b4b71546a10f1d75f1567b898c6500b91ee046027d8dab4a0",
+      "edits": [
+        {
+          "line": 72789,
+          "before": "對數似然\tdui shu shi ran\n",
+          "after": "對數似然\tdui shu si ran\n"
+        },
+        {
+          "line": 74792,
+          "before": "似然\tshi ran\n",
+          "after": "似然\tsi ran\n"
+        }
+      ]
+    },
+    "provenance.tsv": {
+      "before_sha256": "f00d1e8f84ea16b712aa4c8bceb20b3d3eac10e7f9aac7f6f247dde0f0a02ecc",
+      "after_sha256": "2736f231d4fd064b47ff79ea97949d5e364b1a273e8bd5838bacf26b09efd6a9",
+      "edits": [
+        {
+          "line": 72754,
+          "before": "72753\tdoubao-20261215:5316\t對數似然\t對數似然\tdui shu shi ran\t\t72789\t\tdoubao-20261215:5316;frequency-policy-20261216:doubao-20261215:5316\n",
+          "after": "72753\tdoubao-20261215:5316\t對數似然\t對數似然\tdui shu si ran\t\t72789\t\tdoubao-20261215:5316;frequency-policy-20261216:doubao-20261215:5316;likelihood-reading-20261216\n"
+        },
+        {
+          "line": 74757,
+          "before": "74756\tdoubao-20261215:7322\t似然\t似然\tshi ran\t\t74792\t\tdoubao-20261215:7322;frequency-policy-20261216:doubao-20261215:7322\n",
+          "after": "74756\tdoubao-20261215:7322\t似然\t似然\tsi ran\t\t74792\t\tdoubao-20261215:7322;frequency-policy-20261216:doubao-20261215:7322;likelihood-reading-20261216\n"
+        }
+      ]
+    }
+  }
+}

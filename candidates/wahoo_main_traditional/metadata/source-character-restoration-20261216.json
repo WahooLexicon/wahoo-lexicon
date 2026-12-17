@@ -1,0 +1,179 @@
+{
+  "schema": "wahoo-exact-source-character-restoration-v1",
+  "id": "source-character-restoration-20261216",
+  "baseline": "traditional",
+  "reason": "撤回六条罕见读音记录的有损字形转换，恢复同一朙月源记录的原字形；这些读音不应附着在轉換后的義、奮、機、勝上。保留原拼音和原权重，不转换其他记录、不转移基础词频。",
+  "evidence": [
+    {
+      "id": "luna",
+      "file": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "sha256": "a44e6061c776cdf5cd79be76613c7b3b6393c96d6897f4d03a6d247384a918b0",
+      "role": "锁定繁体基线原始记录，行号见各项"
+    },
+    {
+      "id": "variant-reference",
+      "url": "https://zh.wiktionary.org/wiki/%E4%B9%89",
+      "role": "二级异体字参考，义的词源2列为叉的异体；与朙月原记录cha互证。未声称教育部正文已成功核验。"
+    },
+    {
+      "id": "kangxi-reproduction",
+      "url": "https://www.zdic.net/hant/%E5%A5%8B",
+      "role": "《康熙字典》补遗条文转录：古朗切、剛上聲、鹽澤也；又音本。原典转录佐证ben，不作现代常用音推广。"
+    },
+    {
+      "id": "sinica",
+      "url": "https://chardb.iis.sinica.edu.tw/search.jsp?q=%E5%A5%8B",
+      "role": "中央研究院字形数据库列gang3/kang3/fen4，并区分盐泽义与奮简化字义。"
+    },
+    {
+      "id": "unihan",
+      "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+      "archive_sha256": "f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e",
+      "file": "Unihan_Readings.txt",
+      "role": "kHanyuPinyin列机jī/wèi、胜xīng/qìng/shēng/shèng；支持这三个罕见音的源字形。奋在此列kǎng/fèn，gang另据中研院，不强行统一。"
+    }
+  ],
+  "records": [
+    {
+      "text_before": "義",
+      "text_after": "义",
+      "code": "cha",
+      "weight": "99%",
+      "source_line": 6956,
+      "evidence_ids": [
+        "luna",
+        "variant-reference"
+      ]
+    },
+    {
+      "text_before": "奮",
+      "text_after": "奋",
+      "code": "ben",
+      "weight": "2.5%",
+      "source_line": 10593,
+      "evidence_ids": [
+        "luna",
+        "kangxi-reproduction"
+      ]
+    },
+    {
+      "text_before": "奮",
+      "text_after": "奋",
+      "code": "gang",
+      "weight": "97%",
+      "source_line": 10595,
+      "evidence_ids": [
+        "luna",
+        "sinica"
+      ]
+    },
+    {
+      "text_before": "機",
+      "text_after": "机",
+      "code": "wei",
+      "weight": "10%",
+      "source_line": 15181,
+      "evidence_ids": [
+        "luna",
+        "unihan"
+      ]
+    },
+    {
+      "text_before": "勝",
+      "text_after": "胜",
+      "code": "qing",
+      "weight": "",
+      "source_line": 23180,
+      "evidence_ids": [
+        "luna",
+        "unihan"
+      ]
+    },
+    {
+      "text_before": "勝",
+      "text_after": "胜",
+      "code": "xing",
+      "weight": "",
+      "source_line": 23182,
+      "evidence_ids": [
+        "luna",
+        "unihan"
+      ]
+    }
+  ],
+  "essay_sha256": "347fa26b4f0a1880161dddb05e3e094d16341120f4da44e598837331cc5b8cad",
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "43889946b739566b4b71546a10f1d75f1567b898c6500b91ee046027d8dab4a0",
+      "after_sha256": "07d1027ac28bf187c63ab6b263802aef7df5af8ffef27ba2b2732ae69185ab99",
+      "edits": [
+        {
+          "line": 6934,
+          "before": "義\tcha\t99%\n",
+          "after": "义\tcha\t99%\n"
+        },
+        {
+          "line": 10316,
+          "before": "奮\tben\t2.5%\n",
+          "after": "奋\tben\t2.5%\n"
+        },
+        {
+          "line": 10318,
+          "before": "奮\tgang\t97%\n",
+          "after": "奋\tgang\t97%\n"
+        },
+        {
+          "line": 14546,
+          "before": "機\twei\t10%\n",
+          "after": "机\twei\t10%\n"
+        },
+        {
+          "line": 21808,
+          "before": "勝\tqing\n",
+          "after": "胜\tqing\n"
+        },
+        {
+          "line": 21809,
+          "before": "勝\txing\n",
+          "after": "胜\txing\n"
+        }
+      ]
+    },
+    "provenance.tsv": {
+      "before_sha256": "2736f231d4fd064b47ff79ea97949d5e364b1a273e8bd5838bacf26b09efd6a9",
+      "after_sha256": "81dd5ba825e22c015d16cf3a60f36a9b1c126cbec987d61a3485847f2e611e1c",
+      "edits": [
+        {
+          "line": 6899,
+          "before": "6898\t6956\t义\t義\tcha\t99%\t6934\t6935\t\n",
+          "after": "6898\t6956\t义\t义\tcha\t99%\t6934\t6935\tsource-character-restoration-20261216\n"
+        },
+        {
+          "line": 10281,
+          "before": "10280\t10593\t奋\t奮\tben\t2.5%\t10316\t10320\t\n",
+          "after": "10280\t10593\t奋\t奋\tben\t2.5%\t10316\t10320\tsource-character-restoration-20261216\n"
+        },
+        {
+          "line": 10283,
+          "before": "10282\t10595\t奋\t奮\tgang\t97%\t10318\t10322\t\n",
+          "after": "10282\t10595\t奋\t奋\tgang\t97%\t10318\t10322\tsource-character-restoration-20261216\n"
+        },
+        {
+          "line": 14511,
+          "before": "14510\t15181\t机\t機\twei\t10%\t14546\t14554\t\n",
+          "after": "14510\t15181\t机\t机\twei\t10%\t14546\t14554\tsource-character-restoration-20261216\n"
+        },
+        {
+          "line": 21773,
+          "before": "21772\t23180\t胜\t勝\tqing\t\t21808\t21821\t\n",
+          "after": "21772\t23180\t胜\t胜\tqing\t\t21808\t21821\tsource-character-restoration-20261216\n"
+        },
+        {
+          "line": 21774,
+          "before": "21773\t23182\t胜\t勝\txing\t\t21809\t21822\t\n",
+          "after": "21773\t23182\t胜\t胜\txing\t\t21809\t21822\tsource-character-restoration-20261216\n"
+        }
+      ]
+    }
+  }
+}

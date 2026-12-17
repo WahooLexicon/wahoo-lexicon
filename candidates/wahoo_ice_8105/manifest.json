@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "baseline": "simplified",
   "source": "ice",
   "source_lock": "sources-8105.lock.json",
-  "source_lock_sha256": "8233d9e18fea0b5299417a507673f7126ae6802c8e58dff9e9ec2e6f954d6a91",
+  "source_lock_sha256": "11ba5bef55f5bbc03778afd2802103b5096e6ee7c967367108e18159666a2507",
   "files": {
-    "wahoo_ice_8105.dict.yaml": "8eb8b1d9511d041a74137d35c2a8a12976b7a63214589edeacb7fdcaafd6f0d6",
+    "wahoo_ice_8105.dict.yaml": "81c17377f8bd4fd9207f11cfc40ef128e86ed4d16d08552733f30e87893114fd",
     "provenance.tsv": "f6ef4f98af00483a1c44e97ae4b9ea5c0a28f0a3b84df7d0891f18fdcd040623",
     "NOTICE.md": "ae590d35a66ce93d9744b1a34fcb77d3c7499470ae4d8aa05edd27d5b52f685d",
     "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",

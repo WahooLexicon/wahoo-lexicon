@@ -1,0 +1,27 @@
+{
+  "schema": "wahoo-numeric-exclusions-source-lock-v1",
+  "baseline": "simplified",
+  "parent_files": {
+    "wahoo_main.dict.yaml": {
+      "sha256": "5c79f9c9f618dafc39eaf1b19229f7f7f63992f3c898209c89651d2bf8082418",
+      "bytes": 18357184
+    },
+    "manifest.json": {
+      "sha256": "941d6c20fef5c77c6dbd870234510ca6bd3f5fa53e989371ba913569aae4068d",
+      "bytes": 7918
+    },
+    "NOTICE.md": {
+      "sha256": "7542b59c541f9eacedf529430a0ec6a5b6e0d75ee7c31099ed821d090e0eb6ad",
+      "bytes": 5036
+    },
+    "provenance.tsv.gz": {
+      "sha256": "968188557c1adc7739ae3323cef409d13dfbd74033151ac7adfb2218d03f9713",
+      "bytes": 19680985
+    },
+    "changes.json.gz": {
+      "sha256": "71bec654b1337f8d789cd4734e0d4d402658879327debce08b3c7a39803bac5d",
+      "bytes": 12286807
+    }
+  },
+  "records_sha256": "449cac17b67062f7841507e5f20989180fe9b45171b32b9dc099029b67e4cc5d"
+}

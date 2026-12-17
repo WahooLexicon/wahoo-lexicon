@@ -32,7 +32,7 @@
 name: wahoo_main_traditional
 version: "2024.02.10"
 sort: by_weight
-use_preset_vocabulary: true
+vocabulary: wahoo_traditional_essay
 ...
 〇	ling
 ㄓ	zhi
@@ -6931,7 +6931,7 @@ use_preset_vocabulary: true
 麼	ma	0.04%
 麼	me	99.93%
 麼	yao	98.93%
-義	cha	99%
+义	cha	99%
 義	yi
 乊	yi
 之	zhi
@@ -7900,7 +7900,7 @@ use_preset_vocabulary: true
 共	gong
 兲	tian
 關	guan
-關	xiao
+关	xiao
 興	xing
 兵	bing
 其	ji	0.05%
@@ -10313,9 +10313,9 @@ use_preset_vocabulary: true
 奈	nai
 奉	feng
 奊	xie
-奮	ben	2.5%
+奋	ben	2.5%
 奮	fen
-奮	gang	97%
+奋	gang	97%
 奌	dian
 奎	kui
 奏	zou
@@ -14543,7 +14543,7 @@ use_preset_vocabulary: true
 朹	chou
 朹	qiu
 機	ji
-機	wei	10%
+机	wei	10%
 朻	jiu
 朼	bi
 朽	xiu
@@ -20906,7 +20906,7 @@ use_preset_vocabulary: true
 絚	heng
 絛	di	0%
 絛	tao
-絛	tiao	0%
+絛	tiao
 絜	jie
 絜	xie
 絝	ku
@@ -21805,8 +21805,8 @@ use_preset_vocabulary: true
 胚	pei
 胚	pi
 胛	jia
-勝	qing
-勝	xing
+胜	qing
+胜	xing
 胝	zhi
 胞	bao
 胟	mu
@@ -67582,7 +67582,6 @@ use_preset_vocabulary: true
 地方創生	di fang chuang sheng
 打詐	da zha
 學習歷程	xue xi li cheng
-108課綱	yi ling ba ke gang
 社會住宅	she hui zhu zhai
 打炒房	da chao fang
 囤房稅	dun fang shui
@@ -67590,8 +67589,6 @@ use_preset_vocabulary: true
 房貸補貼	fang dai bu tie
 跟蹤騷擾防制法	gen zong sao rao fang zhi fa
 病人自主權利法	bing ren zi zhu quan li fa
-長照2.0	zhang zhao er ling
-長照3.0	zhang zhao san ling
 國民法官	guo min fa guan
 關愛隊	guan ai dui
 地區服務及關愛隊伍	di qu fu wu ji guan ai dui wu
@@ -67620,7 +67617,6 @@ STEAM教育	s t e a m jiao yu
 觀光署	guan guang shu
 碳中和	tan zhong he
 淨零排放	jing ling pai fang
-2050淨零	er ling wu ling jing ling
 淨零轉型	jing ling zhuan xing
 環境部	huan jing bu
 垃圾徵費	la ji zheng fei
@@ -67996,17 +67992,12 @@ i原券	i yuan quan
 中二	zhong er
 中二病	zhong er bing
 已讀不回	yi du bu hui
-94狂	jiu si kuang
 傻眼	sha yan
-8+9	ba jiu
 屁孩	pi hai
 小屁孩	xiao pi hai
 早安圖	zao an tu
-森77	sen qi qi
-8787	ba qi ba qi
 圖文不符	tu wen bu fu
 母湯	mu tang
-484	si ba si
 估咩	gu mie
 限動	xian dong
 是在哈囉	shi zai ha luo
@@ -68111,7 +68102,6 @@ OIN	o i n
 長照司	zhang zhao si
 防疫旅館	fang yi lv guan
 口罩實名制	kou zhao shi ming zhi
-1922	yi jiu er er
 社交距離App	she jiao ju li a p p
 臺灣社交距離	tai wan she jiao ju li
 口罩國家隊	kou zhao guo jia dui
@@ -68274,7 +68264,6 @@ CPTPP	c p t p p
 供應鏈重組	gong ying lian zhong zu
 友岸外包	you an wai bao
 近岸外包	jin an wai bao
-臺美21世紀貿易倡議	tai mei er yi shi ji mao yi chang yi
 科技貿易	ke ji mao yi
 晶片四方聯盟	jing pian si fang lian meng
 出口管制	chu kou guan zhi
@@ -68416,7 +68405,6 @@ Podcast	p o d c a s t
 留才	liu cai
 雙語國家	shuang yu guo jia
 國家語言	guo jia yu yan
-2030雙語政策	er ling san ling shuang yu zheng ce
 跨境學童	kua jing xue tong
 文憑試	wen ping shi
 DSE	d s e
@@ -69215,7 +69203,6 @@ chill	c h i l l
 非法機上盒	fei fa ji shang he
 環保署	huan bao shu
 資源回收	zi yuan hui shou
-PM2.5	p m er wu
 膠袋徵費	jiao dai zheng fei
 溫室氣體	wen shi qi ti
 綠色採購	lv se cai gou
@@ -69367,7 +69354,6 @@ MICE	m i c e
 會展中心	hui zhan zhong xin
 自由貿易港區	zi you mao yi gang qu
 航空城	hang kong cheng
-工業4.0	gong ye si ling
 產業園區	chan ye yuan qu
 國機國造	guo ji guo zao
 國艦國造	guo jian guo zao
@@ -69626,7 +69612,6 @@ N無人士	n wu ren shi
 換臉	huan lian
 內容審核	nei rong shen he
 元宇宙	yuan yu zhou
-5G專網	wu g zhuan wang
 衛星通訊	wei xing tong xun
 NFT	n f t
 先進製程	xian jin zhi cheng
@@ -69712,7 +69697,6 @@ AI代理	a i dai li
 新創生態系	xin chuang sheng tai xi
 去中國化	qu zhong guo hua
 供應鏈移轉	gong ying lian yi zhuan
-中國+1	zhong guo yi
 韌性供應鏈	ren xing gong ying lian
 服貿	fu mao
 貨貿	huo mao
@@ -69974,12 +69958,10 @@ World Gym	w o r l d g y m
 電競選手	dian jing xuan shou
 身心障礙運動	shen xin zhang ai yun dong
 PLG	p l g
-T1聯盟	t yi lian meng
 滑步	hua bu
 帕運	pa yun
 經典賽	jing dian sai
 霹靂舞	pi li wu
-12強	yi er qiang
 醫管局	yi guan ju
 公立醫院	gong li yi yuan
 急症室	ji zheng shi
@@ -70130,7 +70112,6 @@ iBond	i b o n d
 ETF	e t f
 信用評分	xin yong ping fen
 聯徵	lian zheng
-P2P借貸	p er p jie dai
 羣募	qun mu
 天使輪	tian shi lun
 獨角獸	du jiao shou
@@ -71127,7 +71108,6 @@ KV設計	k v she ji
 酸性設計	suan xing she ji
 廣告語	guang gao yu
 標語	biao yu
-H5互動	h wu hu dong
 創意指令碼	chuang yi zhi ling ma
 創意腳本	chuang yi jiao ben
 創意概念	chuang yi gai nian
@@ -71577,7 +71557,6 @@ SCRM	s c r m
 自動駕駛	zi dong jia shi
 數字藏品	shu zi cang pin
 數碼藏品	shu ma cang pin
-Web3	w e b san
 商業航天	shang ye hang tian
 鴻蒙應用	hong meng ying yong
 智算中心	zhi suan zhong xin
@@ -71930,7 +71909,6 @@ RPC框架	r p c kuang jia
 企業百科	qi ye bai ke
 敏感檔案	min gan dang an
 訪客預約	fang ke yu yue
-360度評估	san liu ling du ping gu
 電子工資單	dian zi gong zi dan
 規則引擎	gui ze yin qing
 報表引擎	bao biao yin qing
@@ -72808,7 +72786,7 @@ AI合規審查	a i he gui shen cha
 核採樣	he cai yang
 貪心解碼	tan xin jie ma
 重複懲罰	zhong fu cheng fa
-對數似然	dui shu shi ran
+對數似然	dui shu si ran
 困惑度	kun huo du
 學習率預熱	xue xi lv yu re
 餘弦退火	yu xian tui huo
@@ -74688,7 +74666,6 @@ IDA設計獎	i d a she ji jiang
 反設計	fan she ji
 玻璃擬態	bo li ni tai
 彌散光	mi san guang
-Y2K	y er k
 復古像素	fu gu xiang su
 極簡奶油風	ji jian nai you feng
 資訊流	zi xun liu
@@ -74812,7 +74789,7 @@ Y2K	y er k
 自監督	zi jian du
 弱監督	ruo jian du
 交叉熵	jiao cha shang
-似然	shi ran
+似然	si ran
 學習率	xue xi lv
 優化器	you hua qi
 啟用	qi yong

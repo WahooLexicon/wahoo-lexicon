@@ -1,6 +1,6 @@
 {
   "package": "wahoo_main",
-  "version": "2026.12.15",
+  "version": "2026.12.16",
   "status": "simplified_release_input",
   "baseline": "simplified",
   "parent_package": "wahoo_ice_batch4",
@@ -101,8 +101,8 @@
       "bytes": 412
     },
     "NOTICE.md": {
-      "sha256": "385a995a98ee585ec8e2cb096d533937bce4b8df15db6071f61bb2b2b596fa43",
-      "bytes": 4666
+      "sha256": "4016bb828415dbc9f73a8f94a7b40a8fa11ee9ba9d839f49283a81e1fe4bcc0c",
+      "bytes": 5485
     },
     "parent-snapshot.lock.json": {
       "sha256": "7376a0465b749fba10fc5c3c4acc80402133adffafa754cda6f8986dee78ab9b",
@@ -125,8 +125,8 @@
       "bytes": 412
     },
     "wahoo_main.dict.yaml": {
-      "sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
-      "bytes": 18356664
+      "sha256": "22c24e9015439ae020669b27b4bc7557ba47410b84d986104023f7bc63b8afbf",
+      "bytes": 18355982
     },
     "metadata/batch6-admission/LICENSE": {
       "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
@@ -153,12 +153,12 @@
       "bytes": 1778
     },
     "changes.json.gz": {
-      "sha256": "bf55d35c33d0d434a5eadb24bb9ec7ebc513c3a4f6208f28f114a9ce35781f2b",
-      "bytes": 12285048
+      "sha256": "98689da110567027787dbd6d84ce2511927e60da8f9409680d8982bf533d35af",
+      "bytes": 12287056
     },
     "provenance.tsv.gz": {
-      "sha256": "a0f0bc94241bc415b8e4128ad2fcca3913dc21db5b1aba605f37371e58a58091",
-      "bytes": 19680278
+      "sha256": "3e0c5aa2513a0f4276d494d096703f85ecfbd068dd41f22f7a0c59b050897550",
+      "bytes": 19679469
     },
     "metadata/doubao-simplified-20261215/entries.tsv": {
       "sha256": "216d4ed0dd1010e474c905701325751f834b9a4658658f11eccc2266586f7983",
@@ -171,6 +171,22 @@
     "metadata/doubao-simplified-20261215/source.lock.json": {
       "sha256": "d911b9e618910b29b73120ec63982e162e2c15b7f6d16de1e63dbc64e99c8369",
       "bytes": 2497
+    },
+    "metadata/numeric-pinyin-aliases-20261216/aliases.json": {
+      "sha256": "edb40c4db1d723a6026fb0abb608edc47bc03ccebbb6c9106f01eeddcd0f0c22",
+      "bytes": 18544
+    },
+    "metadata/numeric-pinyin-aliases-20261216/source.lock.json": {
+      "sha256": "c2f6e1c74b83fe201d924e0d53400d24b8813eb7362aa27d4e5d3f49a08de97f",
+      "bytes": 709
+    },
+    "metadata/numeric-text-exclusions-20261216/records.json": {
+      "sha256": "449cac17b67062f7841507e5f20989180fe9b45171b32b9dc099029b67e4cc5d",
+      "bytes": 14991
+    },
+    "metadata/numeric-text-exclusions-20261216/source.lock.json": {
+      "sha256": "7778dec7bf2b7911f8be736f79cb6926637eb9ea8e3c5e4bcca20fbea8a2deb3",
+      "bytes": 889
     }
   },
   "admission_sources": [
@@ -180,16 +196,17 @@
     "wahoo_ice_clover_extra",
     "wahoo_ice_batch6",
     "rime_ice_original_readings",
-    "doubao-simplified-20261215"
+    "doubao-simplified-20261215",
+    "numeric-pinyin-aliases-20261216"
   ],
   "uncompressed": {
     "changes.json": {
-      "sha256": "700614629bad02eb62d41018ce7e26000be2d888b2f8414998f393f8e900f6d1",
-      "bytes": 270025276
+      "sha256": "9e33e18aeaeeb124edf75065994c2bc208b503a3dfffd17f57d1c021773f9d8d",
+      "bytes": 270043424
     },
     "provenance.tsv": {
-      "sha256": "7748c05ffb86727b3c25f7b87a17a634c93b7176a29a43fea3f0e13c59c50a38",
-      "bytes": 124871743
+      "sha256": "12793a391c82ebe5798d0f5a722b78cf4deb5b550fd809eb73a34651548a0959",
+      "bytes": 124866861
     }
   }
 }

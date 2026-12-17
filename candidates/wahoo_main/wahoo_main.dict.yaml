@@ -603938,7 +603938,6 @@ columns:
 骑马舞	qi ma wu	100
 中国式过马路	zhong guo shi guo ma lu	200
 中央八项规定	zhong yang ba xiang gui ding	200
-H7N9禽流感	h7n9 qin liu gan	200
 自贸试验区	zi mao shi yan qu	200
 单独二胎	dan du er tai	200
 十面霾伏	shi mian mai fu	100
@@ -603952,7 +603951,6 @@ H7N9禽流感	h7n9 qin liu gan	200
 大数据杀熟	da shu ju sha shu	200
 冰屏	bing ping	200
 夜经济	ye jing ji	500
-5G元年	5g yuan nian	200
 止暴制乱	zhi bao zhi luan	200
 接诉即办	jie su ji ban	200
 夸夸群	kua kua qun	200
@@ -603984,15 +603982,11 @@ CPI上涨	cpi shang zhang	200
 奥运火炬手	ao yun huo ju shou	200
 全球气候变化	quan qiu qi hou bian hua	200
 神七	shen qi	100
-改革开放30周年	gai ge kai fang 30 zhou nian	100
-新中国成立60周年	xin zhong guo cheng li 60 zhou nian	100
-G20峰会	g20 feng hui	200
 新医改方案	xin yi gai fang an	200
 广州亚运会	guang zhou ya yun hui	200
 货币战	huo bi zhan	200
 嫦娥二号	chang e er hao	100
 十二五规划	shi er wu gui hua	200
-中国共产党建党90周年	zhong guo gong chan dang jian dang 90 zhou nian	100
 十二五开局	shi er wu kai ju	200
 文化强国	wen hua qiang guo	200
 欧债危机	ou zhai wei ji	200
@@ -604010,7 +604004,6 @@ G20峰会	g20 feng hui	200
 中美经贸磋商	zhong mei jing mao cuo shang	200
 最美奋斗者	zui mei fen dou zhe	200
 我太南了	wo tai nan le	200
-2020东京奥运会	2020 dong jing ao yun hui	100
 双碳	shuang tan	500
 疫苗援助	yi miao yuan zhu	200
 生物多样性公约	sheng wu duo yang xing gong yue	200
@@ -604062,8 +604055,6 @@ C位	c wei	200
 道路千万条安全第一条	dao lu qian wan tiao an quan di yi tiao	100
 好嗨哟	hao hai yo	200
 雨女无瓜	yu nv wu gua	200
-996	996	200
-14亿护旗手	14 yi hu qi shou	200
 云监工	yun jian gong	200
 YYDS	yyds	200
 伤害性不高侮辱性极强	shang hai xing bu gao wu ru xing ji qiang	100
@@ -604522,7 +604513,6 @@ offer	offer	200
 微改造	wei gai zao	200
 口袋公园	kou dai gong yuan	200
 城市绿道	cheng shi lv dao	200
-15分钟生活圈	15 fen zhong sheng huo quan	200
 完整社区	wan zheng she qu	200
 未来社区	wei lai she qu	200
 智慧社区	zhi hui she qu	200
@@ -604796,7 +604786,6 @@ ChinaTravel	chinatravel	200
 轻食沙拉	qing shi sha la	200
 减脂餐	jian zhi can	500
 控卡	kong ka	200
-0糖0卡	0 tang 0 ka	200
 预制汤	yu zhi tang	200
 冻干食品	dong gan shi pin	200
 网红小家电	wang hong xiao jia dian	200
@@ -605037,7 +605026,6 @@ AI育种	ai yu zhong	200
 AI气象	ai qi xiang	200
 AI司南	ai si nan	200
 科学智能	ke xue zhi neng	200
-AI4S	ai4s	200
 智能算力	zhi neng suan li	200
 算力网络	suan li wang luo	200
 超算中心	chao suan zhong xin	200
@@ -605086,7 +605074,6 @@ AI4S	ai4s	200
 政策直达	zheng ce zhi da	200
 营商环境优化	ying shang huan jing you hua	200
 亲清政商关系	qin qing zheng shang guan xi	200
-民营经济31条	min ying jing ji 31 tiao	200
 留抵退税	liu di tui shui	200
 六稳六保	liu wen liu bao	200
 扩内需	kuo nei xu	200
@@ -605272,7 +605259,6 @@ CIPS	cips	200
 联盟链	lian meng lian	200
 智能合约	zhi neng he yue	200
 NFT	nft	200
-Web3	web3	200
 DAO	dao	200
 元宇宙地产	yuan yu zhou di chan	200
 虚拟资产	xu ni zi chan	200
@@ -605438,10 +605424,6 @@ BP路演	bp lu yan	200
 ToB	tob	200
 ToC	toc	200
 ToG	tog	200
-B2B	b2b	200
-B2C	b2c	200
-O2O	o2o	200
-C2M	c2m	200
 DTC	dtc	200
 GTM	gtm	200
 PMF	pmf	200
@@ -605474,7 +605456,6 @@ MCN	mcn	200
 UGC	ugc	200
 PGC	pgc	200
 PUGC	pugc	200
-H5	h5	200
 公域	gong yu	200
 流量红利	liu liang hong li	200
 红利期	hong li qi	200
@@ -605589,7 +605570,6 @@ Vlog博主	vlog bo zhu	200
 直连卫星	zhi lian wei xing	200
 低轨卫星	di gui wei xing	200
 卫星互联网	wei xing hu lian wang	200
-6G	6g	200
 全光网	quan guang wang	200
 数字工厂	shu zi gong chang	200
 黑灯工厂	hei deng gong chang	200
@@ -607685,7 +607665,6 @@ KV设计	kv she ji	200
 响应式标志	xiang ying shi biao zhi	200
 新丑风	xin chou feng	200
 酸性设计	suan xing she ji	200
-H5互动	h5 hu dong	200
 创意脚本	chuang yi jiao ben	200
 创意概念	chuang yi gai nian	200
 消费者洞察	xiao fei zhe dong cha	200
@@ -608086,7 +608065,6 @@ IDA设计奖	ida she ji jiang	200
 渐变网格	jian bian wang ge	200
 反设计	fan she ji	200
 弥散光	mi san guang	200
-Y2K	y2k	200
 复古像素	fu gu xiang su	200
 极简奶油风	ji jian nai you feng	200
 失独	shi du	500
@@ -608387,8 +608365,6 @@ Y2K	y2k	200
 跨职能	kua zhi neng	200
 订阅式	ding yue shi	200
 Pre-IPO	preipo	200
-5G	5g	500
-360度评估	360 du ping gu	200
 拼好	pin hao	100
 美拉德反应	mei la de fan ying	200
 分位数	fen wei shu	500

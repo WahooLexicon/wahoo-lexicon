@@ -11,6 +11,7 @@ import zipfile
 
 import build_reviewed_trial as trial
 import build_ice_8105 as standard_chars
+import traditional_runtime
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGES = {'traditional': ['luna'], 'simplified': ['wahoo_ice_8105', 'wahoo_main']}
@@ -50,25 +51,34 @@ def version_dictionary(text, name, version):
 
 
 def schema(baseline, version):
+    dependencies = '  dependencies: [wahoo_traditional_mixed]\n' if baseline == 'traditional' else ''
+    translators = ('script_translator, script_translator@mixed_words'
+                   if baseline == 'traditional' else 'script_translator')
+    algebra = ('  algebra:\n    - abbrev/^([a-z]).+$/$1/\n'
+               '    - abbrev/^([zcs]h).+$/$1/\n') if baseline == 'traditional' else ''
+    mixed = ("\nmixed_words:\n  dictionary: wahoo_traditional_mixed\n"
+             "  prism: wahoo_traditional_mixed\n  enable_user_dict: false\n"
+             "  enable_sentence: false\n  enable_completion: false\n"
+             "  initial_quality: 1\n") if baseline == 'traditional' else ''
     return f'''schema:
   schema_id: wahoo_{baseline}
-  name: Wahoo {'繁體' if baseline == 'traditional' else '简体'}
+  name: {'萬豪繁體' if baseline == 'traditional' else '万豪简体'}
   version: "{version}"
-engine:
+{dependencies}engine:
   processors: [speller, selector, navigator, express_editor]
   segmentors: [abc_segmentor, fallback_segmentor]
-  translators: [script_translator]
+  translators: [{translators}]
 speller:
   alphabet: abcdefghijklmnopqrstuvwxyz
   delimiter: " '"
-translator:
+{algebra}translator:
   dictionary: wahoo_{baseline}
   enable_user_dict: false
   enable_sentence: true
   enable_completion: false
 menu:
   page_size: 9
-'''
+{mixed}'''
 
 
 def zip_tree(folder, archive):
@@ -84,10 +94,29 @@ def zip_tree(folder, archive):
 
 
 SIMPLIFIED_SUPPLEMENT_METADATA = (
+    'metadata/numeric-text-exclusions-20261216/records.json',
+    'metadata/numeric-text-exclusions-20261216/source.lock.json',
     'metadata/doubao-simplified-20261215/entries.tsv',
     'metadata/doubao-simplified-20261215/provenance.jsonl',
     'metadata/doubao-simplified-20261215/source.lock.json',
+    'metadata/numeric-pinyin-aliases-20261216/aliases.json',
+    'metadata/numeric-pinyin-aliases-20261216/source.lock.json',
 )
+
+
+def check_numeric_text_policy(path, dictionary=False):
+    body = not dictionary
+    with path.open(encoding='utf-8-sig') as stream:
+        for number, line in enumerate(stream, 1):
+            if not body:
+                if line.strip() == '...':
+                    body = True
+                continue
+            if not line.strip() or line.startswith('#'):
+                continue
+            text = line.split('\t', 1)[0]
+            if any(character.isdecimal() for character in text):
+                raise ValueError(f'词条文本含禁止收录的数字：{path.name}:{number}: {text}')
 
 
 def copy_main(folder, lock):
@@ -97,6 +126,7 @@ def copy_main(folder, lock):
         raise ValueError('Invalid simplified main dictionary')
     for name, entry in manifest['artifacts'].items():
         trial.check_file(source, name, entry['sha256'])
+    check_numeric_text_policy(source/'wahoo_main.dict.yaml', dictionary=True)
     metadata = folder/'metadata/wahoo_main'
     for name in ['changes.json', 'provenance.tsv']:
         archive = source/(name+'.gz')
@@ -117,7 +147,17 @@ def copy_main(folder, lock):
 
 # Explicit asset allowlist: analysis reports are never release inputs.
 TRADITIONAL_METADATA = (
+    traditional_runtime.ROUTING_METADATA,
+    'metadata/source-character-restoration-20261217.json',
+    'metadata/source-character-restoration-20261216.json',
+    'metadata/likelihood-reading-20261216.json',
+    'metadata/frequency-calibration-20261216.json',
+    'metadata/frequency-calibration-20261217.json',
+    'metadata/tiao-reading-20261216.json',
+    'metadata/numeric-text-exclusions-20261216/records.json',
+    'metadata/numeric-text-exclusions-20261216/source.lock.json',
     'manifest.json', 'NOTICE.md', 'changes.json', 'review_changes.json',
+    'metadata/runtime-names-20261216.json',
     'provenance.tsv', 'essay.provenance.tsv',
     'metadata/parent-conversion-changes.json', 'metadata/parent-sources.lock.json',
     'metadata/reviewed-parent.lock.json', 'metadata/routed-current-records.json',
@@ -151,27 +191,40 @@ def copy_traditional(folder, lock):
         trial.check_file(source, name, digest)
     expected = set(TRADITIONAL_METADATA)-{'manifest.json'}
     expected.update(TRADITIONAL_LICENSES)
-    expected.update(['LICENSE', 'licenses/GPL-3.0.txt', 'essay.txt',
+    expected.update(['LICENSE', 'licenses/GPL-3.0.txt', 'wahoo_traditional_essay.txt',
                      'wahoo_main_traditional.dict.yaml', 'wahoo_main_traditional.schema.yaml'])
     if set(manifest['artifacts']) != expected:
         raise ValueError('Unexpected traditional snapshot files')
-    trial.check_file(source, 'essay.txt', lock['essay_sha256'])
+    trial.check_file(source, 'wahoo_traditional_essay.txt', lock['essay_sha256'])
+    check_numeric_text_policy(source/'wahoo_main_traditional.dict.yaml', dictionary=True)
+    check_numeric_text_policy(source/'wahoo_traditional_essay.txt')
     for name in TRADITIONAL_METADATA:
         copy(source/name, folder/'metadata/wahoo_main_traditional'/name)
     for name in TRADITIONAL_LICENSES:
         copy(source/name, folder/name)
     copy(source/'LICENSE', folder/'LICENSE')
-    copy(source/'essay.txt', folder/'rime/essay.txt')
+    copy(source/'wahoo_traditional_essay.txt', folder/'rime/wahoo_traditional_essay.txt')
     copy(ROOT/'sources.lock.json', folder/'metadata/sources.lock.json')
     text = (source/'wahoo_main_traditional.dict.yaml').read_text(encoding='utf-8')
+    if 'vocabulary: wahoo_traditional_essay' not in text.split('\n...\n', 1)[0].splitlines():
+        raise ValueError('Traditional dictionary must name its own frequency resource')
+    routing = trial.read_json(source/traditional_runtime.ROUTING_METADATA)
+    pinyin, mixed = traditional_runtime.split_dictionary(text, routing, lock['version'])
     write(folder/'rime/wahoo_traditional.dict.yaml',
-          version_dictionary(text, 'wahoo_traditional', lock['version']))
+          version_dictionary(pinyin, 'wahoo_traditional', lock['version']))
+    write(folder/'rime/wahoo_traditional_mixed.dict.yaml', mixed)
+    write(folder/'rime/wahoo_traditional_mixed.schema.yaml',
+          traditional_runtime.mixed_schema(lock['version']))
 
 
 def check_payloads(folder, packages, lock):
     for package in packages:
         path = folder/'rime'/(NAMES[package]+'.dict.yaml')
         body = path.read_bytes().split(b'\n...\n', 1)[1]
+        if package == 'luna':
+            routing = trial.read_json(folder/'metadata/wahoo_main_traditional'/traditional_runtime.ROUTING_METADATA)
+            mixed = (folder/'rime/wahoo_traditional_mixed.dict.yaml').read_bytes().split(b'\n...\n', 1)[1]
+            body = traditional_runtime.restore_source_body(body, mixed, routing)
         if hashlib.sha256(body).hexdigest() != lock['dictionary_payload_sha256'][package]:
             raise ValueError('Unexpected release payload: '+package)
 
@@ -227,6 +280,8 @@ def build(destination):
                   'patch:\n  schema_list:\n    - schema: wahoo_'+baseline+'\n')
             check_payloads(folder, packages, lock)
             names = [NAMES[p]+'.dict.yaml' for p in packages]
+            if baseline == 'traditional':
+                names.append('wahoo_traditional_mixed.dict.yaml')
             write_json(folder/'metadata/profile.json', {
                 'version': version, 'baseline': baseline, 'source': 'luna' if baseline == 'traditional' else 'ice',
                 'schema': 'wahoo_'+baseline, 'dictionaries': names,
@@ -238,7 +293,7 @@ def build(destination):
                            '主词库以雾凇为基线，保留既有记录，并接入独立署名的简体新词及初始权重。'
                            'v0.6.0 新增简体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。'
                            '新增词的精确来源及修改见 metadata/wahoo_main/metadata/doubao-simplified-20261215/。'
-                           '部分词条保留英文或数字编码；随包最小测试方案仅配置字母输入，含数字编码的词条需要输入方案另行支持。'
+                           '简体主词库已排除文本含阿拉伯数字的词条。'
                            '逐行来源和改动记录位于 metadata/wahoo_main/ 下的 provenance.tsv.gz 和 changes.json.gz。'
                            '该目录中的 manifest.json 描述源快照，发布包文件请按根目录 build-manifest.json 核验。\n\n'
                            '规范单字取自雾凇。呣 m 取自同版本 custom_phrase.txt，保留空权重。'
@@ -247,8 +302,11 @@ def build(destination):
                 details = ('繁体包加载已审校的朙月工作副本及其配套 essay，沿用上游 LGPL 第3版声明。'
                            '词典和 essay 已按批准方案完成 OpenCC s2t 字形整理及本体系内去重；'
                            '词典另有精确记录字形例外、读音修正和不收录决定。发布构建不再运行转换。\n\n'
+                           '英文与中英混合词由 wahoo_traditional_mixed 独立翻译器和 prism 加载，'
+                           '原编码和词频保留；请完整复制 rime/ 文件并采用随包方案，勿把两表重新合并导入。'
+                           '中文表以空行保留未分流记录的来源行号，混合词来源映射见 metadata/wahoo_main_traditional/metadata/mixed-code-routing-20261217.json。\n\n'
                            'v0.5.0 新增繁体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。\n\n'
-                           'v0.7.0 清空普通补充词的字典固定权重，基础词频改由 essay 提供；原词频值保留，缺失词补充分档初始估值，并非实测频次。实际排序仍需验证。\n\n'
+                           'v0.7.0 清空普通补充词的字典固定权重，基础词频改由 essay 提供；原词频值保留，缺失词补充分档初始估值，并非实测频次。v0.8.0 调整 19 个词的基础词频，并排除文本含阿拉伯数字的词条。\n\n'
                            '逐条来源和改动见 metadata/wahoo_main_traditional/ 的 provenance.tsv、'
                            'essay.provenance.tsv、changes.json、review_changes.json 及 metadata/ 下各补充批次。'
                            '其中 metadata/ 保存历史来源锁和转换记录，历史路径及哈希指向当时快照；'
@@ -256,7 +314,7 @@ def build(destination):
             write(folder/'README.md', f'''# Wahoo Lexicon v{version} · {label}
 
 请在独立的 Rime 用户目录中复制本包 rime/ 下的文件，重新部署并选择 wahoo_{baseline}。
-请勿覆盖日常使用的 default.custom.yaml 或 essay.txt。随包的最小测试方案关闭了用户学习和补全。
+繁体包使用独立词频文件 wahoo_traditional_essay.txt。请勿覆盖日常使用的 default.custom.yaml。随包的最小测试方案关闭了用户学习和补全。
 
 {details}
 

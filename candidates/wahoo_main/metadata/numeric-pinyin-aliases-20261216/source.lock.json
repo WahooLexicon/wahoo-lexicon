@@ -1,0 +1,12 @@
+{
+  "schema": "wahoo-pinyin-alias-source-lock-v1",
+  "baseline": "simplified",
+  "input_dictionary": "candidates/wahoo_main/wahoo_main.dict.yaml",
+  "input_dictionary_sha256": "02605aa98d41158babd64a82d766e8171b1f0edb3e3f0c3ac2ccf3f4c1317e8e",
+  "input_provenance_sha256": "a0f0bc94241bc415b8e4128ad2fcca3913dc21db5b1aba605f37371e58a58091",
+  "input_changes_sha256": "bf55d35c33d0d434a5eadb24bb9ec7ebc513c3a4f6208f28f114a9ce35781f2b",
+  "alias_metadata_sha256": "edb40c4db1d723a6026fb0abb608edc47bc03ccebbb6c9106f01eeddcd0f0c22",
+  "original_records_preserved": true,
+  "weight_policy": "逐条沿用原记录权重",
+  "code_source": "用户授权的中文数字全拼编辑整理，非上游原始读音"
+}
