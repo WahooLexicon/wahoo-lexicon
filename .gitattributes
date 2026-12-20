@@ -12,3 +12,7 @@ candidates/wahoo_main/*.gz binary
 candidates/wahoo_main_traditional/** -text whitespace=cr-at-eol
 # Empty final TSV fields are significant provenance columns.
 candidates/wahoo_main_traditional/*.tsv whitespace=-blank-at-eol
+
+# Empty dictionary weights are significant fields.
+candidates/wahoo_main/wahoo_main.dict.yaml whitespace=-blank-at-eol
+candidates/wahoo_main/metadata/frequency-migration-20261219/*.gz binary

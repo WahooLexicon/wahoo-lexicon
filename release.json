@@ -1,7 +1,7 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "channel": "release",
-  "date": "2026-12-17",
+  "date": "2026-12-20",
   "inputs": {
     "quality/wahoo-user-exclusions-v1.json": "2a07466de88dda3eccc06fc48e2212f652dbf4d9cce3ceac1cda5b616db66319",
     "sources.lock.json": "956516af376758f9982cdb36e894f9fd8bf116eea5620731e6d4ffcc82bd4795",
@@ -9,13 +9,12 @@
     "sources-8105.lock.json": "11ba5bef55f5bbc03778afd2802103b5096e6ee7c967367108e18159666a2507",
     "candidates/wahoo_ice_8105/manifest.json": "7825338a2c3132f3b4b7721e5736a152393f44fb9208c0352d0bdd7412eca7fa",
     "data/upstream/rime-ice-chars/NOTICE.md": "4724e178c674528bc3fc89a144d741911f732e5f1b21b71c1574c77b769f2c81",
-    "candidates/wahoo_main/manifest.json": "7203841f3585a2c39700c6c9a33f47838f9dbd2c9aef66f4a283c06c199b770c",
-    "candidates/wahoo_main_traditional/manifest.json": "926e0804983e97ef7d1e2f751168c390cf3efc910eff57f32aedcca81d21a4a2"
+    "candidates/wahoo_main/manifest.json": "f4b4b21f3bc9d5b36152de360d0d598e23f86d7d94a7e282f2cfd28df08ffcfe",
+    "candidates/wahoo_main_traditional/manifest.json": "f7e177513ae26170305f0be060dd793f584e7b374bcd8ddf1dc77eb0fadf0c14"
   },
   "dictionary_payload_sha256": {
-    "luna": "fd89a3ad4a3f858983c087ffbee7ae825b4db0fb72fa77f4abae84b86c95fcee",
-    "wahoo_ice_8105": "e76a95e4dabada97e8b171f6e0a9ae6ad9b0463f16e0d884d9b09506d3d11cac",
-    "wahoo_main": "bc4df45985af279c4d27d03a75df04d1c6bd8c1d91c4ee14df668653eb6286dc"
+    "luna": "fb81f20c654aac7a280432dae4362e59cd4acf7ba3e0a266d8880a19a3d274a3",
+    "wahoo_main": "dcfa2bb67182cc7aa570a0e980b028a1848ae3c4fe41fdd2040c5695321eda92"
   },
   "baseline_policy": {
     "traditional": "luna",
@@ -25,7 +24,7 @@
     "automatic_script_conversion": false,
     "cross_baseline_weight_merge": false
   },
-  "essay_sha256": "2a2ffa21f0143bad048c8abc5135e2b0a128d83b6b6da9966714287a0456d442",
+  "essay_sha256": "f8f54035bf16b66b3c06ce9692b761febdcd9dc8bc4c2fdf95ae6222084c8690",
   "traditional_preparation": {
     "source": "luna",
     "text_conversion": "OpenCC s2t",

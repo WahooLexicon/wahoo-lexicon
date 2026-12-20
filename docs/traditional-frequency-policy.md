@@ -16,3 +16,7 @@ v0.7.0 将 v0.5.0 两批普通补充词的字典固定权重清空，保留原�
 繁体正式主库与发行包统一使用 `wahoo_traditional_essay.txt`；繁体字典头显式配置 `vocabulary: wahoo_traditional_essay`。简体发行方案 `wahoo_simplified.schema.yaml` 的 `schema/name` 固定为“万豪简体”，繁体发行方案 `wahoo_traditional.schema.yaml` 的 `schema/name` 固定为“萬豪繁體”。方案标识保持不变。历史上游原件、来源锁及旧版本中的 `essay.txt` 保持原样。
 
 后续校准需同时核对同一输入下的新词和原候选，保留逐条修订前后值、原始来源及历史倍率。编辑估值只表示排序选择。繁体主库的两次修订分别见 `metadata/frequency-calibration-20261216.json` 和 `metadata/frequency-calibration-20261217.json`。
+
+2026年12月20日按用户明确授权，将繁体主库“繰 zao”的固定权重 `0` 改为 `0%`，其余读音及基础词频不变。当前繁体主库不再含固定数值权重；上游原记录与历史修订保持原样。精确记录见 `candidates/wahoo_main_traditional/metadata/zero-weight-percentage-20261220.json`。
+
+2026年12月20日按用户明确要求，将简体原279条豆包英文／混合词经OpenCC s2t转换后补入繁体主库，已有136词保留词形与编码，新增143词按繁体约定使用逐字母英文编码。279词基础词频采用当前简体对应值，只写 `wahoo_traditional_essay.txt`；已有136词的值本来相同。此为精确批次授权，不作为其他跨体系转换或调频的默认规则。精确记录见 `candidates/wahoo_main_traditional/metadata/mixed-admission-from-simplified-20261220/`；当前分流清单为 `metadata/mixed-code-routing-20261220.json`，旧清单保留。

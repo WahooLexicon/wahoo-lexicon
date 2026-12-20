@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "id": "character-integration-20261219",
+  "baseline": "simplified",
+  "authorization": "用户要求把8677条读音记录并入简体主库，对应词频按同字最大原权重和特定读音百分比规则加入wahoo_simplified_essay.txt。",
+  "frequency_source": "保留雾凇原字音权重及原有简体主库权重的来源属性；不采用简体化Rime essay数值。",
+  "percentage_policy": "原数值/同字最大原数值*100，保留18位小数；等于基值留空，零值保留0%，不是概率分布。",
+  "duplicate_policy": "同字同音只保留一次，取较大原权重；原有主库来源和单字来源均保留在逐条合并记录中。",
+  "unassigned": [
+    {
+      "text": "呣",
+      "code": "m",
+      "reason": "原来源权重为空，保留未赋值"
+    }
+  ],
+  "source_files": {
+    "wahoo_ice_8105.dict.yaml": "81c17377f8bd4fd9207f11cfc40ef128e86ed4d16d08552733f30e87893114fd",
+    "provenance.tsv": "f6ef4f98af00483a1c44e97ae4b9ea5c0a28f0a3b84df7d0891f18fdcd040623",
+    "manifest.json": "7825338a2c3132f3b4b7721e5736a152393f44fb9208c0352d0bdd7412eca7fa"
+  },
+  "source_lock": "../../sources-8105.lock.json",
+  "source_lock_sha256": "11ba5bef55f5bbc03778afd2802103b5096e6ee7c967367108e18159666a2507",
+  "records": "records.jsonl.gz",
+  "records_sha256": "1542bdae19c8ab5ec57687e19e3dea9c87bced1c8aab6a74a357220d89ff903d",
+  "changes_suffix": ",\n  \"character_integrations\": [\n  {\n    \"id\": \"character-integration-20261219\",\n    \"operation\": \"merge_standard_characters_into_simplified_main\",\n    \"records\": \"metadata/character-integration-20261219/records.jsonl.gz\",\n    \"source_lock\": \"metadata/character-integration-20261219/source.lock.json\",\n    \"rule\": \"同字同音去重；基础词频取本体系同字原数值最大值，低于基值的原读音按比例保留，原零值写0%，原空值呣m不新增词频。\"\n  }\n]\n}\n",
+  "files": {
+    "wahoo_main.dict.yaml": {
+      "before_sha256": "17175b7a5337b80ea8df13a9867ea3145e3e639aefa41db03a8778c18815e8d8",
+      "after_sha256": "ecbfd0c12bb7df0c811edec77fdc2ef7ec6ec14196fdcc59c27b47194dfd6fc5",
+      "hash_scope": "file",
+      "before_lines": 608371,
+      "after_lines": 617044,
+      "edits": []
+    },
+    "wahoo_simplified_essay.txt": {
+      "before_sha256": "041a2c438550d4bfd805aabefaab7321a1cd56a00ccb32c11ea20be2d5cba74c",
+      "after_sha256": "830b54a091c2a0bc73ae44feb520d06721996975c76e34dcb96d3410138df6e9",
+      "hash_scope": "file",
+      "before_lines": 606738,
+      "after_lines": 614838,
+      "edits": [
+        {
+          "line": 602413,
+          "before": "怼\t200\n",
+          "after": "怼\t765\n"
+        },
+        {
+          "line": 602541,
+          "before": "晒\t200\n",
+          "after": "晒\t3043700\n"
+        },
+        {
+          "line": 603855,
+          "before": "造\t200\n",
+          "after": "造\t518334\n"
+        },
+        {
+          "line": 603902,
+          "before": "宏\t200\n",
+          "after": "宏\t84747\n"
+        }
+      ]
+    },
+    "provenance.tsv.gz": {
+      "before_sha256": "f1ee895c8c568b72318b895e1744f988aa15e5fca9101eda180eb0a6fb62e95d",
+      "after_sha256": "cec151ee709abfd3e78d798dd7e907f1aa75587f84ef18cbca44d5b99a7dcdce",
+      "hash_scope": "decompressed",
+      "before_lines": 608357,
+      "after_lines": 617030,
+      "edits": [
+        {
+          "line": 604032,
+          "before": "604046\t怼\tdui\t\tdoubao-simplified-20261215:241\t\tdoubao-simplified-20261215:241;frequency-migration-20261219\t\t3000新词词表.csv\t241\tdui\t\tdoubao-simplified-20261215:241\tdoubao-simplified-20261215\t131\n",
+          "after": "604046\t怼\tdui\t\tdoubao-simplified-20261215:241\t\tdoubao-simplified-20261215:241;frequency-migration-20261219;character-integration-20261219\t\t3000新词词表.csv\t241\tdui\t\tdoubao-simplified-20261215:241\tdoubao-simplified-20261215\t131\n"
+        },
+        {
+          "line": 604160,
+          "before": "604174\t晒\tshai\t\tdoubao-simplified-20261215:422\t\tdoubao-simplified-20261215:422;frequency-migration-20261219\t\t3000新词词表.csv\t424\tshai\t\tdoubao-simplified-20261215:422\tdoubao-simplified-20261215\t261\n",
+          "after": "604174\t晒\tshai\t\tdoubao-simplified-20261215:422\t\tdoubao-simplified-20261215:422;frequency-migration-20261219;character-integration-20261219\t\t3000新词词表.csv\t424\tshai\t\tdoubao-simplified-20261215:422\tdoubao-simplified-20261215\t261\n"
+        },
+        {
+          "line": 605474,
+          "before": "605488\t造\tzao\t\tdoubao-simplified-20261215:2420\t\tdoubao-simplified-20261215:2420;frequency-migration-20261219\t\t3000新词词表.csv\t2430\tzao\t\tdoubao-simplified-20261215:2420\tdoubao-simplified-20261215\t1585\n",
+          "after": "605488\t造\tzao\t\tdoubao-simplified-20261215:2420\t\tdoubao-simplified-20261215:2420;frequency-migration-20261219;character-integration-20261219\t\t3000新词词表.csv\t2430\tzao\t\tdoubao-simplified-20261215:2420\tdoubao-simplified-20261215\t1585\n"
+        },
+        {
+          "line": 605521,
+          "before": "605535\t宏\thong\t\tdoubao-simplified-20261215:2526\t\tdoubao-simplified-20261215:2526;frequency-migration-20261219\t\t3000新词词表.csv\t2536\thong\t\tdoubao-simplified-20261215:2526\tdoubao-simplified-20261215\t1632\n",
+          "after": "605535\t宏\thong\t\tdoubao-simplified-20261215:2526\t\tdoubao-simplified-20261215:2526;frequency-migration-20261219;character-integration-20261219\t\t3000新词词表.csv\t2536\thong\t\tdoubao-simplified-20261215:2526\tdoubao-simplified-20261215\t1632\n"
+        }
+      ]
+    },
+    "changes.json.gz": {
+      "before_sha256": "c58708963b753c989dfcc7cc5b3e9b97da40291fc6a2174dd5fc527a03ebf075",
+      "after_sha256": "7977432826f7ff831623bdd884691e9bde6c828f9c3fc7e5ba607d0a3204e8c8",
+      "hash_scope": "decompressed"
+    }
+  }
+}

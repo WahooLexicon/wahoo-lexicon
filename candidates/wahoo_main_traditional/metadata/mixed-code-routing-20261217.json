@@ -4,10 +4,10 @@
   "baseline": "traditional",
   "reason": "把英文与中英混合词从中文拼音音节表分离，由独立拼音翻译器及独立 prism 加载；完整源记录、原编码及基础词频保留。",
   "source_dictionary": "wahoo_main_traditional.dict.yaml",
-  "source_dictionary_sha256": "29cf32c17a7bafe742aa95eac8f3cb230b2e706581f833f872c4083089642d41",
+  "source_dictionary_sha256": "d5d24efa7e07fa0e6a7ce862b15d147dfba9b3f8ef73dc8c340708d644ea851c",
   "essay_sha256": "347fa26b4f0a1880161dddb05e3e094d16341120f4da44e598837331cc5b8cad",
   "runtime_payload_sha256": {
-    "wahoo_traditional": "84857195c5b3b4c5b00191db86583feafd9f21e8857359375a29a0c0862daeeb",
+    "wahoo_traditional": "dfcaf33e240d6705d450e0e3c6747cc452087132fe094a885f12998b07494e9a",
     "wahoo_traditional_mixed": "70d00cbe713590d7721c210530a16149ff5fb2d59ab0589e7df8d773accf7577"
   },
   "records": [

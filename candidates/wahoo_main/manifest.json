@@ -1,12 +1,13 @@
 {
   "package": "wahoo_main",
-  "version": "2026.12.16",
-  "status": "simplified_release_input",
+  "version": "2026.12.20",
+  "status": "working_copy_unreleased",
   "baseline": "simplified",
   "parent_package": "wahoo_ice_batch4",
   "dictionary_data_sources": [
     "iDvel/rime-ice",
-    "doubao-simplified-20261215"
+    "doubao-simplified-20261215",
+    "doubao-20261215:explicit-t2s-mixed-admission"
   ],
   "comparison_only_sources": [
     "rime/rime-luna-pinyin",
@@ -101,8 +102,8 @@
       "bytes": 412
     },
     "NOTICE.md": {
-      "sha256": "4016bb828415dbc9f73a8f94a7b40a8fa11ee9ba9d839f49283a81e1fe4bcc0c",
-      "bytes": 5485
+      "sha256": "a1da481d189a9aa771dc8eac562aac658a5a7c90539ae9be98c1beffd5fe4c28",
+      "bytes": 7782
     },
     "parent-snapshot.lock.json": {
       "sha256": "7376a0465b749fba10fc5c3c4acc80402133adffafa754cda6f8986dee78ab9b",
@@ -125,8 +126,8 @@
       "bytes": 412
     },
     "wahoo_main.dict.yaml": {
-      "sha256": "22c24e9015439ae020669b27b4bc7557ba47410b84d986104023f7bc63b8afbf",
-      "bytes": 18355982
+      "sha256": "cb9e6ccd0215c80ac4b2393ac8af23945e1d59c948b0318560d6aeb816f27e10",
+      "bytes": 15852795
     },
     "metadata/batch6-admission/LICENSE": {
       "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
@@ -153,12 +154,12 @@
       "bytes": 1778
     },
     "changes.json.gz": {
-      "sha256": "98689da110567027787dbd6d84ce2511927e60da8f9409680d8982bf533d35af",
-      "bytes": 12287056
+      "sha256": "de8eb96753f841d504d5a03f101e5339711314cc37da342d4ffe2f78578f767f",
+      "bytes": 12287497
     },
     "provenance.tsv.gz": {
-      "sha256": "3e0c5aa2513a0f4276d494d096703f85ecfbd068dd41f22f7a0c59b050897550",
-      "bytes": 19679469
+      "sha256": "22181160100c7b18741b4af08a6121ad9123bf4a46c33d6f4ec099c6da53caf0",
+      "bytes": 18391196
     },
     "metadata/doubao-simplified-20261215/entries.tsv": {
       "sha256": "216d4ed0dd1010e474c905701325751f834b9a4658658f11eccc2266586f7983",
@@ -187,6 +188,46 @@
     "metadata/numeric-text-exclusions-20261216/source.lock.json": {
       "sha256": "7778dec7bf2b7911f8be736f79cb6926637eb9ea8e3c5e4bcca20fbea8a2deb3",
       "bytes": 889
+    },
+    "wahoo_simplified_essay.txt": {
+      "sha256": "7676665f45cfbf506da786a6b28182c9c720d501a18fe3f7271b2e1f7b6f97f8",
+      "bytes": 9684163
+    },
+    "metadata/frequency-migration-20261219/records.tsv.gz": {
+      "sha256": "cdd22074a4ce65553428cbf20e1e459536cc6a73ada5e5616d43d00ed0af6c7e",
+      "bytes": 12019673
+    },
+    "metadata/frequency-migration-20261219/source.lock.json": {
+      "sha256": "1ccf866668688ec960ec8c1ca73610056e4b5a65685c39c2c143063f3cb08530",
+      "bytes": 2692
+    },
+    "metadata/character-integration-20261219/records.jsonl.gz": {
+      "sha256": "1542bdae19c8ab5ec57687e19e3dea9c87bced1c8aab6a74a357220d89ff903d",
+      "bytes": 296267
+    },
+    "metadata/character-integration-20261219/source.lock.json": {
+      "sha256": "db96c0aa2ec44a8b29e6f2e3bda14050983cdab23d674f5d37e5e130ca0ff261",
+      "bytes": 5903
+    },
+    "metadata/empty-weight-format-20261220.json": {
+      "sha256": "750a9169a04d6ff8ce4e80f50016dd348a64b51688eb9d658301b0eeed7dbd20",
+      "bytes": 26759
+    },
+    "metadata/header-defaults-20261220.json": {
+      "sha256": "0ee683ac4c5431a754fa0a65c3a2e05c7bc1f69c457b086bad3868a92cc9974b",
+      "bytes": 1267
+    },
+    "metadata/mixed-admission-20261220/records.json": {
+      "sha256": "5b06e6816865e98f908a78c1d2badd150aeec774db7a3e80eb78deaa00d891bf",
+      "bytes": 586635
+    },
+    "metadata/mixed-admission-20261220/source.lock.json": {
+      "sha256": "d85e70e22e46729f2a8a1828cda3500240a2521393d80a1c94411d321381e064",
+      "bytes": 15602
+    },
+    "metadata/mixed-code-routing-20261220.json": {
+      "sha256": "dee17c1d9f40634684fe9c39423e9278bdf6de23232adc49aaa50d964ae7341d",
+      "bytes": 359390
     }
   },
   "admission_sources": [
@@ -197,16 +238,22 @@
     "wahoo_ice_batch6",
     "rime_ice_original_readings",
     "doubao-simplified-20261215",
-    "numeric-pinyin-aliases-20261216"
+    "numeric-pinyin-aliases-20261216",
+    "wahoo_ice_8105",
+    "mixed-admission-20261220"
   ],
   "uncompressed": {
     "changes.json": {
-      "sha256": "9e33e18aeaeeb124edf75065994c2bc208b503a3dfffd17f57d1c021773f9d8d",
-      "bytes": 270043424
+      "sha256": "7977432826f7ff831623bdd884691e9bde6c828f9c3fc7e5ba607d0a3204e8c8",
+      "bytes": 270044429
     },
     "provenance.tsv": {
-      "sha256": "12793a391c82ebe5798d0f5a722b78cf4deb5b550fd809eb73a34651548a0959",
-      "bytes": 124866861
+      "sha256": "8cb6afb3d8228db91c6551d5c6c91820443f6cd18a012936756c6485945bcf8f",
+      "bytes": 141680582
     }
-  }
+  },
+  "essay": "wahoo_simplified_essay.txt",
+  "frequency_policy": "metadata/frequency-migration-20261219/source.lock.json",
+  "character_integration": "metadata/character-integration-20261219/source.lock.json",
+  "mixed_admission": "metadata/mixed-admission-20261220/source.lock.json"
 }

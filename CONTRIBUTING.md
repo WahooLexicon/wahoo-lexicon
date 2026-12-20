@@ -37,4 +37,8 @@
 
 ## 英文与中英混合词
 
-繁体相关词条保留原编码、词频与精确来源，运行时使用独立翻译器及 prism。修改词条时同步分流元数据并验证完整输入、简拼与补全；请参阅[繁体混合词加载说明](docs/traditional-mixed-loading.md)。候选命中还须区分完整提交与仅匹配输入前段。
+简体、繁体相关词条分别保留原编码、词频与精确来源，运行时使用独立翻译器及 prism。修改词条时同步分流元数据并验证完整输入、简拼与补全；请参阅[简体混合词加载说明](docs/simplified-mixed-loading.md)及[繁体混合词加载说明](docs/traditional-mixed-loading.md)。候选命中还须区分完整提交与仅匹配输入前段。
+
+## 简体词频与读音权重
+
+普通词条的基础值维护于 wahoo_simplified_essay.txt，主词库只在必要时填写特定读音的百分比调整，其余字段留空。修改须同步来源与构建清单，具体规则见[简体词库词频规范](docs/simplified-frequency-policy.md)。

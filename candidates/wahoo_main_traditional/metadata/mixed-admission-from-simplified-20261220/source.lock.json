@@ -1,0 +1,111 @@
+{
+  "id": "mixed-admission-from-simplified-20261220",
+  "date": "2026-12-20",
+  "baseline": "traditional",
+  "authorization": "用户要求将简体原279条英文／混合词转为繁体加入繁体主词库并修改独立词频表；按此前确定的对应基础词频复制方式执行。仅本批精确记录获准，不扩大自动跨体系转换范围。",
+  "selection": "仅取简体补入繁体126词之前的279条，排除刚由繁体转简体的新增记录；基础词频使用本次开始时的当前简体值。",
+  "selected_parent_dictionary_sha256": "3eecf869765b402d9848ce689c23823fec28a0c8cd37e92bc1b28066ec909e25",
+  "source_files": {
+    "wahoo_main.dict.yaml": "cb9e6ccd0215c80ac4b2393ac8af23945e1d59c948b0318560d6aeb816f27e10",
+    "wahoo_simplified_essay.txt": "7676665f45cfbf506da786a6b28182c9c720d501a18fe3f7271b2e1f7b6f97f8",
+    "provenance.tsv.gz": "22181160100c7b18741b4af08a6121ad9123bf4a46c33d6f4ec099c6da53caf0",
+    "metadata/doubao-simplified-20261215/provenance.jsonl": "ce35c99d67ea91641637a351cf4d4929ddfa7a1ea58342d6933bc6927da677a6",
+    "metadata/doubao-simplified-20261215/source.lock.json": "d911b9e618910b29b73120ec63982e162e2c15b7f6d16de1e63dbc64e99c8369",
+    "metadata/mixed-admission-20261220/records.json": "5b06e6816865e98f908a78c1d2badd150aeec774db7a3e80eb78deaa00d891bf",
+    "metadata/mixed-admission-20261220/source.lock.json": "d85e70e22e46729f2a8a1828cda3500240a2521393d80a1c94411d321381e064"
+  },
+  "source_admission_lock": {
+    "schema": "wahoo-simplified-admission-v1",
+    "id": "doubao-simplified-20261215",
+    "baseline": "simplified",
+    "date": "2026-12-15",
+    "source_kind": "user_supplied_prepared_word_lists",
+    "role": "Separately attributed supplement to the Ice baseline; not upstream Ice records.",
+    "prepared_input": {
+      "name": "简体新词_两份词表合并去重.csv",
+      "sha256": "bf58734dbc8b84e34d1562b27668e6cc61e3b766f81b628ebad443c019175b13"
+    },
+    "source_documents": [
+      {
+        "name": "3000新词词表.csv",
+        "sha256": "68a4358d7cdc583dec066285b0e35b16e5d623dfb94c5e514c3002c492c0a288",
+        "bytes": 407667
+      },
+      {
+        "name": "行业新词3000词表.csv",
+        "sha256": "41e0234dd4682fed0792d44ba678280b66bedc7d2e909c5091d1fa5bec59257d",
+        "bytes": 457137
+      },
+      {
+        "name": "3000新词词表_切分词表_2字3字.txt",
+        "sha256": "7cc357b945a9a9bca37a66b733b8c777ab9a2e758aa85f2f328bbd4f31b568c8",
+        "bytes": 17175
+      },
+      {
+        "name": "行业新词3000词表_切分词表_2字3字.txt",
+        "sha256": "08d5e5b897483dcd74d0f5ca3c8adbb474b6852486b379c7a09582c4c5adde05",
+        "bytes": 17242
+      },
+      {
+        "name": "补充.txt",
+        "sha256": "0980b26866d9a1dffd4f1fd9a88703b12ec3639b3059077a2e9f0c53edd6b9f7",
+        "bytes": 1296
+      }
+    ],
+    "parent_dictionary_sha256": "5bd26d382411cc7eb12d2c325af7d277eb97064a9df906717ac1f03a06da4d39",
+    "parent_dictionary_bytes": 18206288,
+    "files": {
+      "entries.tsv": "216d4ed0dd1010e474c905701325751f834b9a4658658f11eccc2266586f7983",
+      "provenance.jsonl": "ce35c99d67ea91641637a351cf4d4929ddfa7a1ea58342d6933bc6927da677a6"
+    },
+    "selection_policy": "Append only texts absent from the simplified main dictionary; preserve every existing code and weight. No comparison with or conversion from the traditional baseline.",
+    "operations": [
+      "Retain original source records and exact segmentation origins for every added entry.",
+      "Apply accepted word-specific pronunciation edits and letter/digit encoding choices.",
+      "Use user-accepted 500/200/100 initial weights, not measured corpus frequencies."
+    ],
+    "reproduction": "entries.tsv contains the complete admitted text/code/weight payload in append order; the locked parent snapshot plus these rows reproduces the dictionary body.",
+    "verification_scope": "Source labels and grades are supplied metadata, not independently verified evidence. Admission does not imply exhaustive pronunciation or everyday ranking validation."
+  },
+  "conversion": {
+    "engine": "OpenCC",
+    "version": "1.4.2",
+    "config": "s2t",
+    "scope": "只转换词形，不转换地区用语；英文字母大小写、空格、标点保持。"
+  },
+  "code_policy": "新增词按繁体混合词约定将英文编码逐字母分隔，中文读音保留来源；已有繁体词形和编码不改。",
+  "frequency_policy": "279词对应基础词频与当前简体值一致，写入繁体独立词频表；已有136词本来相同，实际只追加143词频。主表普通记录权重留空。",
+  "records_sha256": "2d3dfdcd968ba2bbc37e30bfbc8a3dbda5d1f84c291d4b985d6a5fe35af5ecf5",
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "d5d24efa7e07fa0e6a7ce862b15d147dfba9b3f8ef73dc8c340708d644ea851c",
+      "after_sha256": "2db973b47d5c049536e289396afbe5b287eb44cd3f10502638ab2d9c6578d695",
+      "before_bytes": 1078951,
+      "after_bytes": 1081441,
+      "suffix_sha256": "c85a5e3a9336e482bd84afeb1694914a645b99641159aabdedf6a737e75b829e"
+    },
+    "wahoo_traditional_essay.txt": {
+      "before_sha256": "2a2ffa21f0143bad048c8abc5135e2b0a128d83b6b6da9966714287a0456d442",
+      "after_sha256": "f8f54035bf16b66b3c06ce9692b761febdcd9dc8bc4c2fdf95ae6222084c8690",
+      "before_bytes": 5964465,
+      "after_bytes": 5966054,
+      "suffix_sha256": "8347bd2622e8d43bab0aae67c27e9d204c1931fe4a813e3918684cbd6435a436"
+    },
+    "provenance.tsv": {
+      "before_sha256": "7ebb16fbc1022399af5ae8068c9e0f28d92d3ffb729f2ef96b9989e615475652",
+      "after_sha256": "df5a98da4cf2101449b60c9f8790dc621e3f43cf6f21a23335fd77a07e0cbc7b",
+      "before_bytes": 4084944,
+      "after_bytes": 4103129,
+      "suffix_sha256": "88e49d9f72ee105fb9975894477fd9cc464064538dc21c4618eb53169382e764"
+    },
+    "essay.provenance.tsv": {
+      "before_sha256": "d31e1b6e6339f078fb990481e75bb3f830f155f1cfe47e3e2be7308c2f070e0a",
+      "after_sha256": "4c70c3edb0aaac035b62af563afeb004db67c1209e11e321c651c05977d17a69",
+      "before_bytes": 16625755,
+      "after_bytes": 16635700,
+      "suffix_sha256": "1664417066742e89d0f69d7ac053a4834e989af38c6f34260d09433d7af44ef0"
+    }
+  },
+  "previous_routing_metadata": "metadata/mixed-code-routing-20261217.json",
+  "previous_routing_sha256": "783688bc6fa7c4765c5dc9fbe40f1e213518c73b066d66d47df3886169bec301"
+}

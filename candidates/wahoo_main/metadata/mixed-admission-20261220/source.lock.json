@@ -1,0 +1,512 @@
+{
+  "id": "mixed-admission-20261220",
+  "date": "2026-12-20",
+  "baseline": "simplified",
+  "authorization": "用户明确要求把繁体263条英文／混合词转为简体加入简体主库，并明确要求263条全部复制繁体基础词频。只适用于这263条精确记录；不扩大其他跨体系转换授权。",
+  "source_kind": "豆包补充词，不属于朙月上游原始记录；保留原作者和许可声明。",
+  "conversion": {
+    "engine": "OpenCC",
+    "version": "1.4.2",
+    "config": "t2s",
+    "scope": "词形繁转简；不进行台湾用语向大陆用语替换；ASCII大小写、空格及标点保留。"
+  },
+  "code_policy": "新增词英文连续字母连写、汉字原读音保留；重叠词保留简体现有编码和读音。",
+  "frequency_policy": "全部263条按原词形精确查找繁体基础词频，再写入转换后的简体词频项；已有词覆盖旧基础值，新词追加。保留原频值的来源及估值属性，主词库不填固定权重。",
+  "source_files": {
+    "wahoo_main_traditional.dict.yaml": "d5d24efa7e07fa0e6a7ce862b15d147dfba9b3f8ef73dc8c340708d644ea851c",
+    "provenance.tsv": "7ebb16fbc1022399af5ae8068c9e0f28d92d3ffb729f2ef96b9989e615475652",
+    "metadata/mixed-code-routing-20261217.json": "783688bc6fa7c4765c5dc9fbe40f1e213518c73b066d66d47df3886169bec301",
+    "metadata/doubao-20261215/source.lock.json": "e7190da3b5c49af18e070857e128da04c30b324f62f2839bb52996b4fb21945c",
+    "metadata/doubao-20261215/provenance.jsonl": "8ca309417fe7215c3da926f17a1a05ba07818283727960f828727bef1eaab7a7",
+    "metadata/doubao-20261215/entries.tsv": "1edecdabd33fa7666ae3ed5b6436bb9dc471711aa678bde562be42aff7c1440e",
+    "wahoo_traditional_essay.txt": "2a2ffa21f0143bad048c8abc5135e2b0a128d83b6b6da9966714287a0456d442",
+    "essay.provenance.tsv": "d31e1b6e6339f078fb990481e75bb3f830f155f1cfe47e3e2be7308c2f070e0a"
+  },
+  "source_admission_lock": {
+    "schema": "wahoo-traditional-admission-v1",
+    "id": "doubao-20261215",
+    "baseline": "traditional",
+    "date": "2026-12-15",
+    "source_kind": "user_supplied_prepared_word_lists",
+    "role": "Supplement to the Luna baseline; not upstream Luna records.",
+    "prepared_input": {
+      "name": "繁体新词表.csv",
+      "sha256": "0d2953e595df6dfe904c07231be7b81c1e92d917214c86b34666b675d39ec2c0"
+    },
+    "selected_weight_table_sha256": "d28b47c2bf1d6b5cfd06de474f0849cee3f6af9bb98655d1f0ce780dfca7072e",
+    "parent_dictionary_sha256": "6e825172f1beb38146ee6df089b9e50b58e1ea03d2fe3da87c177fd2729137e0",
+    "parent_dictionary_bytes": 861561,
+    "files": {
+      "entries.tsv": "1edecdabd33fa7666ae3ed5b6436bb9dc471711aa678bde562be42aff7c1440e",
+      "provenance.jsonl": "8ca309417fe7215c3da926f17a1a05ba07818283727960f828727bef1eaab7a7"
+    },
+    "operations": [
+      "Retain user-prepared s2t word forms; no conversion during admission.",
+      "Restore original source pinyin by full-word or exact segmented-source alignment.",
+      "Apply explicit user de-to-di overrides for the two named terms.",
+      "Apply user-selected numeric weights; preserve all existing dictionary entries and essay."
+    ],
+    "selection_policy": "Append unique text/code pairs; defer unresolved same-word pronunciation differences, flagged forms and invalid codes.",
+    "verification_scope": "Structural and provenance checks; not a claim that every supplied pronunciation or source-grade label has independent linguistic verification."
+  },
+  "records_sha256": "5b06e6816865e98f908a78c1d2badd150aeec774db7a3e80eb78deaa00d891bf",
+  "files": {
+    "wahoo_main.dict.yaml": {
+      "before_sha256": "3eecf869765b402d9848ce689c23823fec28a0c8cd37e92bc1b28066ec909e25",
+      "after_sha256": "cb9e6ccd0215c80ac4b2393ac8af23945e1d59c948b0318560d6aeb816f27e10",
+      "before_bytes": 15850087,
+      "after_bytes": 15852795,
+      "suffix_sha256": "00fe81f0418d7899924dab84006d2095668055f048ddaf376ecf1536b66aba4a",
+      "suffix_bytes": 2708
+    },
+    "wahoo_simplified_essay.txt": {
+      "before_sha256": "830b54a091c2a0bc73ae44feb520d06721996975c76e34dcb96d3410138df6e9",
+      "after_sha256": "7676665f45cfbf506da786a6b28182c9c720d501a18fe3f7271b2e1f7b6f97f8",
+      "before_bytes": 9682414,
+      "after_bytes": 9684163,
+      "suffix_sha256": "aea1bff0b759fb1a1e72234271d65c3c985fb7330967ccab03bb4229f119c5c2",
+      "suffix_bytes": 1739,
+      "edits": [
+        {
+          "line": 603821,
+          "before": "KOL\t200\n",
+          "after": "KOL\t500\n"
+        },
+        {
+          "line": 603823,
+          "before": "MCN\t200\n",
+          "after": "MCN\t500\n"
+        },
+        {
+          "line": 603822,
+          "before": "KOC\t200\n",
+          "after": "KOC\t500\n"
+        },
+        {
+          "line": 603629,
+          "before": "NFT\t200\n",
+          "after": "NFT\t500\n"
+        },
+        {
+          "line": 602744,
+          "before": "AI换脸\t200\n",
+          "after": "AI换脸\t2000\n"
+        },
+        {
+          "line": 603383,
+          "before": "AI配音\t200\n",
+          "after": "AI配音\t2000\n"
+        },
+        {
+          "line": 605683,
+          "before": "AI字幕\t500\n",
+          "after": "AI字幕\t2000\n"
+        },
+        {
+          "line": 605720,
+          "before": "AI动画\t500\n",
+          "after": "AI动画\t2000\n"
+        },
+        {
+          "line": 605725,
+          "before": "AI建模\t500\n",
+          "after": "AI建模\t2000\n"
+        },
+        {
+          "line": 605728,
+          "before": "AI设计工具\t500\n",
+          "after": "AI设计工具\t2000\n"
+        },
+        {
+          "line": 605732,
+          "before": "AI版权争议\t200\n",
+          "after": "AI版权争议\t500\n"
+        },
+        {
+          "line": 605791,
+          "before": "IP孵化\t200\n",
+          "after": "IP孵化\t500\n"
+        },
+        {
+          "line": 603354,
+          "before": "IP衍生品\t200\n",
+          "after": "IP衍生品\t500\n"
+        },
+        {
+          "line": 605796,
+          "before": "PBR材质\t200\n",
+          "after": "PBR材质\t500\n"
+        },
+        {
+          "line": 603807,
+          "before": "NPS\t200\n",
+          "after": "NPS\t500\n"
+        },
+        {
+          "line": 605908,
+          "before": "UV上光\t200\n",
+          "after": "UV上光\t500\n"
+        },
+        {
+          "line": 605989,
+          "before": "CMF设计\t200\n",
+          "after": "CMF设计\t500\n"
+        },
+        {
+          "line": 606005,
+          "before": "PPT美化\t200\n",
+          "after": "PPT美化\t500\n"
+        },
+        {
+          "line": 606010,
+          "before": "BP设计\t200\n",
+          "after": "BP设计\t500\n"
+        },
+        {
+          "line": 606020,
+          "before": "KV设计\t200\n",
+          "after": "KV设计\t500\n"
+        },
+        {
+          "line": 606077,
+          "before": "LUT调色\t200\n",
+          "after": "LUT调色\t500\n"
+        },
+        {
+          "line": 606084,
+          "before": "LED虚拟棚\t200\n",
+          "after": "LED虚拟棚\t500\n"
+        },
+        {
+          "line": 606089,
+          "before": "户外LED屏\t200\n",
+          "after": "户外LED屏\t500\n"
+        },
+        {
+          "line": 606138,
+          "before": "UI界面美术\t200\n",
+          "after": "UI界面美术\t500\n"
+        },
+        {
+          "line": 606244,
+          "before": "SI设计\t200\n",
+          "after": "SI设计\t500\n"
+        },
+        {
+          "line": 606277,
+          "before": "AE\t200\n",
+          "after": "AE\t500\n"
+        },
+        {
+          "line": 602937,
+          "before": "SaaS\t200\n",
+          "after": "SaaS\t500\n"
+        },
+        {
+          "line": 603800,
+          "before": "PaaS\t200\n",
+          "after": "PaaS\t500\n"
+        },
+        {
+          "line": 603801,
+          "before": "IaaS\t200\n",
+          "after": "IaaS\t500\n"
+        },
+        {
+          "line": 603804,
+          "before": "SCRM\t200\n",
+          "after": "SCRM\t500\n"
+        },
+        {
+          "line": 605126,
+          "before": "埋点SDK\t200\n",
+          "after": "埋点SDK\t500\n"
+        },
+        {
+          "line": 605186,
+          "before": "去IOE\t200\n",
+          "after": "去IOE\t500\n"
+        },
+        {
+          "line": 604207,
+          "before": "AI搜索\t500\n",
+          "after": "AI搜索\t200\n"
+        },
+        {
+          "line": 604208,
+          "before": "AI原生应用\t500\n",
+          "after": "AI原生应用\t200\n"
+        },
+        {
+          "line": 604215,
+          "before": "AI手机\t500\n",
+          "after": "AI手机\t200\n"
+        },
+        {
+          "line": 603387,
+          "before": "AI客服\t200\n",
+          "after": "AI客服\t500\n"
+        },
+        {
+          "line": 604261,
+          "before": "AI润色\t200\n",
+          "after": "AI润色\t500\n"
+        },
+        {
+          "line": 604262,
+          "before": "AI摘要\t200\n",
+          "after": "AI摘要\t500\n"
+        },
+        {
+          "line": 604263,
+          "before": "AI会议纪要\t200\n",
+          "after": "AI会议纪要\t500\n"
+        },
+        {
+          "line": 604265,
+          "before": "AI外呼\t200\n",
+          "after": "AI外呼\t500\n"
+        },
+        {
+          "line": 604266,
+          "before": "AI质检\t200\n",
+          "after": "AI质检\t500\n"
+        },
+        {
+          "line": 604268,
+          "before": "AIGC素材\t200\n",
+          "after": "AIGC素材\t500\n"
+        },
+        {
+          "line": 604269,
+          "before": "AI模特\t200\n",
+          "after": "AI模特\t500\n"
+        },
+        {
+          "line": 604270,
+          "before": "AI商品图\t200\n",
+          "after": "AI商品图\t500\n"
+        },
+        {
+          "line": 604271,
+          "before": "AI配音平台\t500\n",
+          "after": "AI配音平台\t200\n"
+        },
+        {
+          "line": 604274,
+          "before": "AI设计助手\t200\n",
+          "after": "AI设计助手\t500\n"
+        },
+        {
+          "line": 604290,
+          "before": "AI伴写\t200\n",
+          "after": "AI伴写\t500\n"
+        },
+        {
+          "line": 604291,
+          "before": "AI表格\t200\n",
+          "after": "AI表格\t500\n"
+        },
+        {
+          "line": 604294,
+          "before": "AI浏览器\t500\n",
+          "after": "AI浏览器\t200\n"
+        },
+        {
+          "line": 604296,
+          "before": "AI换装\t200\n",
+          "after": "AI换装\t500\n"
+        },
+        {
+          "line": 604297,
+          "before": "AI试镜\t200\n",
+          "after": "AI试镜\t500\n"
+        },
+        {
+          "line": 604298,
+          "before": "AI选角\t200\n",
+          "after": "AI选角\t500\n"
+        },
+        {
+          "line": 604321,
+          "before": "AI工作台\t200\n",
+          "after": "AI工作台\t500\n"
+        },
+        {
+          "line": 604413,
+          "before": "AI设计落地\t200\n",
+          "after": "AI设计落地\t500\n"
+        },
+        {
+          "line": 604414,
+          "before": "AI内容运营\t200\n",
+          "after": "AI内容运营\t500\n"
+        },
+        {
+          "line": 604415,
+          "before": "AI招聘\t200\n",
+          "after": "AI招聘\t500\n"
+        },
+        {
+          "line": 604418,
+          "before": "AI教师\t200\n",
+          "after": "AI教师\t500\n"
+        },
+        {
+          "line": 604419,
+          "before": "AI助教\t200\n",
+          "after": "AI助教\t500\n"
+        },
+        {
+          "line": 604423,
+          "before": "AI私域助手\t200\n",
+          "after": "AI私域助手\t500\n"
+        },
+        {
+          "line": 604425,
+          "before": "AI培训\t200\n",
+          "after": "AI培训\t500\n"
+        },
+        {
+          "line": 604427,
+          "before": "AI合规审查\t200\n",
+          "after": "AI合规审查\t500\n"
+        },
+        {
+          "line": 604477,
+          "before": "AI伦理\t200\n",
+          "after": "AI伦理\t500\n"
+        },
+        {
+          "line": 604479,
+          "before": "AI中台\t200\n",
+          "after": "AI中台\t500\n"
+        },
+        {
+          "line": 604517,
+          "before": "AI应用落地\t200\n",
+          "after": "AI应用落地\t500\n"
+        },
+        {
+          "line": 604530,
+          "before": "AI监管沙盒\t200\n",
+          "after": "AI监管沙盒\t500\n"
+        },
+        {
+          "line": 604796,
+          "before": "API调用\t500\n",
+          "after": "API调用\t200\n"
+        },
+        {
+          "line": 604828,
+          "before": "NPU\t200\n",
+          "after": "NPU\t500\n"
+        },
+        {
+          "line": 604834,
+          "before": "AI电脑\t200\n",
+          "after": "AI电脑\t500\n"
+        },
+        {
+          "line": 604835,
+          "before": "AI眼镜\t200\n",
+          "after": "AI眼镜\t500\n"
+        },
+        {
+          "line": 604836,
+          "before": "AI耳机\t200\n",
+          "after": "AI耳机\t500\n"
+        },
+        {
+          "line": 604837,
+          "before": "AI玩具\t200\n",
+          "after": "AI玩具\t500\n"
+        },
+        {
+          "line": 605377,
+          "before": "OTA升级\t200\n",
+          "after": "OTA升级\t2000\n"
+        },
+        {
+          "line": 602693,
+          "before": "eVTOL\t200\n",
+          "after": "eVTOL\t2000\n"
+        },
+        {
+          "line": 605398,
+          "before": "VR一体机\t200\n",
+          "after": "VR一体机\t2000\n"
+        },
+        {
+          "line": 605403,
+          "before": "AR眼镜\t200\n",
+          "after": "AR眼镜\t2000\n"
+        },
+        {
+          "line": 605459,
+          "before": "ANR\t200\n",
+          "after": "ANR\t500\n"
+        },
+        {
+          "line": 605502,
+          "before": "国产GPU\t200\n",
+          "after": "国产GPU\t500\n"
+        },
+        {
+          "line": 605518,
+          "before": "VPN隧道\t200\n",
+          "after": "VPN隧道\t500\n"
+        },
+        {
+          "line": 605568,
+          "before": "SASE\t200\n",
+          "after": "SASE\t500\n"
+        },
+        {
+          "line": 605580,
+          "before": "SSL加密\t200\n",
+          "after": "SSL加密\t500\n"
+        },
+        {
+          "line": 605582,
+          "before": "ICP备案\t200\n",
+          "after": "ICP备案\t500\n"
+        },
+        {
+          "line": 605638,
+          "before": "SLA\t200\n",
+          "after": "SLA\t500\n"
+        },
+        {
+          "line": 606327,
+          "before": "iF设计奖\t200\n",
+          "after": "iF设计奖\t500\n"
+        },
+        {
+          "line": 606334,
+          "before": "IDA设计奖\t200\n",
+          "after": "IDA设计奖\t500\n"
+        },
+        {
+          "line": 606409,
+          "before": "设计KPI\t200\n",
+          "after": "设计KPI\t500\n"
+        },
+        {
+          "line": 606415,
+          "before": "设计ROI\t200\n",
+          "after": "设计ROI\t500\n"
+        }
+      ]
+    },
+    "provenance.tsv.gz": {
+      "before_sha256": "ae5fc1ec4767ffc98fc17450fcd4a70c045caf73c283295a0d6dd07f762a97ab",
+      "after_sha256": "8cb6afb3d8228db91c6551d5c6c91820443f6cd18a012936756c6485945bcf8f",
+      "before_bytes": 141651569,
+      "after_bytes": 141680582,
+      "suffix_sha256": "8461e802d0d9d83bf4457b53e005bb5d8a60c8dd08fc93f4e5daddcf8fae3142",
+      "suffix_bytes": 29013
+    }
+  },
+  "historical_hashes": "压缩文件哈希指解压后的内容；所有旧修订账本保持不变。"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "wahoo-exact-header-defaults-v1",
+  "id": "header-defaults-20261220",
+  "baseline": "simplified",
+  "reason": "用户要求删除简体默认列声明和use_preset_vocabulary显式声明；保留vocabulary，正文及词频不变。",
+  "removed_header_lines": [
+    {
+      "line": 9,
+      "raw": "use_preset_vocabulary: true\n"
+    },
+    {
+      "line": 11,
+      "raw": "columns:\n"
+    },
+    {
+      "line": 12,
+      "raw": "  - text\n"
+    },
+    {
+      "line": 13,
+      "raw": "  - code\n"
+    },
+    {
+      "line": 14,
+      "raw": "  - weight\n"
+    }
+  ],
+  "line_offset": 5,
+  "provenance_operation": "全部output_line减5；其余来源字段保留。",
+  "files": {
+    "wahoo_main.dict.yaml": {
+      "before_sha256": "0744a387d71111a4416f2c0dcc73f6bf8720646158fba106f268a836a230dc69",
+      "after_sha256": "3eecf869765b402d9848ce689c23823fec28a0c8cd37e92bc1b28066ec909e25"
+    },
+    "provenance.tsv.gz": {
+      "before_sha256": "cec151ee709abfd3e78d798dd7e907f1aa75587f84ef18cbca44d5b99a7dcdce",
+      "after_sha256": "ae5fc1ec4767ffc98fc17450fcd4a70c045caf73c283295a0d6dd07f762a97ab",
+      "hash_scope": "解压后的TSV内容"
+    }
+  },
+  "essay_sha256": "830b54a091c2a0bc73ae44feb520d06721996975c76e34dcb96d3410138df6e9"
+}

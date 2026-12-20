@@ -21215,7 +21215,7 @@ output_entry	source_lines	selected_source_text	output_text	code	selected_weight	
 21214	22427,22648	繯	繯	huan		21250	21263	
 21215	22428,22646	繰	繰	qiao	50%	21251	21264	
 21216	22429,22647	繰	繰	sao	50%	21252	21265	
-21217	22430	繰	繰	zao	0	21253	21266	
+21217	22430	繰	繰	zao	0%	21253	21266	zero-weight-percentage-20261220
 21218	22431	繱	繱	cong		21254	21267	
 21219	22432	繲	繲	jie		21255	21268	
 21220	22433,22649	繳	繳	jiao	99.48%	21256	21269	
@@ -75062,3 +75062,146 @@ output_entry	source_lines	selected_source_text	output_text	code	selected_weight	
 75061	supplement-20261215:31	綜閤家居照顧	綜閤家居照顧	zong he jia ju zhao gu		75097		supplement-20261215:31;frequency-policy-20261216:supplement-20261215:31
 75062	supplement-20261215:32	終端	終端	zhong duan		75098		supplement-20261215:32;frequency-policy-20261216:supplement-20261215:32
 75063	supplement-20261215:34	雲端協作	雲端協作	yun duan xie zuo		75099		supplement-20261215:34;frequency-policy-20261216:supplement-20261215:34
+75064	mixed-admission-from-simplified-20261220:1	CPI上涨	CPI上漲	c p i shang zhang		75100		mixed-admission-from-simplified-20261220:1
+75065	mixed-admission-from-simplified-20261220:2	DeepSeek	DeepSeek	d e e p s e e k		75101		mixed-admission-from-simplified-20261220:2
+75066	mixed-admission-from-simplified-20261220:3	打call	打call	da c a l l		75102		mixed-admission-from-simplified-20261220:3
+75067	mixed-admission-from-simplified-20261220:4	你有freestyle吗	你有freestyle嗎	ni you f r e e s t y l e ma		75103		mixed-admission-from-simplified-20261220:4
+75068	mixed-admission-from-simplified-20261220:5	skr	skr	s k r		75104		mixed-admission-from-simplified-20261220:5
+75069	mixed-admission-from-simplified-20261220:6	C位	C位	c wei		75105		mixed-admission-from-simplified-20261220:6
+75070	mixed-admission-from-simplified-20261220:7	YYDS	YYDS	y y d s		75106		mixed-admission-from-simplified-20261220:7
+75071	mixed-admission-from-simplified-20261220:8	村BA	村BA	cun b a		75107		mixed-admission-from-simplified-20261220:8
+75072	mixed-admission-from-simplified-20261220:9	City不City	City不City	c i t y bu c i t y		75108		mixed-admission-from-simplified-20261220:9
+75073	mixed-admission-from-simplified-20261220:10	M型社会	M型社會	m xing she hui		75109		mixed-admission-from-simplified-20261220:10
+75074	mixed-admission-from-simplified-20261220:11	emo	emo	e m o		75110		mixed-admission-from-simplified-20261220:11
+75075	mixed-admission-from-simplified-20261220:12	栓Q	栓Q	shuan q		75111		mixed-admission-from-simplified-20261220:12
+75076	mixed-admission-from-simplified-20261220:13	芭比Q	芭比Q	ba bi q		75112		mixed-admission-from-simplified-20261220:13
+75077	mixed-admission-from-simplified-20261220:14	Citywalk	Citywalk	c i t y w a l k		75113		mixed-admission-from-simplified-20261220:14
+75078	mixed-admission-from-simplified-20261220:15	livehouse	livehouse	l i v e h o u s e		75114		mixed-admission-from-simplified-20261220:15
+75079	mixed-admission-from-simplified-20261220:16	Cityride	Cityride	c i t y r i d e		75115		mixed-admission-from-simplified-20261220:16
+75080	mixed-admission-from-simplified-20261220:17	职场PUA	職場PUA	zhi chang p u a		75116		mixed-admission-from-simplified-20261220:17
+75081	mixed-admission-from-simplified-20261220:18	精神PUA	精神PUA	jing shen p u a		75117		mixed-admission-from-simplified-20261220:18
+75082	mixed-admission-from-simplified-20261220:20	城市NOA	城市NOA	cheng shi n o a		75118		mixed-admission-from-simplified-20261220:20
+75083	mixed-admission-from-simplified-20261220:21	up主	up主	u p zhu		75119		mixed-admission-from-simplified-20261220:21
+75084	mixed-admission-from-simplified-20261220:23	低GI	低GI	di g i		75120		mixed-admission-from-simplified-20261220:23
+75085	mixed-admission-from-simplified-20261220:24	offer	offer	o f f e r		75121		mixed-admission-from-simplified-20261220:24
+75086	mixed-admission-from-simplified-20261220:25	早C晚A	早C晚A	zao c wan a		75122		mixed-admission-from-simplified-20261220:25
+75087	mixed-admission-from-simplified-20261220:26	DevOps	DevOps	d e v o p s		75123		mixed-admission-from-simplified-20261220:26
+75088	mixed-admission-from-simplified-20261220:29	AI生成内容	AI生成內容	a i sheng cheng nei rong		75124		mixed-admission-from-simplified-20261220:29
+75089	mixed-admission-from-simplified-20261220:30	AIGC	AIGC	a i g c		75125		mixed-admission-from-simplified-20261220:30
+75090	mixed-admission-from-simplified-20261220:31	RPA	RPA	r p a		75126		mixed-admission-from-simplified-20261220:31
+75091	mixed-admission-from-simplified-20261220:32	RAG	RAG	r a g		75127		mixed-admission-from-simplified-20261220:32
+75092	mixed-admission-from-simplified-20261220:33	AB测试	AB測試	a b ce shi		75128		mixed-admission-from-simplified-20261220:33
+75093	mixed-admission-from-simplified-20261220:34	CCER	CCER	c c e r		75129		mixed-admission-from-simplified-20261220:34
+75094	mixed-admission-from-simplified-20261220:35	ESG	ESG	e s g		75130		mixed-admission-from-simplified-20261220:35
+75095	mixed-admission-from-simplified-20261220:36	ESG报告	ESG報告	e s g bao gao		75131		mixed-admission-from-simplified-20261220:36
+75096	mixed-admission-from-simplified-20261220:37	emo文学	emo文學	e m o wen xue		75132		mixed-admission-from-simplified-20261220:37
+75097	mixed-admission-from-simplified-20261220:38	citywalk	citywalk	c i t y w a l k		75133		mixed-admission-from-simplified-20261220:38
+75098	mixed-admission-from-simplified-20261220:39	cityride	cityride	c i t y r i d e		75134		mixed-admission-from-simplified-20261220:39
+75099	mixed-admission-from-simplified-20261220:40	ChinaTravel	ChinaTravel	c h i n a t r a v e l		75135		mixed-admission-from-simplified-20261220:40
+75100	mixed-admission-from-simplified-20261220:41	ins风	ins風	i n s feng		75136		mixed-admission-from-simplified-20261220:41
+75101	mixed-admission-from-simplified-20261220:42	LPR	LPR	l p r		75137		mixed-admission-from-simplified-20261220:42
+75102	mixed-admission-from-simplified-20261220:43	VR看房	VR看房	v r kan fang		75138		mixed-admission-from-simplified-20261220:43
+75103	mixed-admission-from-simplified-20261220:44	IP经济	IP經濟	i p jing ji		75139		mixed-admission-from-simplified-20261220:44
+75104	mixed-admission-from-simplified-20261220:47	品牌IP化	品牌IP化	pin pai i p hua		75140		mixed-admission-from-simplified-20261220:47
+75105	mixed-admission-from-simplified-20261220:48	城市IP	城市IP	cheng shi i p		75141		mixed-admission-from-simplified-20261220:48
+75106	mixed-admission-from-simplified-20261220:49	文旅IP	文旅IP	wen lv i p		75142		mixed-admission-from-simplified-20261220:49
+75107	mixed-admission-from-simplified-20261220:50	文化IP	文化IP	wen hua i p		75143		mixed-admission-from-simplified-20261220:50
+75108	mixed-admission-from-simplified-20261220:51	AIGC设计	AIGC設計	a i g c she ji		75144		mixed-admission-from-simplified-20261220:51
+75109	mixed-admission-from-simplified-20261220:52	AI绘画	AI繪畫	a i hui hua		75145		mixed-admission-from-simplified-20261220:52
+75110	mixed-admission-from-simplified-20261220:53	AI设计	AI設計	a i she ji		75146		mixed-admission-from-simplified-20261220:53
+75111	mixed-admission-from-simplified-20261220:54	AI剪辑	AI剪輯	a i jian ji		75147		mixed-admission-from-simplified-20261220:54
+75112	mixed-admission-from-simplified-20261220:58	AI编程	AI編程	a i bian cheng		75148		mixed-admission-from-simplified-20261220:58
+75113	mixed-admission-from-simplified-20261220:60	AI主播	AI主播	a i zhu bo		75149		mixed-admission-from-simplified-20261220:60
+75114	mixed-admission-from-simplified-20261220:61	AI面试	AI面試	a i mian shi		75150		mixed-admission-from-simplified-20261220:61
+75115	mixed-admission-from-simplified-20261220:62	AI阅卷	AI閱卷	a i yue juan		75151		mixed-admission-from-simplified-20261220:62
+75116	mixed-admission-from-simplified-20261220:63	AI问诊	AI問診	a i wen zhen		75152		mixed-admission-from-simplified-20261220:63
+75117	mixed-admission-from-simplified-20261220:64	AI制药	AI製藥	a i zhi yao		75153		mixed-admission-from-simplified-20261220:64
+75118	mixed-admission-from-simplified-20261220:65	AI育种	AI育種	a i yu zhong		75154		mixed-admission-from-simplified-20261220:65
+75119	mixed-admission-from-simplified-20261220:66	AI气象	AI氣象	a i qi xiang		75155		mixed-admission-from-simplified-20261220:66
+75120	mixed-admission-from-simplified-20261220:67	AI司南	AI司南	a i si nan		75156		mixed-admission-from-simplified-20261220:67
+75121	mixed-admission-from-simplified-20261220:68	DRG付费	DRG付費	d r g fu fei		75157		mixed-admission-from-simplified-20261220:68
+75122	mixed-admission-from-simplified-20261220:69	GEP核算	GEP覈算	g e p he suan		75158		mixed-admission-from-simplified-20261220:69
+75123	mixed-admission-from-simplified-20261220:70	ESG信息披露	ESG信息披露	e s g xin xi pi lu		75159		mixed-admission-from-simplified-20261220:70
+75124	mixed-admission-from-simplified-20261220:71	CBAM	CBAM	c b a m		75160		mixed-admission-from-simplified-20261220:71
+75125	mixed-admission-from-simplified-20261220:72	QFII	QFII	q f i i		75161		mixed-admission-from-simplified-20261220:72
+75126	mixed-admission-from-simplified-20261220:73	CIPS	CIPS	c i p s		75162		mixed-admission-from-simplified-20261220:73
+75127	mixed-admission-from-simplified-20261220:75	DAO	DAO	d a o		75163		mixed-admission-from-simplified-20261220:75
+75128	mixed-admission-from-simplified-20261220:76	LED虚拟拍摄	LED虛擬拍攝	l e d xu ni pai she		75164		mixed-admission-from-simplified-20261220:76
+75129	mixed-admission-from-simplified-20261220:77	XR影棚	XR影棚	x r ying peng		75165		mixed-admission-from-simplified-20261220:77
+75130	mixed-admission-from-simplified-20261220:78	AI修复	AI修復	a i xiu fu		75166		mixed-admission-from-simplified-20261220:78
+75131	mixed-admission-from-simplified-20261220:79	IP改编	IP改編	i p gai bian		75167		mixed-admission-from-simplified-20261220:79
+75132	mixed-admission-from-simplified-20261220:80	Steam	Steam	s t e a m		75168		mixed-admission-from-simplified-20261220:80
+75133	mixed-admission-from-simplified-20261220:81	UGC游戏	UGC遊戲	u g c you xi		75169		mixed-admission-from-simplified-20261220:81
+75134	mixed-admission-from-simplified-20261220:82	FPS	FPS	f p s		75170		mixed-admission-from-simplified-20261220:82
+75135	mixed-admission-from-simplified-20261220:83	MOBA	MOBA	m o b a		75171		mixed-admission-from-simplified-20261220:83
+75136	mixed-admission-from-simplified-20261220:84	RPG	RPG	r p g		75172		mixed-admission-from-simplified-20261220:84
+75137	mixed-admission-from-simplified-20261220:85	MMO	MMO	m m o		75173		mixed-admission-from-simplified-20261220:85
+75138	mixed-admission-from-simplified-20261220:86	SLG	SLG	s l g		75174		mixed-admission-from-simplified-20261220:86
+75139	mixed-admission-from-simplified-20261220:87	AI数字人	AI數字人	a i shu zi ren		75175		mixed-admission-from-simplified-20261220:87
+75140	mixed-admission-from-simplified-20261220:88	表情包IP	表情包IP	biao qing bao i p		75176		mixed-admission-from-simplified-20261220:88
+75141	mixed-admission-from-simplified-20261220:89	CBA	CBA	c b a		75177		mixed-admission-from-simplified-20261220:89
+75142	mixed-admission-from-simplified-20261220:90	AI歌手	AI歌手	a i ge shou		75178		mixed-admission-from-simplified-20261220:90
+75143	mixed-admission-from-simplified-20261220:91	AI作曲	AI作曲	a i zuo qu		75179		mixed-admission-from-simplified-20261220:91
+75144	mixed-admission-from-simplified-20261220:92	AI剧本	AI劇本	a i ju ben		75180		mixed-admission-from-simplified-20261220:92
+75145	mixed-admission-from-simplified-20261220:93	AI美术	AI美術	a i mei shu		75181		mixed-admission-from-simplified-20261220:93
+75146	mixed-admission-from-simplified-20261220:94	AI原画	AI原畫	a i yuan hua		75182		mixed-admission-from-simplified-20261220:94
+75147	mixed-admission-from-simplified-20261220:95	AI动捕	AI動捕	a i dong bu		75183		mixed-admission-from-simplified-20261220:95
+75148	mixed-admission-from-simplified-20261220:96	OKR	OKR	o k r		75184		mixed-admission-from-simplified-20261220:96
+75149	mixed-admission-from-simplified-20261220:97	KPI	KPI	k p i		75185		mixed-admission-from-simplified-20261220:97
+75150	mixed-admission-from-simplified-20261220:98	ROI	ROI	r o i		75186		mixed-admission-from-simplified-20261220:98
+75151	mixed-admission-from-simplified-20261220:99	GMV	GMV	g m v		75187		mixed-admission-from-simplified-20261220:99
+75152	mixed-admission-from-simplified-20261220:100	SKU	SKU	s k u		75188		mixed-admission-from-simplified-20261220:100
+75153	mixed-admission-from-simplified-20261220:101	BP	BP	b p		75189		mixed-admission-from-simplified-20261220:101
+75154	mixed-admission-from-simplified-20261220:102	VC	VC	v c		75190		mixed-admission-from-simplified-20261220:102
+75155	mixed-admission-from-simplified-20261220:103	PE	PE	p e		75191		mixed-admission-from-simplified-20261220:103
+75156	mixed-admission-from-simplified-20261220:104	IPO	IPO	i p o		75192		mixed-admission-from-simplified-20261220:104
+75157	mixed-admission-from-simplified-20261220:105	A轮	A輪	a lun		75193		mixed-admission-from-simplified-20261220:105
+75158	mixed-admission-from-simplified-20261220:106	B轮	B輪	b lun		75194		mixed-admission-from-simplified-20261220:106
+75159	mixed-admission-from-simplified-20261220:107	C轮	C輪	c lun		75195		mixed-admission-from-simplified-20261220:107
+75160	mixed-admission-from-simplified-20261220:108	FA	FA	f a		75196		mixed-admission-from-simplified-20261220:108
+75161	mixed-admission-from-simplified-20261220:109	BP路演	BP路演	b p lu yan		75197		mixed-admission-from-simplified-20261220:109
+75162	mixed-admission-from-simplified-20261220:110	ToB	ToB	t o b		75198		mixed-admission-from-simplified-20261220:110
+75163	mixed-admission-from-simplified-20261220:111	ToC	ToC	t o c		75199		mixed-admission-from-simplified-20261220:111
+75164	mixed-admission-from-simplified-20261220:112	ToG	ToG	t o g		75200		mixed-admission-from-simplified-20261220:112
+75165	mixed-admission-from-simplified-20261220:113	DTC	DTC	d t c		75201		mixed-admission-from-simplified-20261220:113
+75166	mixed-admission-from-simplified-20261220:114	GTM	GTM	g t m		75202		mixed-admission-from-simplified-20261220:114
+75167	mixed-admission-from-simplified-20261220:115	PMF	PMF	p m f		75203		mixed-admission-from-simplified-20261220:115
+75168	mixed-admission-from-simplified-20261220:116	MVP	MVP	m v p		75204		mixed-admission-from-simplified-20261220:116
+75169	mixed-admission-from-simplified-20261220:117	POC	POC	p o c		75205		mixed-admission-from-simplified-20261220:117
+75170	mixed-admission-from-simplified-20261220:120	CRM	CRM	c r m		75206		mixed-admission-from-simplified-20261220:120
+75171	mixed-admission-from-simplified-20261220:121	ERP	ERP	e r p		75207		mixed-admission-from-simplified-20261220:121
+75172	mixed-admission-from-simplified-20261220:123	CDP	CDP	c d p		75208		mixed-admission-from-simplified-20261220:123
+75173	mixed-admission-from-simplified-20261220:125	DAU	DAU	d a u		75209		mixed-admission-from-simplified-20261220:125
+75174	mixed-admission-from-simplified-20261220:126	MAU	MAU	m a u		75210		mixed-admission-from-simplified-20261220:126
+75175	mixed-admission-from-simplified-20261220:127	ARPU	ARPU	a r p u		75211		mixed-admission-from-simplified-20261220:127
+75176	mixed-admission-from-simplified-20261220:128	LTV	LTV	l t v		75212		mixed-admission-from-simplified-20261220:128
+75177	mixed-admission-from-simplified-20261220:129	CAC	CAC	c a c		75213		mixed-admission-from-simplified-20261220:129
+75178	mixed-admission-from-simplified-20261220:130	CPM	CPM	c p m		75214		mixed-admission-from-simplified-20261220:130
+75179	mixed-admission-from-simplified-20261220:131	CPC	CPC	c p c		75215		mixed-admission-from-simplified-20261220:131
+75180	mixed-admission-from-simplified-20261220:132	CPA	CPA	c p a		75216		mixed-admission-from-simplified-20261220:132
+75181	mixed-admission-from-simplified-20261220:133	CTR	CTR	c t r		75217		mixed-admission-from-simplified-20261220:133
+75182	mixed-admission-from-simplified-20261220:134	CVR	CVR	c v r		75218		mixed-admission-from-simplified-20261220:134
+75183	mixed-admission-from-simplified-20261220:135	SEO	SEO	s e o		75219		mixed-admission-from-simplified-20261220:135
+75184	mixed-admission-from-simplified-20261220:136	SEM	SEM	s e m		75220		mixed-admission-from-simplified-20261220:136
+75185	mixed-admission-from-simplified-20261220:137	ASO	ASO	a s o		75221		mixed-admission-from-simplified-20261220:137
+75186	mixed-admission-from-simplified-20261220:141	UGC	UGC	u g c		75222		mixed-admission-from-simplified-20261220:141
+75187	mixed-admission-from-simplified-20261220:142	PGC	PGC	p g c		75223		mixed-admission-from-simplified-20261220:142
+75188	mixed-admission-from-simplified-20261220:143	PUGC	PUGC	p u g c		75224		mixed-admission-from-simplified-20261220:143
+75189	mixed-admission-from-simplified-20261220:144	OKR对齐	OKR對齊	o k r dui qi		75225		mixed-admission-from-simplified-20261220:144
+75190	mixed-admission-from-simplified-20261220:145	AI侵权	AI侵權	a i qin quan		75226		mixed-admission-from-simplified-20261220:145
+75191	mixed-admission-from-simplified-20261220:146	AI洗稿	AI洗稿	a i xi gao		75227		mixed-admission-from-simplified-20261220:146
+75192	mixed-admission-from-simplified-20261220:147	vlog	vlog	v l o g		75228		mixed-admission-from-simplified-20261220:147
+75193	mixed-admission-from-simplified-20261220:148	plog	plog	p l o g		75229		mixed-admission-from-simplified-20261220:148
+75194	mixed-admission-from-simplified-20261220:149	Vlog博主	Vlog博主	v l o g bo zhu		75230		mixed-admission-from-simplified-20261220:149
+75195	mixed-admission-from-simplified-20261220:150	i人	i人	i ren		75231		mixed-admission-from-simplified-20261220:150
+75196	mixed-admission-from-simplified-20261220:151	e人	e人	e ren		75232		mixed-admission-from-simplified-20261220:151
+75197	mixed-admission-from-simplified-20261220:152	i人e人	i人e人	i ren e ren		75233		mixed-admission-from-simplified-20261220:152
+75198	mixed-admission-from-simplified-20261220:153	MBTI	MBTI	m b t i		75234		mixed-admission-from-simplified-20261220:153
+75199	mixed-admission-from-simplified-20261220:154	Gorpcore	Gorpcore	g o r p c o r e		75235		mixed-admission-from-simplified-20261220:154
+75200	mixed-admission-from-simplified-20261220:155	RCEP	RCEP	r c e p		75236		mixed-admission-from-simplified-20261220:155
+75201	mixed-admission-from-simplified-20261220:156	AI安全	AI安全	a i an quan		75237		mixed-admission-from-simplified-20261220:156
+75202	mixed-admission-from-simplified-20261220:237	SSL证书	SSL證書	s s l zheng shu		75238		mixed-admission-from-simplified-20261220:237
+75203	mixed-admission-from-simplified-20261220:238	DNS污染	DNS污染	d n s wu ran		75239		mixed-admission-from-simplified-20261220:238
+75204	mixed-admission-from-simplified-20261220:246	IT运维	IT運維	i t yun wei		75240		mixed-admission-from-simplified-20261220:246
+75205	mixed-admission-from-simplified-20261220:261	ICC特性文件	ICC特性文件	i c c te xing wen jian		75241		mixed-admission-from-simplified-20261220:261
+75206	mixed-admission-from-simplified-20261220:279	Pre-IPO	Pre-IPO	p r e i p o		75242		mixed-admission-from-simplified-20261220:279

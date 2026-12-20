@@ -51,10 +51,14 @@ The subsequent user-supplied supplement from 補充.txt (original filename: 补�
 
 ## 英文与中英混合词加载分流
 
-完整主表保留全部原始编码及来源。发布构建按 metadata/mixed-code-routing-20261217.json 将英文与中英混合词输出到 wahoo_traditional_mixed.dict.yaml，由独立拼音翻译器及 prism 加载，避免单字母编码进入中文拼音音节表；不删除词条，不改写读音或基础词频。中文运行时表用空行保留其余记录的来源行号，混合表行号由该精确元数据关联。两表属于同一繁体基线，不应合并导入同一字典。
+完整主表保留全部原始编码及来源。发布构建按 metadata/mixed-code-routing-20261220.json 将英文与中英混合词输出到 wahoo_traditional_mixed.dict.yaml，由独立拼音翻译器及 prism 加载，避免单字母编码进入中文拼音音节表；不删除词条，不改写读音或基础词频。中文运行时表用空行保留其余记录的来源行号，混合表行号由该精确元数据关联。两表属于同一繁体基线，不应合并导入同一字典。
 
 朙月第 7998 行的「关 xiao」恢复为来源字形，保留「關 guan」，不转移词频。精确前后值见 metadata/source-character-restoration-20261217.json。
 
 ## 繁体同音候选校准
 
 对照本库原有表达及相关词组，仅调整好衰、鬼咁、唔識死、溫拿、詞元、優才、書簿、訂閲制、訂閲、説話人、掛鈎的基础词频。保留全部原词形、拼音、字典权重以及历史估值和倍率；新值为编辑估值，不是语料计数。逐词依据与精确前后值见 metadata/frequency-calibration-20261217.json。
+
+## 经授权补入简体英文与混合词
+
+2026年12月20日按用户明确要求，将简体原279条豆包英文／混合补充词用OpenCC s2t转换为繁体，保留136条已有词的词形与编码，补入其余143条。新增词的英文编码按繁体约定逐字母分隔，中文读音继承来源。基础词频仅写入 wahoo_traditional_essay.txt，与当前简体对应值一致，保留其历史来源及编辑估值属性，不作为新实测频次。原始词表来源、转换、编码调整及词频依据见 metadata/mixed-admission-from-simplified-20261220/。这批记录是独立补充，不属于朙月或雾凇上游原始记录。此前分流清单保留，当前406条混合词的加载清单见 metadata/mixed-code-routing-20261220.json；所有既有许可与署名保留。

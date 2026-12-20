@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "frequency-migration-20261219",
+  "baseline": "simplified",
+  "authorization": "用户要求将简体旧权重迁入独立词频表，主表只保留特定读音的百分比权重，其他字段留空。",
+  "parent_commit": "5f4f87afe080cfdc84f863e0c71535ad9aa0f58b",
+  "frequency_source": "wahoo_main原固定权重；同词取最大值，保留原估值属性",
+  "essay": "wahoo_simplified_essay.txt",
+  "percentage_policy": "仅旧读音权重小于同词最大值时填写百分比；百分比=旧读音权重/同词最大值*100，按小数点后18位四舍六入五成双；最大值及相同值留空，隐含100%。不是各读音概率占比，不要求各读音之和为100%。",
+  "parent_dictionary_header": "# Wahoo Lexicon main working dictionary: initialized from fourth batch.\n# Record data: Rime Ice baseline and separately attributed user-prepared supplements.\n# SPDX-License-Identifier: GPL-3.0-only\n# See NOTICE.md, manifest.json and provenance.tsv.\n---\nname: wahoo_main\nversion: \"2026.12.15\"\nsort: by_weight\nuse_preset_vocabulary: false\ncolumns:\n  - text\n  - code\n  - weight\n...\n",
+  "changes_suffix": ",\n  \"frequency_migrations\": [\n  {\n    \"id\": \"frequency-migration-20261219\",\n    \"operation\": \"move_existing_simplified_weights_to_independent_vocabulary\",\n    \"records\": \"metadata/frequency-migration-20261219/records.tsv.gz\",\n    \"source_lock\": \"metadata/frequency-migration-20261219/source.lock.json\",\n    \"rule\": \"同词最大旧权重作为基础词频；低于基值的读音按旧值/基值乘100换算百分比，其余字段留空。保留旧值的来源和人工估值性质，不引入Rime essay数值。\"\n  }\n]\n}\n",
+  "records": "records.tsv.gz",
+  "records_sha256": "cdd22074a4ce65553428cbf20e1e459536cc6a73ada5e5616d43d00ed0af6c7e",
+  "files": {
+    "wahoo_main.dict.yaml": {
+      "before_sha256": "22c24e9015439ae020669b27b4bc7557ba47410b84d986104023f7bc63b8afbf",
+      "after_sha256": "17175b7a5337b80ea8df13a9867ea3145e3e639aefa41db03a8778c18815e8d8",
+      "hash_scope": "file"
+    },
+    "provenance.tsv.gz": {
+      "before_sha256": "12793a391c82ebe5798d0f5a722b78cf4deb5b550fd809eb73a34651548a0959",
+      "after_sha256": "f1ee895c8c568b72318b895e1744f988aa15e5fca9101eda180eb0a6fb62e95d",
+      "hash_scope": "decompressed"
+    },
+    "changes.json.gz": {
+      "before_sha256": "9e33e18aeaeeb124edf75065994c2bc208b503a3dfffd17f57d1c021773f9d8d",
+      "after_sha256": "c58708963b753c989dfcc7cc5b3e9b97da40291fc6a2174dd5fc527a03ebf075",
+      "hash_scope": "decompressed"
+    }
+  },
+  "essay_sha256": "041a2c438550d4bfd805aabefaab7321a1cd56a00ccb32c11ea20be2d5cba74c"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "wahoo-exact-weight-revision-v1",
+  "id": "zero-weight-percentage-20261220",
+  "baseline": "traditional",
+  "reason": "用户明确要求将繰 zao的固定零权重改为百分比零权重；保留读音及零值，不调整其他读音或基础词频。",
+  "records": [
+    {
+      "text": "繰",
+      "code": "zao",
+      "weight_before": "0",
+      "weight_after": "0%",
+      "source_path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "source_line": 22430,
+      "source_weight": "0"
+    }
+  ],
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "29cf32c17a7bafe742aa95eac8f3cb230b2e706581f833f872c4083089642d41",
+      "after_sha256": "d5d24efa7e07fa0e6a7ce862b15d147dfba9b3f8ef73dc8c340708d644ea851c",
+      "edits": [
+        {
+          "line": 21253,
+          "before": "繰\tzao\t0\n",
+          "after": "繰\tzao\t0%\n"
+        }
+      ]
+    },
+    "provenance.tsv": {
+      "before_sha256": "f9c8627dff5d0ed268444d0ce7a18f44a432ac5d7dd7ffc05b68eebf1ba9012c",
+      "after_sha256": "7ebb16fbc1022399af5ae8068c9e0f28d92d3ffb729f2ef96b9989e615475652",
+      "edits": [
+        {
+          "line": 21218,
+          "before": "21217\t22430\t繰\t繰\tzao\t0\t21253\t21266\t\n",
+          "after": "21217\t22430\t繰\t繰\tzao\t0%\t21253\t21266\tzero-weight-percentage-20261220\n"
+        }
+      ]
+    }
+  },
+  "essay_sha256": "2a2ffa21f0143bad048c8abc5135e2b0a128d83b6b6da9966714287a0456d442"
+}
