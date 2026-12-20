@@ -55,6 +55,8 @@ python tools/build.py --check
 
 - `dist/wahoo_core.dict.yaml`：字典名改为 `wahoo_core`，增加来源说明；词条内容不变，文本行尾统一为 LF。
 - `dist/essay.txt`：配套上游预设词汇和频次数据，逐字节保留。
+- `dist/LICENSE`、`dist/licenses/GPL-3.0.txt`：LGPL 第3版及其引用的 GPL 第3版全文。
+- `dist/AUTHORS.*.txt`、`dist/NOTICE.md`、`dist/sources.lock.json`：原始作者声明、修改说明和来源获取信息。
 - `reports/baseline.json`：统计、输出哈希及已知限制。
 
 `--check` 可在本地检查提交的产物是否与固定输入完全一致。
@@ -75,11 +77,12 @@ translator:
 ## 目录
 
 ```text
+candidates/          简体/繁体主词库工作副本、历史候选、逐条来源与许可全文
 data/upstream/       原样上游数据、许可和作者声明
-sources.lock.json    上游提交号、路径、校验值
+sources.lock.json    初始朙月基线的上游提交号、路径和校验值
 tools/build.py       可重复构建与结构校验
-dist/                供试验使用的生成数据
-reports/             构建生成的统计报告
+dist/                历史朙月基线生成数据及配套许可、作者和来源材料
+reports/             构建时本地生成，不随仓库分发
 licenses/            GPL 补充许可全文
 NOTICE.md            来源、修改与许可范围
 CONTRIBUTING.md      数据贡献和纠错规则
