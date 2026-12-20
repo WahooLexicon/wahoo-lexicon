@@ -80,7 +80,8 @@ translator:
 candidates/          简体/繁体主词库工作副本、历史候选、逐条来源与许可全文
 data/upstream/       原样上游数据、许可和作者声明
 sources.lock.json    初始朙月基线的上游提交号、路径和校验值
-tools/build.py       可重复构建与结构校验
+tools/build_release.py  正式简体/繁体发行包构建入口
+tools/build.py          历史朙月基线构建与结构校验
 dist/                历史朙月基线生成数据及配套许可、作者和来源材料
 reports/             构建时本地生成，不随仓库分发
 licenses/            GPL 补充许可全文
