@@ -344,7 +344,18 @@ def build(destination):
                            'essay.provenance.tsv、changes.json、review_changes.json 及 metadata/ 下各补充批次。'
                            '其中 metadata/ 保存历史来源锁和转换记录，历史路径及哈希指向当时快照；'
                            'manifest.json 描述当前工作副本，发布文件以根目录 build-manifest.json 为准。')
+            license_scope = (
+                '本包简体主词库、英文／混合词分流表及配套 wahoo_simplified_essay.txt 以雾凇拼音为基线，'
+                '适用 GPL-3.0-only（仅 GNU GPL 第3版），许可全文见本包 LICENSE。'
+                '仓库根目录的 LGPL 声明不替代上述简体数据许可；其他第三方材料保留各自许可和署名。'
+                if baseline == 'simplified' else
+                '本包繁体朙月基线词库及配套 wahoo_traditional_essay.txt 沿用 LGPL 第3版，'
+                '许可全文见本包 LICENSE，GPL 第3版全文见 licenses/GPL-3.0.txt；'
+                '其他第三方材料保留各自许可和署名。'
+            )
             write(folder/'README.md', f'''# Wahoo Lexicon v{version} · {label}
+
+{license_scope}
 
 请在独立的 Rime 用户目录中复制本包 rime/ 下的文件，重新部署并选择 wahoo_{baseline}。
 本包使用独立词频文件 wahoo_{baseline}_essay.txt。请勿覆盖日常使用的 default.custom.yaml。随包的最小测试方案关闭了用户学习和补全。
@@ -356,6 +367,8 @@ def build(destination):
 本地构建的目标标签为 v{version}，不表示该标签已经发布。公开发布后，可从 https://github.com/WahooLexicon/wahoo-lexicon 获取对应源码。使用 Python 3.12 运行 `python tools/build_release.py --output-dir reports/release-build` 可重建两个 ZIP。
 ''')
             write(folder/'NOTICE.md', f'''# 来源与修改声明 · v{version} · {label}
+
+{license_scope}
 
 {details}
 

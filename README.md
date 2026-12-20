@@ -44,7 +44,7 @@ An open Chinese input-method lexicon based on a pinned Luna Pinyin snapshot, wit
 
 ## 构建与检查
 
-完整版本发布构建需要 Python 3.12，无第三方依赖。以下命令仅重建历史朙月基线。
+完整版本发布构建使用 Python 3.12，无第三方依赖；候选分析流程另需 OpenCC 1.4.2，依赖见 `requirements-analysis.txt`，用法见 `analysis/README.md`。以下命令仅重建历史朙月基线。
 
 ```sh
 python tools/build.py
@@ -88,9 +88,16 @@ ROADMAP.md           后续质量建设计划
 
 ## 来源与许可
 
-词典来自 [rime/rime-luna-pinyin](https://github.com/rime/rime-luna-pinyin)，配套词频来自 [rime/rime-essay](https://github.com/rime/rime-essay)。上游 LICENSE 为 LGPL 第 3 版；本项目保留原始 AUTHORS、LICENSE 和文件内致谢。详见 [NOTICE.md](NOTICE.md)。
+本仓库包含不同许可的组成部分，不能以根目录的 LGPL 许可证概括全部词库。
 
-本仓库原创代码、说明及朙月基线修改按 LGPL 第 3 版发布；第三方候选数据遵循各自声明，雾凇候选包的许可及来源见其NOTICE。根 [LICENSE](LICENSE) 是 LGPL 全文，其引用的 GPL 第 3 版全文位于 [licenses/GPL-3.0.txt](licenses/GPL-3.0.txt)。本项目不会把第三方数据重新声明为无条件授权，也不对任意闭源集成方式作合规保证。
+| 内容 | 来源与适用许可 |
+| --- | --- |
+| 简体主词库、配套 `wahoo_simplified_essay.txt` 及其发行词典 | 以雾凇拼音（iDvel/rime-ice）为基线，按 **GPL-3.0-only（仅 GNU GPL 第 3 版）** 发布；筛选、修订、拆表及词频迁移不将其改为 LGPL。见[简体来源与修改说明](candidates/wahoo_main/NOTICE.md)及[GPL 许可全文](candidates/wahoo_main/LICENSE)。 |
+| 繁体朙月基线词库及配套词频 | 来自 rime/rime-luna-pinyin 与 rime/rime-essay，沿用 **LGPL 第 3 版**；见[繁体来源与修改说明](candidates/wahoo_main_traditional/NOTICE.md)。 |
+| 本项目原创工具、说明及朙月基线修改 | 按根 [LICENSE](LICENSE) 中的 LGPL 第 3 版发布，不替代雾凇衍生数据的 GPL-3.0-only。 |
+| 其他第三方材料 | 保留各自适用许可与署名；例如规范单字映射采用 Unicode License V3。 |
+
+各部分保留上游作者声明、许可证和文件内致谢，详见 [NOTICE.md](NOTICE.md)。LGPL 引用的 GPL 第 3 版全文另见 [licenses/GPL-3.0.txt](licenses/GPL-3.0.txt)。本项目不会把第三方数据重新声明为无条件授权，也不对任意闭源集成方式作合规保证。
 
 Wahoo Lexicon 是独立词库项目，不包含万豪输入法程序代码，也不代表 Rime 官方项目。
 
