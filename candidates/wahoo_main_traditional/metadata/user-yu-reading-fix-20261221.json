@@ -1,0 +1,41 @@
+{
+  "schema": "wahoo-user-yu-reading-fix-v1",
+  "id": "user-yu-reading-fix-20261221",
+  "baseline": "traditional",
+  "reason": "按用户明确指定行号，第7300行余 tu改为xu，第7301行余 xu改为yu；分别保留原百分比0.02%、99.98%。来源为用户读音修正，不回写朙月历史原件，不改变基础词频。",
+  "unchanged_essay_sha256": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a",
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "17a8b165c91357679b8acdc18ff0a7f1af79ee47c46005a81f06fb06c8d7823a",
+      "after_sha256": "e498ad191ed4246440a5697effaac83d7cd8e0f4962b3f65e318843d7abae1d3",
+      "changes": [
+        {
+          "line": 7300,
+          "before": "余\ttu\t0.02%\n",
+          "after": "余\txu\t0.02%\n"
+        },
+        {
+          "line": 7301,
+          "before": "余\txu\t99.98%\n",
+          "after": "余\tyu\t99.98%\n"
+        }
+      ]
+    },
+    "provenance.tsv": {
+      "before_sha256": "5d96a2db40a69ca8fd8b8c43d2a0473516fce46a476d7fe8af07e095232c4556",
+      "after_sha256": "3e79a4e0e7f1eae66efd17813eef87fb3492bb490a4f3078a1140d1376d2f0e7",
+      "changes": [
+        {
+          "line": 7265,
+          "before": "7265\t7329\t余\t余\ttu\t0.02%\t7300\t7302\t\n",
+          "after": "7265\t7329\t余\t余\txu\t0.02%\t7300\t7302\t\n"
+        },
+        {
+          "line": 7266,
+          "before": "7266\t7330\t余\t余\txu\t99.98%\t7301\t7303\t\n",
+          "after": "7266\t7330\t余\t余\tyu\t99.98%\t7301\t7303\t\n"
+        }
+      ]
+    }
+  }
+}

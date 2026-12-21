@@ -1,0 +1,102 @@
+{
+  "schema": "wahoo-user-reading-frequency-removal-v1",
+  "id": "user-reading-frequency-removal-20261220",
+  "baseline": "traditional",
+  "reason": "用户在已说明共用词频影响后明确要求，删除籲 a、確 jiao、臺 si、業 qiu及其权重字段，并删除四字共用基础词频。其他读音保留，不恢复吁、确、台、业；其余读音现在属于明确批准的无基础词频记录，不填零或默认值。",
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "1617937d37c070018847f88e829a95405ac3f5e9f99fe91575009911ff2c4181",
+      "after_sha256": "9b94bd87d469e695ade87d5cde05c2195ef92727145b68349e56e8f0e178d855",
+      "removed": [
+        {
+          "line": 6873,
+          "raw": "業\tqiu\n"
+        },
+        {
+          "line": 8645,
+          "raw": "臺\tsi\t1%\n"
+        },
+        {
+          "line": 8672,
+          "raw": "籲\ta\t5%\n"
+        },
+        {
+          "line": 19527,
+          "raw": "確\tjiao\t0%\n"
+        }
+      ]
+    },
+    "wahoo_traditional_essay.txt": {
+      "before_sha256": "9d5eb9915302647fd9267f42f0afaf1779768ddda69ee05951be6f32f8ebafc2",
+      "after_sha256": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a",
+      "removed": [
+        {
+          "line": 15384,
+          "raw": "業\t6408\n"
+        },
+        {
+          "line": 78621,
+          "raw": "臺\t11268\n"
+        },
+        {
+          "line": 79132,
+          "raw": "籲\t820\n"
+        },
+        {
+          "line": 291170,
+          "raw": "確\t1695\n"
+        }
+      ]
+    },
+    "provenance.tsv": {
+      "before_sha256": "9212a932db84776b51d7d1734244a8d3177692c7f4bdca999d5f89553b670b9a",
+      "after_sha256": "dab19cdc244c574d555e1ee7d069526ab0e40a8ff61226b9cf266408e7484d68",
+      "removed": [
+        {
+          "line": 6838,
+          "raw": "6837\t6894\t业\t業\tqiu\t\t6873\t6874\t\n"
+        },
+        {
+          "line": 8610,
+          "raw": "8609\t8806\t台\t臺\tsi\t1%\t8645\t8647\t\n"
+        },
+        {
+          "line": 8637,
+          "raw": "8636\t8833\t吁\t籲\ta\t5%\t8672\t8674\t\n"
+        },
+        {
+          "line": 19492,
+          "raw": "19491\t20582\t确\t確\tjiao\t0%\t19527\t19540\t\n"
+        }
+      ],
+      "shift_output_lines_after_deleting": [
+        6873,
+        8645,
+        8672,
+        19527
+      ]
+    },
+    "essay.provenance.tsv": {
+      "before_sha256": "b317b6a131b9a7db5d6b07fa5cdd9f5f2a8eb4bdc8dc41a314fa62bede9dd757",
+      "after_sha256": "f7ba402343fddf5c5390f8144ca541bcdbbc1b318b0afeea1838aee53767edc2",
+      "removed": [
+        {
+          "line": 15385,
+          "raw": "15384\t15414,224991\t業\t業\t6408\n"
+        },
+        {
+          "line": 78622,
+          "raw": "78621\t78847,333490\t臺\t臺\t11268\n"
+        },
+        {
+          "line": 79133,
+          "raw": "79132\t79358,306597\t籲\t籲\t820\n"
+        },
+        {
+          "line": 291171,
+          "raw": "291170\t292576,293138\t確\t確\t1695\n"
+        }
+      ]
+    }
+  }
+}

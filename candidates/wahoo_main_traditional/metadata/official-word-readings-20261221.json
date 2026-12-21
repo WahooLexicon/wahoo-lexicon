@@ -1,0 +1,521 @@
+{
+  "schema": "wahoo-official-word-readings-v1",
+  "id": "official-word-readings-20261221",
+  "baseline": "traditional",
+  "reason": "继续执行已验证的整词编码方案；只追加19词，基础频率和单字修订保持不变。",
+  "essay_source": {
+    "path": "data/upstream/essay/essay.txt",
+    "sha256": "4a98ecb5eb6e1ca4d8fdb13c13610679f6993af0fbc02e98e1a05b4e8b7653b8",
+    "commit": "d66bbe56e9a48dc54032fc6bbb514fb9a805b603",
+    "repository": "https://github.com/rime/rime-essay"
+  },
+  "records": [
+    {
+      "text": "天台",
+      "code": "tian tai",
+      "weight": "",
+      "base_frequency": "1155",
+      "dictionary_line": 75247,
+      "source_id": "official-word-readings-20261221:1",
+      "original_essay": {
+        "line": 112188,
+        "raw": "天台\t1155"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "天台",
+        "pinyin": "tiān tái",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%8F%B0&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=52923&q=1&word=%E5%8F%B0",
+        "page_sha256": "394e0cdb9aded9dfe9cf958b6184a751d29c3958c9a399d1ac935eacb6733307",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "tian yi"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "天台山",
+      "code": "tian tai shan",
+      "weight": "",
+      "base_frequency": "604",
+      "dictionary_line": 75248,
+      "source_id": "official-word-readings-20261221:2",
+      "original_essay": {
+        "line": 112191,
+        "raw": "天台山\t604"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "天台山",
+        "pinyin": "tiān tái shān",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%8F%B0&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=52926&q=1&word=%E5%8F%B0",
+        "page_sha256": "394e0cdb9aded9dfe9cf958b6184a751d29c3958c9a399d1ac935eacb6733307",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "tian yi shan"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "天台縣",
+      "code": "tian tai xian",
+      "weight": "",
+      "base_frequency": "592",
+      "dictionary_line": 75249,
+      "source_id": "official-word-readings-20261221:3",
+      "original_essay": {
+        "line": 112192,
+        "raw": "天台縣\t592"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "天台縣",
+        "pinyin": "tiān tái xiàn",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%8F%B0&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=52925&q=1&word=%E5%8F%B0",
+        "page_sha256": "394e0cdb9aded9dfe9cf958b6184a751d29c3958c9a399d1ac935eacb6733307",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "tian yi xian"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "淳于",
+      "code": "chun yu",
+      "weight": "",
+      "base_frequency": "572",
+      "dictionary_line": 75250,
+      "source_id": "official-word-readings-20261221:4",
+      "original_essay": {
+        "line": 249220,
+        "raw": "淳于\t572"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "淳于",
+        "pinyin": "chún yú",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=126353&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "chun xu"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "于右任",
+      "code": "yu you ren",
+      "weight": "",
+      "base_frequency": "531",
+      "dictionary_line": 75251,
+      "source_id": "official-word-readings-20261221:5",
+      "original_essay": {
+        "line": 23183,
+        "raw": "于右任\t531"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "于右任",
+        "pinyin": "yú yòu rèn",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=163105&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "xu you ren"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "天台宗",
+      "code": "tian tai zong",
+      "weight": "",
+      "base_frequency": "518",
+      "dictionary_line": 75252,
+      "source_id": "official-word-readings-20261221:6",
+      "original_essay": {
+        "line": 112190,
+        "raw": "天台宗\t518"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "天台宗",
+        "pinyin": "tiān tái zōng",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%8F%B0&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=52927&q=1&word=%E5%8F%B0",
+        "page_sha256": "394e0cdb9aded9dfe9cf958b6184a751d29c3958c9a399d1ac935eacb6733307",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "tian yi zong"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "于斌",
+      "code": "yu bin",
+      "weight": "",
+      "base_frequency": "486",
+      "dictionary_line": 75253,
+      "source_id": "official-word-readings-20261221:7",
+      "original_essay": {
+        "line": 23221,
+        "raw": "于斌\t486"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "于斌",
+        "pinyin": "yú bīn",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=163094&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "xu bin"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "于于",
+      "code": "yu yu",
+      "weight": "",
+      "base_frequency": "486",
+      "dictionary_line": 75254,
+      "source_id": "official-word-readings-20261221:8",
+      "original_essay": {
+        "line": 23170,
+        "raw": "于于\t486"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "于于",
+        "pinyin": "yú yú",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=163106&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "xu xu"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "于徐",
+      "code": "yu xu",
+      "weight": "",
+      "base_frequency": "436",
+      "dictionary_line": 75255,
+      "source_id": "official-word-readings-20261221:9",
+      "original_essay": {
+        "line": 23209,
+        "raw": "于徐\t436"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "于徐",
+        "pinyin": "yú xú",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=163101&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "xu xu"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "友于",
+      "code": "you yu",
+      "weight": "",
+      "base_frequency": "411",
+      "dictionary_line": 75256,
+      "source_id": "official-word-readings-20261221:10",
+      "original_essay": {
+        "line": 74380,
+        "raw": "友于\t411"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "友于",
+        "pinyin": "yǒu yú",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=154162&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "you xu"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "淳于髡",
+      "code": "chun yu kun",
+      "weight": "",
+      "base_frequency": "409",
+      "dictionary_line": 75257,
+      "source_id": "official-word-readings-20261221:11",
+      "original_essay": {
+        "line": 249223,
+        "raw": "淳于髡\t409"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "淳于髡",
+        "pinyin": "chún yú kūn",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=126354&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "chun xu kun"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "淳于意",
+      "code": "chun yu yi",
+      "weight": "",
+      "base_frequency": "389",
+      "dictionary_line": 75258,
+      "source_id": "official-word-readings-20261221:12",
+      "original_essay": {
+        "line": 249221,
+        "raw": "淳于意\t389"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "淳于意",
+        "pinyin": "chún yú yì",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=126355&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "chun xu yi"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "君子于役",
+      "code": "jun zi yu yi",
+      "weight": "",
+      "base_frequency": "382",
+      "dictionary_line": 75259,
+      "source_id": "official-word-readings-20261221:13",
+      "original_essay": {
+        "line": 82490,
+        "raw": "君子于役\t382"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "君子于役",
+        "pinyin": "jūn zǐ yú yì",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=97789&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "jun zi xu yi"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "刑于",
+      "code": "xing yu",
+      "weight": "",
+      "base_frequency": "341",
+      "dictionary_line": 75260,
+      "source_id": "official-word-readings-20261221:14",
+      "original_essay": {
+        "line": 58087,
+        "raw": "刑于\t341"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "刑于",
+        "pinyin": "xíng yú",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=110631&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "xing xu"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "伊于胡底",
+      "code": "yi yu hu di",
+      "weight": "",
+      "base_frequency": "329",
+      "dictionary_line": 75261,
+      "source_id": "official-word-readings-20261221:15",
+      "original_essay": {
+        "line": 30733,
+        "raw": "伊于胡底\t329"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "伊于胡底",
+        "pinyin": "yī yú hú dǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=150227&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "yi xu hu di"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "叔于田",
+      "code": "shu yu tian",
+      "weight": "",
+      "base_frequency": "304",
+      "dictionary_line": 75262,
+      "source_id": "official-word-readings-20261221:16",
+      "original_essay": {
+        "line": 75145,
+        "raw": "叔于田\t304"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "叔于田",
+        "pinyin": "shú yú tián",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=133318&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "shu xu tian"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "天台女",
+      "code": "tian tai nv",
+      "weight": "",
+      "base_frequency": "300",
+      "dictionary_line": 75263,
+      "source_id": "official-word-readings-20261221:17",
+      "original_essay": {
+        "line": 112189,
+        "raw": "天台女\t300"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "天台女",
+        "pinyin": "tiān tái nǚ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%8F%B0&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=52924&q=1&word=%E5%8F%B0",
+        "page_sha256": "394e0cdb9aded9dfe9cf958b6184a751d29c3958c9a399d1ac935eacb6733307",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "tian yi nv"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "大叔于田",
+      "code": "da shu yu tian",
+      "weight": "",
+      "base_frequency": "231",
+      "dictionary_line": 75264,
+      "source_id": "official-word-readings-20261221:18",
+      "original_essay": {
+        "line": 108723,
+        "raw": "大叔于田\t231"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "大叔于田",
+        "pinyin": "dà shú yú tián",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%8E&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=41690&q=1&word=%E4%BA%8E",
+        "page_sha256": "e27c218f3aad43a02af6f9935395914b5304a93dd61505ccbdedbba64fe53938",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "da shu xu tian"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    },
+    {
+      "text": "劉阮上天台",
+      "code": "liu ruan shang tian tai",
+      "weight": "",
+      "base_frequency": "0",
+      "dictionary_line": 75265,
+      "source_id": "official-word-readings-20261221:19",
+      "original_essay": {
+        "line": 62942,
+        "raw": "劉阮上天台\t0"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "劉阮上天台",
+        "pinyin": "liú ruǎn shàng tiān tái",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%8F%B0&la=0&powerMode=0&sound=1",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=63657&q=1&word=%E5%8F%B0",
+        "page_sha256": "394e0cdb9aded9dfe9cf958b6184a751d29c3958c9a399d1ac935eacb6733307",
+        "scope": "完全相同词形的列表拼音；未以空正文详情页面作为证据，不声称穷尽所有义项或地域读音。"
+      },
+      "previous_automatic_codes": [
+        "liu ruan shang tian yi"
+      ],
+      "selection_reason": "依整词拼音来源明确编码，取代仅由单字自动生成的路径；保留所有单字记录和基础词频。"
+    }
+  ],
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "1fbecc2f16ab6e2c4cfaa07733c74e15f1cf345b96d2a16fd9f1c236307f22d2",
+      "after_sha256": "cf6dbb3f4c0eeebe52ebb21a4d68e091140e65a5573072b6e5a6861c4ccb94ce",
+      "appended": "天台\ttian tai\n天台山\ttian tai shan\n天台縣\ttian tai xian\n淳于\tchun yu\n于右任\tyu you ren\n天台宗\ttian tai zong\n于斌\tyu bin\n于于\tyu yu\n于徐\tyu xu\n友于\tyou yu\n淳于髡\tchun yu kun\n淳于意\tchun yu yi\n君子于役\tjun zi yu yi\n刑于\txing yu\n伊于胡底\tyi yu hu di\n叔于田\tshu yu tian\n天台女\ttian tai nv\n大叔于田\tda shu yu tian\n劉阮上天台\tliu ruan shang tian tai\n"
+    },
+    "provenance.tsv": {
+      "before_sha256": "c0543b41778f82a8ec38a5c2b97d3c897bf96357ebb38b2f196ddd82412c6a7e",
+      "after_sha256": "55bfeaa934893781e9ace1279b14d5a05e19017a2e2c918337d7c6789650da57",
+      "appended": "75215\tofficial-word-readings-20261221:1\t天台\t天台\ttian tai\t\t75247\t\tofficial-word-readings-20261221:1\n75216\tofficial-word-readings-20261221:2\t天台山\t天台山\ttian tai shan\t\t75248\t\tofficial-word-readings-20261221:2\n75217\tofficial-word-readings-20261221:3\t天台縣\t天台縣\ttian tai xian\t\t75249\t\tofficial-word-readings-20261221:3\n75218\tofficial-word-readings-20261221:4\t淳于\t淳于\tchun yu\t\t75250\t\tofficial-word-readings-20261221:4\n75219\tofficial-word-readings-20261221:5\t于右任\t于右任\tyu you ren\t\t75251\t\tofficial-word-readings-20261221:5\n75220\tofficial-word-readings-20261221:6\t天台宗\t天台宗\ttian tai zong\t\t75252\t\tofficial-word-readings-20261221:6\n75221\tofficial-word-readings-20261221:7\t于斌\t于斌\tyu bin\t\t75253\t\tofficial-word-readings-20261221:7\n75222\tofficial-word-readings-20261221:8\t于于\t于于\tyu yu\t\t75254\t\tofficial-word-readings-20261221:8\n75223\tofficial-word-readings-20261221:9\t于徐\t于徐\tyu xu\t\t75255\t\tofficial-word-readings-20261221:9\n75224\tofficial-word-readings-20261221:10\t友于\t友于\tyou yu\t\t75256\t\tofficial-word-readings-20261221:10\n75225\tofficial-word-readings-20261221:11\t淳于髡\t淳于髡\tchun yu kun\t\t75257\t\tofficial-word-readings-20261221:11\n75226\tofficial-word-readings-20261221:12\t淳于意\t淳于意\tchun yu yi\t\t75258\t\tofficial-word-readings-20261221:12\n75227\tofficial-word-readings-20261221:13\t君子于役\t君子于役\tjun zi yu yi\t\t75259\t\tofficial-word-readings-20261221:13\n75228\tofficial-word-readings-20261221:14\t刑于\t刑于\txing yu\t\t75260\t\tofficial-word-readings-20261221:14\n75229\tofficial-word-readings-20261221:15\t伊于胡底\t伊于胡底\tyi yu hu di\t\t75261\t\tofficial-word-readings-20261221:15\n75230\tofficial-word-readings-20261221:16\t叔于田\t叔于田\tshu yu tian\t\t75262\t\tofficial-word-readings-20261221:16\n75231\tofficial-word-readings-20261221:17\t天台女\t天台女\ttian tai nv\t\t75263\t\tofficial-word-readings-20261221:17\n75232\tofficial-word-readings-20261221:18\t大叔于田\t大叔于田\tda shu yu tian\t\t75264\t\tofficial-word-readings-20261221:18\n75233\tofficial-word-readings-20261221:19\t劉阮上天台\t劉阮上天台\tliu ruan shang tian tai\t\t75265\t\tofficial-word-readings-20261221:19\n"
+    }
+  },
+  "unchanged_essay_sha256": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a"
+}

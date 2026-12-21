@@ -1,13 +1,14 @@
 {
   "package": "wahoo_main",
-  "version": "2026.12.20",
+  "version": "2026.12.21",
   "status": "working_copy_unreleased",
   "baseline": "simplified",
   "parent_package": "wahoo_ice_batch4",
   "dictionary_data_sources": [
     "iDvel/rime-ice",
     "doubao-simplified-20261215",
-    "doubao-20261215:explicit-t2s-mixed-admission"
+    "doubao-20261215:explicit-t2s-mixed-admission",
+    "user-request:arrow-admission-20261220"
   ],
   "comparison_only_sources": [
     "rime/rime-luna-pinyin",
@@ -102,8 +103,8 @@
       "bytes": 412
     },
     "NOTICE.md": {
-      "sha256": "a1da481d189a9aa771dc8eac562aac658a5a7c90539ae9be98c1beffd5fe4c28",
-      "bytes": 7782
+      "sha256": "2663444da30a8e5f5b88cf3fd9c6af0996cd58946192498e60bc5722d0f45d31",
+      "bytes": 9704
     },
     "parent-snapshot.lock.json": {
       "sha256": "7376a0465b749fba10fc5c3c4acc80402133adffafa754cda6f8986dee78ab9b",
@@ -126,8 +127,8 @@
       "bytes": 412
     },
     "wahoo_main.dict.yaml": {
-      "sha256": "cb9e6ccd0215c80ac4b2393ac8af23945e1d59c948b0318560d6aeb816f27e10",
-      "bytes": 15852795
+      "sha256": "a072f4b685c152d1291ad9a8742d6e0ca74ad2b62673b4fcad5a9aaa5aabfaa7",
+      "bytes": 4024533
     },
     "metadata/batch6-admission/LICENSE": {
       "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
@@ -158,8 +159,8 @@
       "bytes": 12287497
     },
     "provenance.tsv.gz": {
-      "sha256": "22181160100c7b18741b4af08a6121ad9123bf4a46c33d6f4ec099c6da53caf0",
-      "bytes": 18391196
+      "sha256": "ab52ff5e895943077fb10eebe769314c4ebe236a0437c1f1376286e90d00a6cc",
+      "bytes": 18403798
     },
     "metadata/doubao-simplified-20261215/entries.tsv": {
       "sha256": "216d4ed0dd1010e474c905701325751f834b9a4658658f11eccc2266586f7983",
@@ -190,8 +191,8 @@
       "bytes": 889
     },
     "wahoo_simplified_essay.txt": {
-      "sha256": "7676665f45cfbf506da786a6b28182c9c720d501a18fe3f7271b2e1f7b6f97f8",
-      "bytes": 9684163
+      "sha256": "ae122fce64571f028fa8b8c594363e08380017266a76a8c56cef48cbf891c45d",
+      "bytes": 9684183
     },
     "metadata/frequency-migration-20261219/records.tsv.gz": {
       "sha256": "cdd22074a4ce65553428cbf20e1e459536cc6a73ada5e5616d43d00ed0af6c7e",
@@ -228,6 +229,26 @@
     "metadata/mixed-code-routing-20261220.json": {
       "sha256": "dee17c1d9f40634684fe9c39423e9278bdf6de23232adc49aaa50d964ae7341d",
       "bytes": 359390
+    },
+    "metadata/arrow-admission-20261220.json": {
+      "sha256": "7df444c4c0578c86aa80582f31674e0ac04a4d708cba361a2d7db054cf7abe3b",
+      "bytes": 3598
+    },
+    "metadata/mixed-code-routing-arrows-20261220.json": {
+      "sha256": "0c8dd9f2404c8fa17913263879282cf6e7531ef717f6d8ff9f7d988a7bb97884",
+      "bytes": 359561
+    },
+    "metadata/equivalent-compaction-20261221/source.lock.json": {
+      "sha256": "840dfccfddf3d496c48d8f2f2af62192b757cc1d415b08ad6225e479ef28588c",
+      "bytes": 1655
+    },
+    "metadata/equivalent-compaction-20261221/records.tsv.gz": {
+      "sha256": "cef2ae0d85e4ece377e4231daaf4e33f3775a006a828df5db1475986d683f305",
+      "bytes": 8304538
+    },
+    "metadata/mixed-code-routing-compaction-20261221.json": {
+      "sha256": "a89e1a42d35615d77f5a8c3895fdb710a251fca088491901e2b71610944ef723",
+      "bytes": 408982
     }
   },
   "admission_sources": [
@@ -240,7 +261,8 @@
     "doubao-simplified-20261215",
     "numeric-pinyin-aliases-20261216",
     "wahoo_ice_8105",
-    "mixed-admission-20261220"
+    "mixed-admission-20261220",
+    "arrow-admission-20261220"
   ],
   "uncompressed": {
     "changes.json": {
@@ -248,12 +270,14 @@
       "bytes": 270044429
     },
     "provenance.tsv": {
-      "sha256": "8cb6afb3d8228db91c6551d5c6c91820443f6cd18a012936756c6485945bcf8f",
-      "bytes": 141680582
+      "sha256": "0c1c3c657b0d4b5cbd74b9919eb202aaaa7d6dbb24370a421c014f46750104d7",
+      "bytes": 141680894
     }
   },
   "essay": "wahoo_simplified_essay.txt",
   "frequency_policy": "metadata/frequency-migration-20261219/source.lock.json",
   "character_integration": "metadata/character-integration-20261219/source.lock.json",
-  "mixed_admission": "metadata/mixed-admission-20261220/source.lock.json"
+  "mixed_admission": "metadata/mixed-admission-20261220/source.lock.json",
+  "symbol_admission": "metadata/arrow-admission-20261220.json",
+  "equivalent_compaction": "metadata/equivalent-compaction-20261221/source.lock.json"
 }

@@ -3,7 +3,7 @@ import mixed_runtime
 import re
 from collections import defaultdict
 
-ROUTING_METADATA = 'metadata/mixed-code-routing-20261220.json'
+ROUTING_METADATA = 'metadata/mixed-code-routing-compaction-20261221.json'
 MIXED_NAME = 'wahoo_simplified_mixed'
 
 

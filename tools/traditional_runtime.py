@@ -1,7 +1,7 @@
 """本体系混合词的独立运行配置与精确分流接口。"""
 import mixed_runtime
 
-ROUTING_METADATA = 'metadata/mixed-code-routing-20261220.json'
+ROUTING_METADATA = 'metadata/mixed-code-routing-shan-reading-20261221.json'
 MIXED_NAME = 'wahoo_traditional_mixed'
 
 

@@ -5,6 +5,7 @@ import hashlib
 import io
 import json
 import re
+import symbol_admission
 
 METADATA = 'metadata/mixed-admission-20261220'
 DICTIONARY = 'wahoo_main.dict.yaml'
@@ -18,7 +19,8 @@ def sha(data):
 
 def read_bytes(package, name):
     data = (package / name).read_bytes()
-    return gzip.decompress(data) if name.endswith('.gz') else data
+    data = gzip.decompress(data) if name.endswith('.gz') else data
+    return symbol_admission.restore_parent(package, name, data)
 
 
 def source_lock(package):
@@ -31,6 +33,7 @@ def records(package):
 
 def restore_parent(package, name, data):
     """撤销本轮追加及词频覆盖；历史阶段输入留给各自来源锁验证。"""
+    data = symbol_admission.restore_parent(package, name, data)
     if not (package / METADATA / 'source.lock.json').exists():
         return data
     spec = source_lock(package)['files'].get(name)
@@ -136,8 +139,7 @@ def validate(package):
                 or not re.fullmatch('[a-z]+(?: [a-z]+)*', row[1])
                 or len(row) == 3 and (not row[2].endswith('%') or row[2] == '100%')):
             raise ValueError('主库含无效编码、数字文本或权重字段')
-    from simplified_frequency import read_frequency
-    frequency = read_frequency(package / ESSAY)
+    frequency = {t: int(w) for t, w in (line.split('\t') for line in read_bytes(package, ESSAY).decode('utf-8').splitlines())}
     words = {r[0] for r in readings}
     if words - frequency.keys() != {'呣'} or frequency.keys() - words:
         raise ValueError('当前词频覆盖有未声明缺失或多余词')

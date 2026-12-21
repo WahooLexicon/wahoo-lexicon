@@ -238,7 +238,7 @@ vocabulary: wahoo_traditional_essay
 㓪	lang
 㓭	she
 㓯	li
-劃	hua	99.94%
+劃	hua
 㓱	shu
 㓱	tou
 㓲	pian
@@ -6842,7 +6842,7 @@ vocabulary: wahoo_traditional_essay
 丄	shang
 丅	xia
 丆	han
-萬	mo	0.02%
+万	mo
 萬	wan
 丈	zhang
 三	sa	0%
@@ -6870,8 +6870,7 @@ vocabulary: wahoo_traditional_essay
 丗	shi
 丘	qiu
 丙	bing
-業	qiu
-業	ye	100%
+業	ye	100.00%
 叢	cong
 東	dong
 絲	si
@@ -6928,9 +6927,9 @@ vocabulary: wahoo_traditional_essay
 乇	mao	0%
 乇	tuo	29.47%
 乇	zhe	70.53%
-麼	ma	0.04%
-麼	me	99.93%
-麼	yao	98.93%
+麼	ma	0.05%
+麼	me	95.50%
+么	yao
 义	cha	99%
 義	yi
 乊	yi
@@ -7020,8 +7019,8 @@ vocabulary: wahoo_traditional_essay
 二	er
 亍	chu	100%
 亍	yu	0%
-於	xu	0%
-於	yu	100%
+于	xu
+於	yu	100.00%
 虧	kui
 虧	xu
 虧	yu
@@ -7101,7 +7100,7 @@ vocabulary: wahoo_traditional_essay
 仄	ze
 僅	fu	100%
 僅	jin
-僕	fu
+仆	fu
 僕	pu
 仇	chou	83.84%
 仇	qiu	16.16%
@@ -7173,8 +7172,8 @@ vocabulary: wahoo_traditional_essay
 仴	wan
 仵	wu
 件	jian
-價	jia	99.98%
-價	jie	0.02%
+價	jia	100.00%
+价	jie
 仸	yao
 仹	feng
 仺	cang
@@ -7289,7 +7288,7 @@ vocabulary: wahoo_traditional_essay
 佐	zuo
 佑	you
 佒	yang
-體	ben
+体	ben
 體	ti
 佔	zhan
 何	he
@@ -7298,8 +7297,8 @@ vocabulary: wahoo_traditional_essay
 佗	tuo
 佘	she	100%
 佘	yu	0%
-餘	tu	0%
-餘	xu	0%
+余	xu	0.02%
+余	yu	99.98%
 餘	yu
 佚	yi
 佛	bi	0%
@@ -7769,8 +7768,8 @@ vocabulary: wahoo_traditional_essay
 僶	min
 僷	ye
 僸	jin
-價	ga	0%
-價	shu	0%
+價	ga	0.00%
+價	shu	0.00%
 僺	qiao
 僻	bei	0%
 僻	pi	100%
@@ -8492,10 +8491,10 @@ vocabulary: wahoo_traditional_essay
 卾	e
 卿	qing
 厀	xi
-廠	an	0.05%
+厂	an	99.95%
 廠	chang
-廠	han	99.95%
-廠	yan	0.05%
+厂	han	0.05%
+厂	yan	0.05%
 厃	wei
 厃	yan
 厃	zhan
@@ -8642,9 +8641,8 @@ vocabulary: wahoo_traditional_essay
 叭	ba
 叮	ding
 可	ke
-臺	si	1%
 臺	tai
-臺	yi	39%
+台	yi
 叱	chi
 史	shi
 右	you
@@ -8653,8 +8651,8 @@ vocabulary: wahoo_traditional_essay
 叵	ju	0%
 叵	po	100%
 叵	pou	0%
-葉	xie	100%
-葉	ye	99%
+叶	xie
+葉	ye	99.00%
 號	hao
 司	si
 嘆	tan
@@ -8669,12 +8667,11 @@ vocabulary: wahoo_traditional_essay
 叿	hong
 吀	xiang
 吀	yang
-籲	a	5%
-籲	xu	90.45%
+吁	xu
 籲	yu
 吂	mang
 喫	chi
-喫	ji
+吃	ji
 各	ge
 吅	lin
 吅	song
@@ -11850,20 +11847,20 @@ vocabulary: wahoo_traditional_essay
 幯	jie
 幰	xian
 幱	lan
-幹	gan	100%
+幹	gan	100.00%
 平	ping
 年	nian
 幵	jian	95%
 幵	qian	5%
 幷	bing
 幸	xing
-幹	han	0%
+幹	han	0.00%
 幺	yao
 幻	huan
 幼	you
 幽	you
 廣	guang
-廣	yan	100%
+广	yan
 庀	pi
 庁	ting
 庂	ze
@@ -12003,8 +12000,8 @@ vocabulary: wahoo_traditional_essay
 廾	gong
 廾	nian
 廿	nian
-開	jian	95%
-開	kai
+開	jian	0%
+開	kai	95%
 開	qian	5%
 弁	bian
 弁	pan
@@ -12151,7 +12148,7 @@ vocabulary: wahoo_traditional_essay
 彾	ling
 彿	fu
 往	wang
-徵	zheng	96%
+徵	zheng	95.00%
 徂	cu
 徃	wang
 徑	jing
@@ -12213,7 +12210,7 @@ vocabulary: wahoo_traditional_essay
 徳	de
 徴	zheng
 徴	zhi
-徵	zhi	4%
+徵	zhi	4.00%
 徶	bie
 德	de
 徸	zhong
@@ -14089,7 +14086,7 @@ vocabulary: wahoo_traditional_essay
 斺	xie
 斻	hang
 斻	kang
-於	wu	0%
+於	wu	0.00%
 施	shi	100%
 施	yi	0%
 斾	pei
@@ -14524,16 +14521,16 @@ vocabulary: wahoo_traditional_essay
 札	zha
 朮	shu	20%
 朮	zhu	80%
-術	shu	100%
-術	zhu	80%
+術	shu	99.98%
+术	zhu
 朰	mu
 朱	shu	0%
 朱	zhu	100%
 朲	ren
 朳	ba
-樸	piao	50%
+朴	piao
 樸	po	0.63%
-樸	pu
+樸	pu	99.37%
 朵	duo
 朶	duo
 朷	dao
@@ -14732,7 +14729,7 @@ vocabulary: wahoo_traditional_essay
 柚	you	100%
 柚	zhu	0%
 柛	shen
-櫃	gui
+櫃	gui	99.30%
 櫃	ju	0.70%
 柝	tuo
 柞	ze
@@ -15183,7 +15180,7 @@ vocabulary: wahoo_traditional_essay
 楫	ji
 楬	jie
 楬	qia
-業	nie	0%
+業	nie	0.00%
 楮	chu
 楯	dun
 楯	shun
@@ -16375,8 +16372,8 @@ vocabulary: wahoo_traditional_essay
 涉	she
 涊	nian
 涋	tu
-湧	chong
-湧	yong
+湧	chong	0.02%
+湧	yong	99.98%
 涍	xiao
 涎	xian
 涎	yan
@@ -19524,7 +19521,6 @@ vocabulary: wahoo_traditional_essay
 硫	liu
 硬	ying
 硭	mang
-確	jiao	0%
 確	que
 硰	cuo
 硰	sha
@@ -19927,8 +19923,8 @@ vocabulary: wahoo_traditional_essay
 秊	nian
 秋	qiu
 秌	qiu
-種	chong
-種	zhong
+種	chong	0.02%
+種	zhong	99.98%
 秎	fen
 秏	hao
 秐	yun
@@ -22064,8 +22060,8 @@ vocabulary: wahoo_traditional_essay
 膸	wei
 膹	fen
 膺	ying
-羶	dan
-羶	tan
+膻	dan	0.00%
+膻	shan	100.00%
 膼	gua
 膼	zhua
 膾	hui
@@ -22433,7 +22429,7 @@ vocabulary: wahoo_traditional_essay
 苶	nie
 苷	gan
 苸	hu
-蘋	ping	99%
+蘋	ping	99.00%
 苺	mei
 苻	fu
 苼	sheng
@@ -22818,7 +22814,7 @@ vocabulary: wahoo_traditional_essay
 葆	bao
 葇	rou
 葈	xi
-葉	she	1%
+葉	she	1.00%
 葊	an
 葋	qu
 葌	jian
@@ -23316,7 +23312,7 @@ vocabulary: wahoo_traditional_essay
 蘅	heng
 蘈	tui
 蘉	mang
-蘋	pin	1%
+蘋	pin	1.00%
 蘌	yu
 蘍	xun
 蘎	ji
@@ -23417,7 +23413,7 @@ vocabulary: wahoo_traditional_essay
 虩	xi
 虪	shu
 蟲	chong
-蟲	hui	0%
+虫	hui
 虯	jiu
 虯	qiu
 虭	diao
@@ -23999,7 +23995,7 @@ vocabulary: wahoo_traditional_essay
 衏	yuan
 衑	ling
 衒	xuan
-術	sui	0%
+術	sui	0.02%
 銜	xian
 衕	tong
 衖	long
@@ -25956,7 +25952,7 @@ vocabulary: wahoo_traditional_essay
 辝	ci
 辭	ci
 闢	bi	50%
-闢	pi
+闢	pi	50%
 辠	zui
 辡	bian
 辢	la
@@ -26069,8 +26065,8 @@ vocabulary: wahoo_traditional_essay
 迿	xun
 退	tui
 送	song
-適	gua
-適	kuo
+适	gua	0.02%
+适	kuo	99.98%
 適	shi	99.88%
 逃	tao
 逄	pang
@@ -27832,7 +27828,7 @@ vocabulary: wahoo_traditional_essay
 霆	ting
 震	zhen
 霈	pei
-黴	mei	100%
+黴	mei	100.00%
 霊	ling
 霋	qi
 霌	zhou
@@ -29678,7 +29674,7 @@ vocabulary: wahoo_traditional_essay
 麶	li
 麷	feng
 麻	ma
-麼	mo	1%
+麼	mo	3.45%
 麾	hao
 麾	hui
 麾	mao
@@ -29743,7 +29739,7 @@ vocabulary: wahoo_traditional_essay
 黰	zhen
 黱	dai
 黳	yi
-黴	hui	0%
+黴	hui	0.00%
 黵	dan
 黸	lu
 黹	zhi
@@ -75240,3 +75236,105 @@ DNS污染	d n s wu ran
 IT運維	i t yun wei
 ICC特性文件	i c c te xing wen jian
 Pre-IPO	p r e i p o
+→	jian tou
+←	jian tou
+徵	cheng	1.00%
+開始	kai shi
+專業	zhuan ye
+企業	qi ye
+于丹	yu dan
+新余	xin yu
+天台	tian tai
+天台山	tian tai shan
+天台縣	tian tai xian
+淳于	chun yu
+于右任	yu you ren
+天台宗	tian tai zong
+于斌	yu bin
+于于	yu yu
+于徐	yu xu
+友于	you yu
+淳于髡	chun yu kun
+淳于意	chun yu yi
+君子于役	jun zi yu yi
+刑于	xing yu
+伊于胡底	yi yu hu di
+叔于田	shu yu tian
+天台女	tian tai nv
+大叔于田	da shu yu tian
+劉阮上天台	liu ruan shang tian tai
+阿里	a li
+公里	gong li
+小丑	xiao chou
+批准	pi zhun
+皇后	huang hou
+佣金	yong jin
+游泳	you yong
+征服	zheng fu
+傢伙	jia huo
+划算	hua suan
+若干	ruo gan
+天后	tian hou
+干涉	gan she
+太后	tai hou
+上游	shang you
+下游	xia you
+倒霉	dao mei
+岩石	yan shi
+夸克	kua ke
+千里	qian li
+里程	li cheng
+云云	yun yun
+不划算	bu hua suan
+里程碑	li cheng bei
+平方公里	ping fang gong li
+划船	hua chuan
+北斗	bei dou
+征途	zheng tu
+王后	wang hou
+尼采	ni cai
+游泳池	you yong chi
+香格里拉	xiang ge li la
+中游	zhong you
+游牧民族	you mu min zu
+文采	wen cai
+伙食	huo shi
+肥皂	fei zao
+里昂	li ang
+相干	xiang gan
+茶几	cha ji
+馬德里	ma de li
+岳父	yue fu
+人云亦云	ren yun yi yun
+征程	zheng cheng
+岳母	yue mu
+影后	ying hou
+占卜	zhan bu
+百里	bai li
+故里	gu li
+漏斗	lou dou
+興高采烈	xing gao cai lie
+不知所云	bu zhi suo yun
+游牧	you mu
+香皂	xiang zao
+千里馬	qian li ma
+斯里蘭卡	si li lan ka
+占星	zhan xing
+神采	shen cai
+吉凶	ji xiong
+斗篷	dou peng
+准予	zhun yu
+神采飛揚	shen cai fei yang
+后羿	hou yi
+拮据	jie ju
+里斯本	li si ben
+游水	you shui
+里人	li ren
+泰斗	tai dou
+精采	jing cai
+辟邪	bi xie
+辟邪	pi xie
+八里	ba li
+肥皂劇	fei zao ju
+北里	bei li
+伙食費	huo shi fei

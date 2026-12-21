@@ -1,0 +1,150 @@
+{
+  "schema": "wahoo-explicit-word-readings-v1",
+  "id": "explicit-word-readings-20261221",
+  "baseline": "traditional",
+  "reason": "按用户要求推进词库优化，为已有词频词显式指定整词读音；独立保存逐条来源，不改变单字字形、拼音、百分比或基础词频。",
+  "sources": {
+    "luna-pinyin": {
+      "path": "data/upstream/luna-pinyin/luna_pinyin.dict.yaml",
+      "sha256": "a44e6061c776cdf5cd79be76613c7b3b6393c96d6897f4d03a6d247384a918b0",
+      "commit": "84685a7e7793e43278ca29368977b79d74d37a03",
+      "repository": "https://github.com/rime/rime-luna-pinyin"
+    },
+    "essay": {
+      "path": "data/upstream/essay/essay.txt",
+      "sha256": "4a98ecb5eb6e1ca4d8fdb13c13610679f6993af0fbc02e98e1a05b4e8b7653b8",
+      "commit": "d66bbe56e9a48dc54032fc6bbb514fb9a805b603",
+      "repository": "https://github.com/rime/rime-essay"
+    }
+  },
+  "records": [
+    {
+      "text": "開始",
+      "code": "kai shi",
+      "weight": "",
+      "base_frequency": "195561",
+      "dictionary_line": 75242,
+      "source_id": "explicit-word-readings-20261221:1",
+      "original_essay": {
+        "line": 407154,
+        "raw": "開始\t195561"
+      },
+      "character_evidence": [
+        {
+          "line": 29724,
+          "raw": "開\tkai"
+        },
+        {
+          "line": 10758,
+          "raw": "始\tshi"
+        }
+      ],
+      "selection_reason": "以固定朙月基线同词编译的唯一读音为来源参照，经本轮编辑判断显式指定整词编码，避免罕见字音自动挂入本词；不修改任何单字记录。"
+    },
+    {
+      "text": "專業",
+      "code": "zhuan ye",
+      "weight": "",
+      "base_frequency": "165885",
+      "dictionary_line": 75243,
+      "source_id": "explicit-word-readings-20261221:2",
+      "original_essay": {
+        "line": 131259,
+        "raw": "專業\t165885"
+      },
+      "character_evidence": [
+        {
+          "line": 11489,
+          "raw": "專\tzhuan"
+        },
+        {
+          "line": 15849,
+          "raw": "業\tye\t100%"
+        }
+      ],
+      "selection_reason": "以固定朙月基线同词编译的唯一读音为来源参照，经本轮编辑判断显式指定整词编码，避免罕见字音自动挂入本词；不修改任何单字记录。"
+    },
+    {
+      "text": "企業",
+      "code": "qi ye",
+      "weight": "",
+      "base_frequency": "99836",
+      "dictionary_line": 75244,
+      "source_id": "explicit-word-readings-20261221:3",
+      "original_essay": {
+        "line": 30562,
+        "raw": "企業\t99836"
+      },
+      "character_evidence": [
+        {
+          "line": 7216,
+          "raw": "企\tqi"
+        },
+        {
+          "line": 15849,
+          "raw": "業\tye\t100%"
+        }
+      ],
+      "selection_reason": "以固定朙月基线同词编译的唯一读音为来源参照，经本轮编辑判断显式指定整词编码，避免罕见字音自动挂入本词；不修改任何单字记录。"
+    },
+    {
+      "text": "于丹",
+      "code": "yu dan",
+      "weight": "",
+      "base_frequency": "1039",
+      "dictionary_line": 75245,
+      "source_id": "explicit-word-readings-20261221:4",
+      "original_essay": {
+        "line": 23169,
+        "raw": "于丹\t1039"
+      },
+      "character_evidence": [
+        {
+          "line": 7048,
+          "raw": "于\tyu\t100%"
+        },
+        {
+          "line": 6930,
+          "raw": "丹\tdan"
+        }
+      ],
+      "selection_reason": "以固定朙月基线同词编译的唯一读音为来源参照，经本轮编辑判断显式指定整词编码，避免罕见字音自动挂入本词；不修改任何单字记录。"
+    },
+    {
+      "text": "新余",
+      "code": "xin yu",
+      "weight": "",
+      "base_frequency": "684",
+      "dictionary_line": 75246,
+      "source_id": "explicit-word-readings-20261221:5",
+      "original_essay": {
+        "line": 199779,
+        "raw": "新余\t684"
+      },
+      "character_evidence": [
+        {
+          "line": 14693,
+          "raw": "新\txin"
+        },
+        {
+          "line": 7331,
+          "raw": "余\tyu\t100%"
+        }
+      ],
+      "selection_reason": "以固定朙月基线同词编译的唯一读音为来源参照，经本轮编辑判断显式指定整词编码，避免罕见字音自动挂入本词；不修改任何单字记录。"
+    }
+  ],
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "e498ad191ed4246440a5697effaac83d7cd8e0f4962b3f65e318843d7abae1d3",
+      "after_sha256": "1fbecc2f16ab6e2c4cfaa07733c74e15f1cf345b96d2a16fd9f1c236307f22d2",
+      "appended": "開始\tkai shi\n專業\tzhuan ye\n企業\tqi ye\n于丹\tyu dan\n新余\txin yu\n"
+    },
+    "provenance.tsv": {
+      "before_sha256": "3e79a4e0e7f1eae66efd17813eef87fb3492bb490a4f3078a1140d1376d2f0e7",
+      "after_sha256": "c0543b41778f82a8ec38a5c2b97d3c897bf96357ebb38b2f196ddd82412c6a7e",
+      "appended": "75210\texplicit-word-readings-20261221:1\t開始\t開始\tkai shi\t\t75242\t\texplicit-word-readings-20261221:1\n75211\texplicit-word-readings-20261221:2\t專業\t專業\tzhuan ye\t\t75243\t\texplicit-word-readings-20261221:2\n75212\texplicit-word-readings-20261221:3\t企業\t企業\tqi ye\t\t75244\t\texplicit-word-readings-20261221:3\n75213\texplicit-word-readings-20261221:4\t于丹\t于丹\tyu dan\t\t75245\t\texplicit-word-readings-20261221:4\n75214\texplicit-word-readings-20261221:5\t新余\t新余\txin yu\t\t75246\t\texplicit-word-readings-20261221:5\n"
+    }
+  },
+  "unchanged_essay_sha256": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a"
+}

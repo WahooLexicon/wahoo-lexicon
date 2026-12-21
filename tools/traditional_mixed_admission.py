@@ -4,6 +4,7 @@ import hashlib
 import io
 import json
 import re
+import symbol_admission
 
 METADATA = 'metadata/mixed-admission-from-simplified-20261220'
 DICTIONARY = 'wahoo_main_traditional.dict.yaml'
@@ -12,6 +13,10 @@ ESSAY = 'wahoo_traditional_essay.txt'
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def read_bytes(package, name):
+    return symbol_admission.restore_parent(package, name, (package / name).read_bytes())
 
 
 def source_lock(package):
@@ -23,6 +28,7 @@ def records(package):
 
 
 def restore_parent(package, name, data):
+    data = symbol_admission.restore_parent(package, name, data)
     if not (package / METADATA / 'source.lock.json').exists():
         return data
     spec = source_lock(package)['files'].get(name)
@@ -40,7 +46,7 @@ def validate(package):
         raise ValueError('繁体混合词逐条记录哈希不一致')
     parent = {}
     for name, spec in lock['files'].items():
-        data = (package / name).read_bytes()
+        data = read_bytes(package, name)
         if sha(data) != spec['after_sha256'] or len(data) != spec['after_bytes']:
             raise ValueError('繁体混合词输出文件与来源锁不一致：' + name)
         parent[name] = restore_parent(package, name, data)
@@ -51,9 +57,9 @@ def validate(package):
         raise ValueError('本批应恰好覆盖原简体279个不同词形')
     old = parent[DICTIONARY].decode('utf-8').splitlines()
     old_words = {r.split('\t')[0] for r in old[old.index('...')+1:]}
-    lines = (package / DICTIONARY).read_text(encoding='utf-8').splitlines()
+    lines = read_bytes(package, DICTIONARY).decode('utf-8').splitlines()
     old_frequency = dict(r.split('\t') for r in parent[ESSAY].decode('utf-8').splitlines())
-    essay_lines = (package / ESSAY).read_text(encoding='utf-8').splitlines()
+    essay_lines = read_bytes(package, ESSAY).decode('utf-8').splitlines()
     frequency = dict(r.split('\t') for r in essay_lines)
     if len(frequency) != len(essay_lines):
         raise ValueError('繁体词频存在重复文本')
@@ -81,12 +87,12 @@ def validate(package):
             raise ValueError('未知准入操作')
     if len(added) != 143:
         raise ValueError('本批应追加143词')
-    if parent[DICTIONARY] + ''.join(r['output_record']+'\n' for r in added).encode('utf-8') != (package/DICTIONARY).read_bytes():
+    if parent[DICTIONARY] + ''.join(r['output_record']+'\n' for r in added).encode('utf-8') != read_bytes(package, DICTIONARY):
         raise ValueError('主库发生准入范围外的修改')
-    if parent[ESSAY] + ''.join(r['converted_text']+'\t'+str(r['frequency']['value'])+'\n' for r in added).encode('utf-8') != (package/ESSAY).read_bytes():
+    if parent[ESSAY] + ''.join(r['converted_text']+'\t'+str(r['frequency']['value'])+'\n' for r in added).encode('utf-8') != read_bytes(package, ESSAY):
         raise ValueError('词频发生准入范围外的修改')
     for name in ['provenance.tsv', 'essay.provenance.tsv']:
-        data = (package/name).read_bytes()
+        data = read_bytes(package, name)
         header = parent[name].split(b'\n',1)[0] + b'\n'
         subset = list(csv.DictReader(io.StringIO((header+data[len(parent[name]):]).decode('utf-8')),delimiter='\t'))
         if len(subset) != len(added):

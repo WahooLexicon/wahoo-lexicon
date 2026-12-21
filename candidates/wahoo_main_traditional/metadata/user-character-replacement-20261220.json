@@ -1,0 +1,510 @@
+{
+  "schema": "wahoo-user-character-replacement-v1",
+  "id": "user-character-replacement-20261220",
+  "baseline": "traditional",
+  "reason": "按用户审核表精确替换23条读音的18种字形；保留当前拼音与权重，不批量替换其他读音或词语，不移动或新增基础词频。",
+  "source_table": {
+    "name": "替换字形.md",
+    "sha256": "3c47b10eb1eeaf542094bdcbef7be692c77a48f86c1b1414c1d56c6a1eacc6e1"
+  },
+  "records": [
+    {
+      "review_id": "R001",
+      "source_line": 6866,
+      "source_text": "万",
+      "before_text": "萬",
+      "after_text": "万",
+      "code": "mo",
+      "weight": "0.02%",
+      "historical_weight_reference": "0.02%",
+      "dictionary_line": 6845
+    },
+    {
+      "review_id": "R009",
+      "source_line": 6955,
+      "source_text": "么",
+      "before_text": "麼",
+      "after_text": "么",
+      "code": "yao",
+      "weight": "98.93%",
+      "historical_weight_reference": "98.93%",
+      "dictionary_line": 6932
+    },
+    {
+      "review_id": "R010",
+      "source_line": 7047,
+      "source_text": "于",
+      "before_text": "於",
+      "after_text": "于",
+      "code": "xu",
+      "weight": "0%",
+      "historical_weight_reference": "0%",
+      "dictionary_line": 7022
+    },
+    {
+      "review_id": "R013",
+      "source_line": 7131,
+      "source_text": "仆",
+      "before_text": "僕",
+      "after_text": "仆",
+      "code": "fu",
+      "weight": "",
+      "historical_weight_reference": "",
+      "dictionary_line": 7103
+    },
+    {
+      "review_id": "R016",
+      "source_line": 7204,
+      "source_text": "价",
+      "before_text": "價",
+      "after_text": "价",
+      "code": "jie",
+      "weight": "0.02%",
+      "historical_weight_reference": "99.98%",
+      "dictionary_line": 7176
+    },
+    {
+      "review_id": "R018",
+      "source_line": 7320,
+      "source_text": "体",
+      "before_text": "體",
+      "after_text": "体",
+      "code": "ben",
+      "weight": "",
+      "historical_weight_reference": "",
+      "dictionary_line": 7291
+    },
+    {
+      "review_id": "R020",
+      "source_line": 7329,
+      "source_text": "余",
+      "before_text": "餘",
+      "after_text": "余",
+      "code": "tu",
+      "weight": "0%",
+      "historical_weight_reference": "0%",
+      "dictionary_line": 7300
+    },
+    {
+      "review_id": "R021",
+      "source_line": 7330,
+      "source_text": "余",
+      "before_text": "餘",
+      "after_text": "余",
+      "code": "xu",
+      "weight": "0%",
+      "historical_weight_reference": "0%",
+      "dictionary_line": 7301
+    },
+    {
+      "review_id": "R030",
+      "source_line": 8645,
+      "source_text": "厂",
+      "before_text": "廠",
+      "after_text": "厂",
+      "code": "an",
+      "weight": "0.05%",
+      "historical_weight_reference": "0.05%",
+      "dictionary_line": 8494
+    },
+    {
+      "review_id": "R032",
+      "source_line": 8647,
+      "source_text": "厂",
+      "before_text": "廠",
+      "after_text": "厂",
+      "code": "han",
+      "weight": "99.95%",
+      "historical_weight_reference": "99.95%",
+      "dictionary_line": 8496
+    },
+    {
+      "review_id": "R033",
+      "source_line": 8648,
+      "source_text": "厂",
+      "before_text": "廠",
+      "after_text": "厂",
+      "code": "yan",
+      "weight": "0.05%",
+      "historical_weight_reference": "0.05%",
+      "dictionary_line": 8497
+    },
+    {
+      "review_id": "R036",
+      "source_line": 8808,
+      "source_text": "台",
+      "before_text": "臺",
+      "after_text": "台",
+      "code": "yi",
+      "weight": "39%",
+      "historical_weight_reference": "39%",
+      "dictionary_line": 8645
+    },
+    {
+      "review_id": "R037",
+      "source_line": 8817,
+      "source_text": "叶",
+      "before_text": "葉",
+      "after_text": "叶",
+      "code": "xie",
+      "weight": "100%",
+      "historical_weight_reference": "100%",
+      "dictionary_line": 8654
+    },
+    {
+      "review_id": "R040",
+      "source_line": 8834,
+      "source_text": "吁",
+      "before_text": "籲",
+      "after_text": "吁",
+      "code": "xu",
+      "weight": "90.45%",
+      "historical_weight_reference": "90.45%",
+      "dictionary_line": 8670
+    },
+    {
+      "review_id": "R043",
+      "source_line": 8838,
+      "source_text": "吃",
+      "before_text": "喫",
+      "after_text": "吃",
+      "code": "ji",
+      "weight": "",
+      "historical_weight_reference": "",
+      "dictionary_line": 8674
+    },
+    {
+      "review_id": "R053",
+      "source_line": 12269,
+      "source_text": "广",
+      "before_text": "廣",
+      "after_text": "广",
+      "code": "yan",
+      "weight": "100%",
+      "historical_weight_reference": "100%",
+      "dictionary_line": 11863
+    },
+    {
+      "review_id": "R063",
+      "source_line": 15163,
+      "source_text": "术",
+      "before_text": "術",
+      "after_text": "术",
+      "code": "zhu",
+      "weight": "80%",
+      "historical_weight_reference": "80%",
+      "dictionary_line": 14525
+    },
+    {
+      "review_id": "R064",
+      "source_line": 15169,
+      "source_text": "朴",
+      "before_text": "樸",
+      "after_text": "朴",
+      "code": "piao",
+      "weight": "50%",
+      "historical_weight_reference": "50%",
+      "dictionary_line": 14531
+    },
+    {
+      "review_id": "R082",
+      "source_line": 23464,
+      "source_text": "膻",
+      "before_text": "羶",
+      "after_text": "膻",
+      "code": "dan",
+      "weight": "",
+      "historical_weight_reference": "",
+      "dictionary_line": 22063
+    },
+    {
+      "review_id": "R084",
+      "source_line": 23466,
+      "source_text": "膻",
+      "before_text": "羶",
+      "after_text": "膻",
+      "code": "tan",
+      "weight": "",
+      "historical_weight_reference": "",
+      "dictionary_line": 22064
+    },
+    {
+      "review_id": "R089",
+      "source_line": 24949,
+      "source_text": "虫",
+      "before_text": "蟲",
+      "after_text": "虫",
+      "code": "hui",
+      "weight": "0%",
+      "historical_weight_reference": "0%",
+      "dictionary_line": 23416
+    },
+    {
+      "review_id": "R092",
+      "source_line": 28042,
+      "source_text": "适",
+      "before_text": "適",
+      "after_text": "适",
+      "code": "gua",
+      "weight": "",
+      "historical_weight_reference": "",
+      "dictionary_line": 26068
+    },
+    {
+      "review_id": "R093",
+      "source_line": 28043,
+      "source_text": "适",
+      "before_text": "適",
+      "after_text": "适",
+      "code": "kuo",
+      "weight": "",
+      "historical_weight_reference": "",
+      "dictionary_line": 26069
+    }
+  ],
+  "unchanged_essay_sha256": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a",
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "9b94bd87d469e695ade87d5cde05c2195ef92727145b68349e56e8f0e178d855",
+      "after_sha256": "55c989b47ab78b26a1dc9cea50e6a6a80a54c572110e575a8c00d18cf246ef79",
+      "changes": [
+        {
+          "line": 6845,
+          "before": "萬\tmo\t0.02%\n",
+          "after": "万\tmo\t0.02%\n"
+        },
+        {
+          "line": 6932,
+          "before": "麼\tyao\t98.93%\n",
+          "after": "么\tyao\t98.93%\n"
+        },
+        {
+          "line": 7022,
+          "before": "於\txu\t0%\n",
+          "after": "于\txu\t0%\n"
+        },
+        {
+          "line": 7103,
+          "before": "僕\tfu\n",
+          "after": "仆\tfu\n"
+        },
+        {
+          "line": 7176,
+          "before": "價\tjie\t0.02%\n",
+          "after": "价\tjie\t0.02%\n"
+        },
+        {
+          "line": 7291,
+          "before": "體\tben\n",
+          "after": "体\tben\n"
+        },
+        {
+          "line": 7300,
+          "before": "餘\ttu\t0%\n",
+          "after": "余\ttu\t0%\n"
+        },
+        {
+          "line": 7301,
+          "before": "餘\txu\t0%\n",
+          "after": "余\txu\t0%\n"
+        },
+        {
+          "line": 8494,
+          "before": "廠\tan\t0.05%\n",
+          "after": "厂\tan\t0.05%\n"
+        },
+        {
+          "line": 8496,
+          "before": "廠\than\t99.95%\n",
+          "after": "厂\than\t99.95%\n"
+        },
+        {
+          "line": 8497,
+          "before": "廠\tyan\t0.05%\n",
+          "after": "厂\tyan\t0.05%\n"
+        },
+        {
+          "line": 8645,
+          "before": "臺\tyi\t39%\n",
+          "after": "台\tyi\t39%\n"
+        },
+        {
+          "line": 8654,
+          "before": "葉\txie\t100%\n",
+          "after": "叶\txie\t100%\n"
+        },
+        {
+          "line": 8670,
+          "before": "籲\txu\t90.45%\n",
+          "after": "吁\txu\t90.45%\n"
+        },
+        {
+          "line": 8674,
+          "before": "喫\tji\n",
+          "after": "吃\tji\n"
+        },
+        {
+          "line": 11863,
+          "before": "廣\tyan\t100%\n",
+          "after": "广\tyan\t100%\n"
+        },
+        {
+          "line": 14525,
+          "before": "術\tzhu\t80%\n",
+          "after": "术\tzhu\t80%\n"
+        },
+        {
+          "line": 14531,
+          "before": "樸\tpiao\t50%\n",
+          "after": "朴\tpiao\t50%\n"
+        },
+        {
+          "line": 22063,
+          "before": "羶\tdan\n",
+          "after": "膻\tdan\n"
+        },
+        {
+          "line": 22064,
+          "before": "羶\ttan\n",
+          "after": "膻\ttan\n"
+        },
+        {
+          "line": 23416,
+          "before": "蟲\thui\t0%\n",
+          "after": "虫\thui\t0%\n"
+        },
+        {
+          "line": 26068,
+          "before": "適\tgua\n",
+          "after": "适\tgua\n"
+        },
+        {
+          "line": 26069,
+          "before": "適\tkuo\n",
+          "after": "适\tkuo\n"
+        }
+      ]
+    },
+    "provenance.tsv": {
+      "before_sha256": "dab19cdc244c574d555e1ee7d069526ab0e40a8ff61226b9cf266408e7484d68",
+      "after_sha256": "50977c5e204bd92542c298032f176a451ff26edb361f59d1d33290a7328087a3",
+      "changes": [
+        {
+          "line": 6810,
+          "before": "6809\t6866\t万\t萬\tmo\t0.02%\t6845\t6846\t\n",
+          "after": "6809\t6866\t万\t万\tmo\t0.02%\t6845\t6846\t\n"
+        },
+        {
+          "line": 6897,
+          "before": "6897\t6955\t么\t麼\tyao\t98.93%\t6932\t6934\t\n",
+          "after": "6897\t6955\t么\t么\tyao\t98.93%\t6932\t6934\t\n"
+        },
+        {
+          "line": 6987,
+          "before": "6987\t7047\t于\t於\txu\t0%\t7022\t7024\t\n",
+          "after": "6987\t7047\t于\t于\txu\t0%\t7022\t7024\t\n"
+        },
+        {
+          "line": 7068,
+          "before": "7068\t7131\t仆\t僕\tfu\t\t7103\t7105\t\n",
+          "after": "7068\t7131\t仆\t仆\tfu\t\t7103\t7105\t\n"
+        },
+        {
+          "line": 7141,
+          "before": "7141\t7204,7844\t價\t價\tjie\t0.02%\t7176\t7178\t\n",
+          "after": "7141\t7204,7844\t價\t价\tjie\t0.02%\t7176\t7178\t\n"
+        },
+        {
+          "line": 7256,
+          "before": "7256\t7320\t体\t體\tben\t\t7291\t7293\t\n",
+          "after": "7256\t7320\t体\t体\tben\t\t7291\t7293\t\n"
+        },
+        {
+          "line": 7265,
+          "before": "7265\t7329\t余\t餘\ttu\t0%\t7300\t7302\t\n",
+          "after": "7265\t7329\t余\t余\ttu\t0%\t7300\t7302\t\n"
+        },
+        {
+          "line": 7266,
+          "before": "7266\t7330\t余\t餘\txu\t0%\t7301\t7303\t\n",
+          "after": "7266\t7330\t余\t余\txu\t0%\t7301\t7303\t\n"
+        },
+        {
+          "line": 8459,
+          "before": "8459\t8645\t厂\t廠\tan\t0.05%\t8494\t8497\t\n",
+          "after": "8459\t8645\t厂\t厂\tan\t0.05%\t8494\t8497\t\n"
+        },
+        {
+          "line": 8461,
+          "before": "8461\t8647\t厂\t廠\than\t99.95%\t8496\t8499\t\n",
+          "after": "8461\t8647\t厂\t厂\than\t99.95%\t8496\t8499\t\n"
+        },
+        {
+          "line": 8462,
+          "before": "8462\t8648\t厂\t廠\tyan\t0.05%\t8497\t8500\t\n",
+          "after": "8462\t8648\t厂\t厂\tyan\t0.05%\t8497\t8500\t\n"
+        },
+        {
+          "line": 8610,
+          "before": "8611\t8808\t台\t臺\tyi\t39%\t8645\t8649\t\n",
+          "after": "8611\t8808\t台\t台\tyi\t39%\t8645\t8649\t\n"
+        },
+        {
+          "line": 8619,
+          "before": "8620\t8817\t叶\t葉\txie\t100%\t8654\t8658\t\n",
+          "after": "8620\t8817\t叶\t叶\txie\t100%\t8654\t8658\t\n"
+        },
+        {
+          "line": 8635,
+          "before": "8637\t8834\t吁\t籲\txu\t90.45%\t8670\t8675\t\n",
+          "after": "8637\t8834\t吁\t吁\txu\t90.45%\t8670\t8675\t\n"
+        },
+        {
+          "line": 8639,
+          "before": "8641\t8838\t吃\t喫\tji\t\t8674\t8679\t\n",
+          "after": "8641\t8838\t吃\t吃\tji\t\t8674\t8679\t\n"
+        },
+        {
+          "line": 11828,
+          "before": "11830\t12269\t广\t廣\tyan\t100%\t11863\t11873\t\n",
+          "after": "11830\t12269\t广\t广\tyan\t100%\t11863\t11873\t\n"
+        },
+        {
+          "line": 14490,
+          "before": "14492\t15163\t术\t術\tzhu\t80%\t14525\t14536\t\n",
+          "after": "14492\t15163\t术\t术\tzhu\t80%\t14525\t14536\t\n"
+        },
+        {
+          "line": 14496,
+          "before": "14498\t15169\t朴\t樸\tpiao\t50%\t14531\t14542\t\n",
+          "after": "14498\t15169\t朴\t朴\tpiao\t50%\t14531\t14542\t\n"
+        },
+        {
+          "line": 22028,
+          "before": "22031\t23464\t膻\t羶\tdan\t\t22063\t22080\t\n",
+          "after": "22031\t23464\t膻\t膻\tdan\t\t22063\t22080\t\n"
+        },
+        {
+          "line": 22029,
+          "before": "22032\t23466\t膻\t羶\ttan\t\t22064\t22081\t\n",
+          "after": "22032\t23466\t膻\t膻\ttan\t\t22064\t22081\t\n"
+        },
+        {
+          "line": 23381,
+          "before": "23384\t24949\t虫\t蟲\thui\t0%\t23416\t23436\t\n",
+          "after": "23384\t24949\t虫\t虫\thui\t0%\t23416\t23436\t\n"
+        },
+        {
+          "line": 26033,
+          "before": "26036\t28042\t适\t適\tgua\t\t26068\t26091\t\n",
+          "after": "26036\t28042\t适\t适\tgua\t\t26068\t26091\t\n"
+        },
+        {
+          "line": 26034,
+          "before": "26037\t28043\t适\t適\tkuo\t\t26069\t26092\t\n",
+          "after": "26037\t28043\t适\t适\tkuo\t\t26069\t26092\t\n"
+        }
+      ]
+    }
+  }
+}

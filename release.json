@@ -9,12 +9,13 @@
     "sources-8105.lock.json": "11ba5bef55f5bbc03778afd2802103b5096e6ee7c967367108e18159666a2507",
     "candidates/wahoo_ice_8105/manifest.json": "7825338a2c3132f3b4b7721e5736a152393f44fb9208c0352d0bdd7412eca7fa",
     "data/upstream/rime-ice-chars/NOTICE.md": "4724e178c674528bc3fc89a144d741911f732e5f1b21b71c1574c77b769f2c81",
-    "candidates/wahoo_main/manifest.json": "f4b4b21f3bc9d5b36152de360d0d598e23f86d7d94a7e282f2cfd28df08ffcfe",
-    "candidates/wahoo_main_traditional/manifest.json": "f7e177513ae26170305f0be060dd793f584e7b374bcd8ddf1dc77eb0fadf0c14"
+    "candidates/wahoo_main/manifest.json": "14dc257d20d02d7ed4b6e8efb299ae76e3dbe755a6f14769c6862f38a6f40ab4",
+    "candidates/wahoo_main_traditional/manifest.json": "f0500195f708aba3a2ab98c698f1fbd85e3faef11b4cd1c09382d8463c851fd4",
+    "runtime/lua/wahoo_mixed.lua": "16936341fcfebc5645189df8c171e7f9e868fec05b445692e0bec503b1913a49"
   },
   "dictionary_payload_sha256": {
-    "luna": "fb81f20c654aac7a280432dae4362e59cd4acf7ba3e0a266d8880a19a3d274a3",
-    "wahoo_main": "dcfa2bb67182cc7aa570a0e980b028a1848ae3c4fe41fdd2040c5695321eda92"
+    "luna": "5a23c93d9d7b096b9586a84273bca14360c3187c8bd701eacb62893ff72fc41d",
+    "wahoo_main": "36eec5fa08bf37bba7d3fb69cd1732528dc13d8d2c89156d5d2f3bb34d65b06b"
   },
   "baseline_policy": {
     "traditional": "luna",
@@ -24,7 +25,7 @@
     "automatic_script_conversion": false,
     "cross_baseline_weight_merge": false
   },
-  "essay_sha256": "f8f54035bf16b66b3c06ce9692b761febdcd9dc8bc4c2fdf95ae6222084c8690",
+  "essay_sha256": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a",
   "traditional_preparation": {
     "source": "luna",
     "text_conversion": "OpenCC s2t",

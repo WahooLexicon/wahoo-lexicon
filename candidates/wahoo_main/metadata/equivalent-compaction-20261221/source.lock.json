@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "equivalent-compaction-20261221",
+  "baseline": "simplified",
+  "operation": "普通词条改由本体系词频在编译时生成；单音节、特定读音权重、混合词和排序保护记录继续显式维护。",
+  "dictionary": {
+    "before_sha256": "649a9ce0c518e60e573041953d1284e13d5ceb03eba05abe53e79697e0f8545f",
+    "after_sha256": "a072f4b685c152d1291ad9a8742d6e0ca74ad2b62673b4fcad5a9aaa5aabfaa7"
+  },
+  "parent_header": "# Wahoo Lexicon main working dictionary: initialized from fourth batch.\n# Record data: Rime Ice baseline and separately attributed user-prepared supplements.\n# SPDX-License-Identifier: GPL-3.0-only\n# See NOTICE.md, manifest.json and provenance.tsv.\n---\nname: wahoo_main\nversion: \"2026.12.15\"\nsort: by_weight\nvocabulary: wahoo_simplified_essay\n...\n",
+  "records_sha256": "cef2ae0d85e4ece377e4231daaf4e33f3775a006a828df5db1475986d683f305",
+  "counts": {
+    "explicit_records": 136679,
+    "preset_records": 480478,
+    "preset_texts": 479817,
+    "frequency_texts": 614966
+  },
+  "unchanged_files": {
+    "wahoo_simplified_essay.txt": "ae122fce64571f028fa8b8c594363e08380017266a76a8c56cef48cbf891c45d",
+    "provenance.tsv.gz": "ab52ff5e895943077fb10eebe769314c4ebe236a0437c1f1376286e90d00a6cc",
+    "changes.json.gz": "de8eb96753f841d504d5a03f101e5339711314cc37da342d4ffe2f78578f767f"
+  },
+  "provenance_mapping": {
+    "historical_file": "provenance.tsv.gz",
+    "historical_line_column": "output_line",
+    "ledger_parent_column": "parent_line",
+    "ledger_current_column": "current_line",
+    "preset_current_line": "无显式行；文本、完整读音及词频保留"
+  }
+}

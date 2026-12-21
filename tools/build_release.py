@@ -15,6 +15,15 @@ import traditional_runtime
 import simplified_runtime
 import traditional_mixed_admission
 import simplified_frequency
+import symbol_admission
+import traditional_user_removal
+import traditional_character_replacement
+import traditional_percentage_update
+import traditional_reading_update
+import traditional_word_readings
+import traditional_official_readings
+import traditional_missing_readings
+import traditional_shan_reading
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGES = {'traditional': ['luna'], 'simplified': ['wahoo_main']}
@@ -55,12 +64,12 @@ def version_dictionary(text, name, version):
 
 def schema(baseline, version):
     dependencies = f'  dependencies: [wahoo_{baseline}_mixed]\n'
-    translators = 'script_translator, script_translator@mixed_words'
+    translators = 'script_translator, lua_translator@*wahoo_mixed'
     algebra = ('  algebra:\n    - abbrev/^([a-z]).+$/$1/\n'
                '    - abbrev/^([zcs]h).+$/$1/\n')
     mixed = (f"\nmixed_words:\n  dictionary: wahoo_{baseline}_mixed\n"
              f"  prism: wahoo_{baseline}_mixed\n  enable_user_dict: false\n"
-             "  enable_sentence: false\n  enable_completion: false\n"
+             "  enable_completion: false\n"
              "  initial_quality: 1\n")
     return f'''schema:
   schema_id: wahoo_{baseline}
@@ -83,6 +92,13 @@ menu:
 {mixed}'''
 
 
+def copy_runtime(folder, lock):
+    """复制经过来源锁校验的混合词组句拦截模块。"""
+    name = 'runtime/lua/wahoo_mixed.lua'
+    trial.check_file(ROOT, name, lock['inputs'][name])
+    copy(ROOT/name, folder/'rime/lua/wahoo_mixed.lua')
+
+
 def zip_tree(folder, archive):
     # Fixed timestamps and mode make archives independent of build time and host.
     with zipfile.ZipFile(archive, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
@@ -96,6 +112,11 @@ def zip_tree(folder, archive):
 
 
 SIMPLIFIED_SUPPLEMENT_METADATA = (
+    'metadata/equivalent-compaction-20261221/source.lock.json',
+    'metadata/equivalent-compaction-20261221/records.tsv.gz',
+    'metadata/mixed-code-routing-arrows-20261220.json',
+    symbol_admission.METADATA,
+    'metadata/mixed-code-routing-20261220.json',
     simplified_runtime.ROUTING_METADATA,
     'metadata/mixed-admission-20261220/records.json',
     'metadata/mixed-admission-20261220/source.lock.json',
@@ -137,6 +158,7 @@ def copy_main(folder, lock):
         raise ValueError('Invalid simplified main dictionary')
     for name, entry in manifest['artifacts'].items():
         trial.check_file(source, name, entry['sha256'])
+    symbol_admission.validate(source)
     simplified_frequency.validate(source)
     check_numeric_text_policy(source/'wahoo_main.dict.yaml', dictionary=True)
     check_numeric_text_policy(source/'wahoo_simplified_essay.txt')
@@ -167,6 +189,28 @@ def copy_main(folder, lock):
 
 # Explicit asset allowlist: analysis reports are never release inputs.
 TRADITIONAL_METADATA = (
+    traditional_shan_reading.METADATA,
+    "metadata/mixed-code-routing-missing-words-20261221.json",
+    traditional_missing_readings.METADATA,
+    "metadata/mixed-code-routing-official-words-20261221.json",
+    traditional_official_readings.METADATA,
+    "metadata/mixed-code-routing-explicit-words-20261221.json",
+    traditional_word_readings.METADATA,
+    "metadata/mixed-code-routing-yu-reading-fix-20261221.json",
+    traditional_reading_update.YU_METADATA,
+    "metadata/mixed-code-routing-reading-update-20261221.json",
+    traditional_reading_update.METADATA,
+    "metadata/mixed-code-routing-four-percent-clear-20261220.json",
+    traditional_percentage_update.FOLLOWUP_METADATA,
+    "metadata/mixed-code-routing-percentage-update-20261220.json",
+    traditional_percentage_update.METADATA,
+    "metadata/mixed-code-routing-character-replacement-20261220.json",
+    traditional_character_replacement.METADATA,
+    "metadata/mixed-code-routing-user-removal-20261220.json",
+    traditional_user_removal.METADATA,
+    "metadata/mixed-code-routing-arrows-20261220.json",
+    symbol_admission.METADATA,
+    'metadata/mixed-code-routing-20261220.json',
     'metadata/mixed-code-routing-20261217.json',
     'metadata/mixed-admission-from-simplified-20261220/records.json',
     'metadata/mixed-admission-from-simplified-20261220/source.lock.json',
@@ -222,6 +266,17 @@ def copy_traditional(folder, lock):
     trial.check_file(source, 'wahoo_traditional_essay.txt', lock['essay_sha256'])
     check_numeric_text_policy(source/'wahoo_main_traditional.dict.yaml', dictionary=True)
     check_numeric_text_policy(source/'wahoo_traditional_essay.txt')
+    symbol_admission.validate(source)
+    traditional_shan_reading.validate(source)
+    traditional_missing_readings.validate(source)
+    traditional_official_readings.validate(source)
+    traditional_word_readings.validate(source)
+    traditional_reading_update.validate_yu(source)
+    traditional_reading_update.validate(source)
+    traditional_percentage_update.validate_followup(source)
+    traditional_percentage_update.validate(source)
+    traditional_character_replacement.validate(source)
+    traditional_user_removal.validate(source)
     traditional_mixed_admission.validate(source)
     for name in TRADITIONAL_METADATA:
         copy(source/name, folder/'metadata/wahoo_main_traditional'/name)
@@ -258,7 +313,7 @@ def check_payloads(folder, packages, lock):
             raise ValueError('Unexpected release payload: '+package)
 
 
-def build(destination):
+def build(destination, *, archives=True):
     lock = trial.read_json(ROOT/'release.json')
     version = lock['version']
     standard_chars.build(ROOT, check=True)
@@ -303,6 +358,7 @@ def build(destination):
                       '---\nname: wahoo_simplified\nversion: "'+version+'"\nsort: by_weight\n'
                       'vocabulary: wahoo_simplified_essay\nimport_tables:\n'+
                       ''.join('  - '+NAMES[p]+'\n' for p in packages)+'...\n')
+            copy_runtime(folder, lock)
             write(folder/'rime'/f'wahoo_{baseline}.schema.yaml', schema(baseline, version))
             write(folder/'rime/default.custom.yaml',
                   'patch:\n  schema_list:\n    - schema: wahoo_'+baseline+'\n')
@@ -313,6 +369,8 @@ def build(destination):
                 'version': version, 'baseline': baseline, 'source': 'luna' if baseline == 'traditional' else 'ice',
                 'schema': 'wahoo_'+baseline, 'dictionaries': names,
                 'automatic_script_conversion': False, 'cross_baseline_loading': False,
+                'runtime_requirements': ['librime-lua：支持模块自动加载及Component.ScriptTranslator'],
+                'mixed_sentence_filter': 'rime/lua/wahoo_mixed.lua',
                 'prepared_text_conversion': lock['traditional_preparation'] if baseline == 'traditional' else None})
             label = '朙月繁体' if baseline == 'traditional' else '雾凇简体'
             if baseline == 'simplified':
@@ -326,7 +384,10 @@ def build(destination):
                            '百分比是相对基础值的乘数，不是读音概率，原始估值属性保持不变。'
                            '请完整复制配套词频表和入口字典；单字基础词频继承同字最高原权重，较低读音按百分比保留，原零权重保留为0%。'
                            '呣 m 原始权重为空，仍留空且不虚构词频；单字来源快照保存在 metadata/wahoo_ice_8105/，不再作为独立运行词库加载。'
-                           '逐行来源和改动记录位于 metadata/wahoo_main/ 下的 provenance.tsv.gz 和 changes.json.gz。'
+                           '当前简体主表精简为136,679条显式记录；480,478条普通读音记录由配套词频在编译时生成，词形、读音和基础值保持原状。'
+                           '逐行历史来源和改动位于 metadata/wahoo_main/ 下的 provenance.tsv.gz 和 changes.json.gz；'
+                           '历史来源的output_line对应精简前快照，当前行号及自动生成记录的精确映射见 metadata/equivalent-compaction-20261221/records.tsv.gz，'
+                           '同目录source.lock.json及公开工具支持还原精简前主表。'
                            '该目录中的 manifest.json 描述源快照，发布包文件请按根目录 build-manifest.json 核验。\n\n'
                            '规范单字取自雾凇。呣 m 取自同版本 custom_phrase.txt，保留空权重。'
                            '字集依据 Unicode kTGH，映射沿用 Unicode License V3。雾凇数据沿用 GPL-3.0-only。')
@@ -337,7 +398,7 @@ def build(destination):
                            '406条英文与中英混合词由 wahoo_traditional_mixed 独立翻译器和 prism 加载，'
                            '混合词专用拼写支持 cw、esgbg、ipjj、steamjy 等中文部分简拼。'
                            '原编码和词频保留；请完整复制 rime/ 文件并采用随包方案，勿把两表重新合并导入。'
-                           '中文表以空行保留未分流记录的来源行号，混合词来源映射见 metadata/wahoo_main_traditional/metadata/mixed-code-routing-20261220.json。\n\n'
+                           f'中文表以空行保留未分流记录的来源行号，混合词来源映射见 metadata/wahoo_main_traditional/{traditional_runtime.ROUTING_METADATA}。\n\n'
                            'v0.5.0 新增繁体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。\n\n'
                            'v0.7.0 清空普通补充词的字典固定权重，基础词频改由 essay 提供；原词频值保留，缺失词补充分档初始估值，并非实测频次。v0.8.0 调整 19 个词的基础词频，并排除文本含阿拉伯数字的词条。\n\n'
                            '逐条来源和改动见 metadata/wahoo_main_traditional/ 的 provenance.tsv、'
@@ -358,6 +419,8 @@ def build(destination):
 {license_scope}
 
 请在独立的 Rime 用户目录中复制本包 rime/ 下的文件，重新部署并选择 wahoo_{baseline}。
+随包方案需要支持模块自动加载及 Component.ScriptTranslator 的 librime-lua。请连同 lua/wahoo_mixed.lua 复制完整 rime/ 目录；该模块自动加载，无需覆盖或修改已有 rime.lua。它仅拦截独立混合翻译器生成的组句候选，保留已有词条、部分匹配及中文组句；不保证底层不执行组句计算。缺少 Lua 支持时请先补齐运行依赖，不能退回无效的 enable_sentence: false 来宣称已阻止混合组句。
+
 本包使用独立词频文件 wahoo_{baseline}_essay.txt。请勿覆盖日常使用的 default.custom.yaml。随包的最小测试方案关闭了用户学习和补全。
 
 {details}
@@ -381,8 +444,10 @@ def build(destination):
                 'source_repository': 'https://github.com/WahooLexicon/wahoo-lexicon',
                 'source_tag': 'v'+version if lock['channel']=='release' else None, 'release_lock_sha256': trial.sha(ROOT/'release.json'),
                 'builder_sha256': trial.sha(Path(__file__)), 'files': files})
-            zip_tree(folder, stage/(folder.name+'.zip'))
-        write(stage/'SHA256SUMS', ''.join(trial.sha(p)+'  '+p.name+'\n' for p in sorted(stage.glob('*.zip'))))
+            if archives:
+                zip_tree(folder, stage/(folder.name+'.zip'))
+        if archives:
+            write(stage/'SHA256SUMS', ''.join(trial.sha(p)+'  '+p.name+'\n' for p in sorted(stage.glob('*.zip'))))
         stage.rename(destination)
     return destination
 
@@ -390,5 +455,6 @@ def build(destination):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output-dir', type=Path, required=True)
+    parser.add_argument('--no-archives', action='store_true', help='只生成并校验发行目录，不生成ZIP或SHA256SUMS')
     args = parser.parse_args()
-    print(build(args.output_dir))
+    print(build(args.output_dir, archives=not args.no_archives))

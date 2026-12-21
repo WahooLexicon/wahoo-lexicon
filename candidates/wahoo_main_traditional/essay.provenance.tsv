@@ -15382,7 +15382,6 @@ output_entry	source_lines	selected_source_text	output_text	selected_weight
 15381	15411	丙類傳染病	丙類傳染病	11
 15382	15412	丙馭吐茵	丙馭吐茵	0
 15383	15413	丙魏	丙魏	0
-15384	15414,224991	業	業	6408
 15385	15415,75769	叢	叢	1297
 15386	15416,218448	東	東	9642
 15387	15417,312808	絲	絲	3369
@@ -78619,7 +78618,6 @@ output_entry	source_lines	selected_source_text	output_text	selected_weight
 78618	78844	可體現	可體現	21
 78619	78845	可麗餅	可麗餅	542
 78620	78846	可點	可點	638
-78621	78847,333490	臺	臺	11268
 78622	78848,333604	臺命	臺命	0
 78623	78849,333608	臺啓	臺啓	0
 78624	78850	台墨	臺墨	100
@@ -79130,7 +79128,6 @@ output_entry	source_lines	selected_source_text	output_text	selected_weight
 79129	79355	叾	叾	31
 79130	79356	叿	叿	433
 79131	79357	吀	吀	370
-79132	79358,306597	籲	籲	820
 79133	79359	吁了	吁了	548
 79134	79360	吁俞	吁俞	149
 79135	79361	吁吁	吁吁	666
@@ -291168,7 +291165,6 @@ output_entry	source_lines	selected_source_text	output_text	selected_weight
 291167	292573	硬黃	硬黃	0
 291168	292574	硬齶	硬齶	439
 291169	292575	硭	硭	527
-291170	292576,293138	確	確	1695
 291171	292577	确瘠	确瘠	83
 291172	292579	硯兄	硯兄	164
 291173	292580	硯兄硯弟	硯兄硯弟	0
@@ -445188,3 +445184,5 @@ output_entry	source_lines	selected_source_text	output_text	selected_weight
 445187	mixed-admission-from-simplified-20261220:246	IT运维	IT運維	200
 445188	mixed-admission-from-simplified-20261220:261	ICC特性文件	ICC特性文件	200
 445189	mixed-admission-from-simplified-20261220:279	Pre-IPO	Pre-IPO	200
+445190	arrow-admission-20261220:1	→	→	1500
+445191	arrow-admission-20261220:2	←	←	1400

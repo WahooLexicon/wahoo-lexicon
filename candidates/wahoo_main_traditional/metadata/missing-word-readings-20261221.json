@@ -1,0 +1,1827 @@
+{
+  "schema": "wahoo-missing-word-readings-v1",
+  "id": "missing-word-readings-20261221",
+  "baseline": "traditional",
+  "reason": "依整词来源为现有词频词补充显式编码；保留字形、基础词频和单字修订。辟邪两种整词读音均保留，权重字段留空，不编造比例。",
+  "essay_source": {
+    "path": "data/upstream/essay/essay.txt",
+    "sha256": "4a98ecb5eb6e1ca4d8fdb13c13610679f6993af0fbc02e98e1a05b4e8b7653b8",
+    "commit": "d66bbe56e9a48dc54032fc6bbb514fb9a805b603",
+    "repository": "https://github.com/rime/rime-essay"
+  },
+  "records": [
+    {
+      "text": "阿里",
+      "code": "a li",
+      "weight": "",
+      "base_frequency": "17696",
+      "dictionary_line": 75266,
+      "source_id": "missing-word-readings-20261221:1",
+      "original_essay": {
+        "line": 410692,
+        "raw": "阿里\t17696"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "阿里",
+        "pinyin": "ā lǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%98%BF%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=146532&q=1&word=%E9%98%BF%E9%87%8C",
+        "page_sha256": "24c31933185bc385fab9ef15794f0f506b50c3deda75ed39974d7e3e93f11d69",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "公里",
+      "code": "gong li",
+      "weight": "",
+      "base_frequency": "14188",
+      "dictionary_line": 75267,
+      "source_id": "missing-word-readings-20261221:2",
+      "original_essay": {
+        "line": 51461,
+        "raw": "公里\t14188"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "公里",
+        "pinyin": "gōng lǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%85%AC%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=75214&q=1&word=%E5%85%AC%E9%87%8C",
+        "page_sha256": "04317d721cb80610c7c9f8e11be2a4f187e02c44ade4a31c8f25112bbb8d7999",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "小丑",
+      "code": "xiao chou",
+      "weight": "",
+      "base_frequency": "7917",
+      "dictionary_line": 75268,
+      "source_id": "missing-word-readings-20261221:3",
+      "original_essay": {
+        "line": 132583,
+        "raw": "小丑\t7917"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "小丑",
+        "pinyin": "xiǎo chǒu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%B0%8F%E4%B8%91&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=106979&q=1&word=%E5%B0%8F%E4%B8%91",
+        "page_sha256": "e7e03ce9a31f78f1bb61507a6ca40b28b27584cf100b8ee3b2482c682ea5665b",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "批准",
+      "code": "pi zhun",
+      "weight": "",
+      "base_frequency": "6484",
+      "dictionary_line": 75269,
+      "source_id": "missing-word-readings-20261221:4",
+      "original_essay": {
+        "line": 174249,
+        "raw": "批准\t6484"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "批准",
+        "pinyin": "pī zhǔn",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%87%86&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=24465&q=1&word=%E5%87%86",
+        "page_sha256": "7d734212a0f9d995c3fbf82e3f2807d1d13bd64d1c90ec28203003ecec08f007",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "皇后",
+      "code": "huang hou",
+      "weight": "",
+      "base_frequency": "5716",
+      "dictionary_line": 75270,
+      "source_id": "missing-word-readings-20261221:5",
+      "original_essay": {
+        "line": 283738,
+        "raw": "皇后\t5716"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "皇后",
+        "pinyin": "huáng hòu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%90%8E&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=86318&q=1&word=%E5%90%8E",
+        "page_sha256": "31ce372b173d0bc40e1e6276fd1f4e722435edfcf9d91f8773a6815ba2ba5f0d",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "佣金",
+      "code": "yong jin",
+      "weight": "",
+      "base_frequency": "5202",
+      "dictionary_line": 75271,
+      "source_id": "missing-word-readings-20261221:6",
+      "original_essay": {
+        "line": 34808,
+        "raw": "佣金\t5202"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "佣金",
+        "pinyin": "yòng jīn",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BD%A3&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=166133&q=1&word=%E4%BD%A3",
+        "page_sha256": "b110740999db171d8df0d355b1b2912024c8b1d2c7ef9fdb690f2ca3136c8a5f",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "游泳",
+      "code": "you yong",
+      "weight": "",
+      "base_frequency": "5101",
+      "dictionary_line": 75272,
+      "source_id": "missing-word-readings-20261221:7",
+      "original_essay": {
+        "line": 251135,
+        "raw": "游泳\t5101"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "游泳",
+        "pinyin": "yóu yǒng",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%B8%B8%E6%B3%B3&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=153991&q=1&word=%E6%B8%B8%E6%B3%B3",
+        "page_sha256": "19a267ed1bcca17c72d8b6d9f54b1237b9d097c4f9a1089211789c45d5b1012e",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "征服",
+      "code": "zheng fu",
+      "weight": "",
+      "base_frequency": "4631",
+      "dictionary_line": 75273,
+      "source_id": "missing-word-readings-20261221:8",
+      "original_essay": {
+        "line": 152210,
+        "raw": "征服\t4631"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "征服",
+        "pinyin": "zhēng fú",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%BE%81%E6%9C%8D&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=117247&q=1&word=%E5%BE%81%E6%9C%8D",
+        "page_sha256": "7672f6476f5f17c9b742fc5c424e2f8846fd9cc5f357e3339ae4127f737d3b14",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "傢伙",
+      "code": "jia huo",
+      "weight": "",
+      "base_frequency": "4279",
+      "dictionary_line": 75274,
+      "source_id": "missing-word-readings-20261221:9",
+      "original_essay": {
+        "line": 42459,
+        "raw": "傢伙\t5164"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "傢伙",
+        "pinyin": "jiā huo",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%82%A2%E4%BC%99&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=89547&q=1&word=%E5%82%A2%E4%BC%99",
+        "page_sha256": "770b600a3a816be7fdddc372bdcb97f4290ccecd06f929089000f0e88aff0614",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "划算",
+      "code": "hua suan",
+      "weight": "",
+      "base_frequency": "4040",
+      "dictionary_line": 75275,
+      "source_id": "missing-word-readings-20261221:10",
+      "original_essay": {
+        "line": 58171,
+        "raw": "划算\t4040"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "划算",
+        "pinyin": "huá suàn",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%88%92&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=83619&q=1&word=%E5%88%92",
+        "page_sha256": "612c8d85cc1df71ed4ff7235f523f8944a85534001286ae1c42d4454a9ed0b07",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "若干",
+      "code": "ruo gan",
+      "weight": "",
+      "base_frequency": "3591",
+      "dictionary_line": 75276,
+      "source_id": "missing-word-readings-20261221:11",
+      "original_essay": {
+        "line": 337763,
+        "raw": "若干\t3591"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "若干",
+        "pinyin": "ruò gān",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E8%8B%A5%E5%B9%B2&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=136725&q=1&word=%E8%8B%A5%E5%B9%B2",
+        "page_sha256": "05a016216261775eb1cdd85da464c1c57ccf146ccce0330e45ce0fa0a9a43c7b",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "天后",
+      "code": "tian hou",
+      "weight": "",
+      "base_frequency": "3353",
+      "dictionary_line": 75277,
+      "source_id": "missing-word-readings-20261221:12",
+      "original_essay": {
+        "line": 112197,
+        "raw": "天后\t3353"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "天后",
+        "pinyin": "tiān hòu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%90%8E&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=53057&q=1&word=%E5%90%8E",
+        "page_sha256": "31ce372b173d0bc40e1e6276fd1f4e722435edfcf9d91f8773a6815ba2ba5f0d",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "干涉",
+      "code": "gan she",
+      "weight": "",
+      "base_frequency": "3269",
+      "dictionary_line": 75278,
+      "source_id": "missing-word-readings-20261221:13",
+      "original_essay": {
+        "line": 144405,
+        "raw": "干涉\t3269"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "干涉",
+        "pinyin": "gān shè",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%B9%B2%E6%B6%89&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=69689&q=1&word=%E5%B9%B2%E6%B6%89",
+        "page_sha256": "d617359c23ff938707572482a6a523f20512cd86bfdb3e48afc7baaf8e989267",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "太后",
+      "code": "tai hou",
+      "weight": "",
+      "base_frequency": "2991",
+      "dictionary_line": 75279,
+      "source_id": "missing-word-readings-20261221:14",
+      "original_essay": {
+        "line": 113387,
+        "raw": "太后\t2991"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "太后",
+        "pinyin": "tài hòu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%90%8E&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=49798&q=1&word=%E5%90%8E",
+        "page_sha256": "31ce372b173d0bc40e1e6276fd1f4e722435edfcf9d91f8773a6815ba2ba5f0d",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "上游",
+      "code": "shang you",
+      "weight": "",
+      "base_frequency": "2976",
+      "dictionary_line": 75280,
+      "source_id": "missing-word-readings-20261221:15",
+      "original_essay": {
+        "line": 7735,
+        "raw": "上游\t2976"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "上游",
+        "pinyin": "shàng yóu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%B8%8A%E6%B8%B8&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=132185&q=1&word=%E4%B8%8A%E6%B8%B8",
+        "page_sha256": "75ef785a06d1b0fd7a74f35f72b656f771afba90f13e2fc4fdd90ed9660d363a",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "下游",
+      "code": "xia you",
+      "weight": "",
+      "base_frequency": "2736",
+      "dictionary_line": 75281,
+      "source_id": "missing-word-readings-20261221:16",
+      "original_essay": {
+        "line": 8706,
+        "raw": "下游\t2736"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "下游",
+        "pinyin": "xià yóu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%B8%8B%E6%B8%B8&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=105751&q=1&word=%E4%B8%8B%E6%B8%B8",
+        "page_sha256": "172ad60610d51d9c53085e4c3007987de65ccbffad4a96051a65bcaedf3d5757",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "倒霉",
+      "code": "dao mei",
+      "weight": "",
+      "base_frequency": "2618",
+      "dictionary_line": 75282,
+      "source_id": "missing-word-readings-20261221:17",
+      "original_essay": {
+        "line": 39416,
+        "raw": "倒霉\t2618"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "倒霉",
+        "pinyin": "dǎo méi",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%9C%89&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=42688&q=1&word=%E9%9C%89",
+        "page_sha256": "e9f1b134559a1a8e29c46937f3d678c9d60fa5bbcc9bb49ed3ef86440c7dae25",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "岩石",
+      "code": "yan shi",
+      "weight": "",
+      "base_frequency": "2330",
+      "dictionary_line": 75283,
+      "source_id": "missing-word-readings-20261221:18",
+      "original_essay": {
+        "line": 138461,
+        "raw": "岩石\t2330"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "岩石",
+        "pinyin": "yán shí",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%B2%A9%E7%9F%B3&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=155243&q=1&word=%E5%B2%A9%E7%9F%B3",
+        "page_sha256": "245d9d83d243df0057321f8b0766de55d85c86878d985a359545bf00d02bd859",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "夸克",
+      "code": "kua ke",
+      "weight": "",
+      "base_frequency": "2133",
+      "dictionary_line": 75284,
+      "source_id": "missing-word-readings-20261221:19",
+      "original_essay": {
+        "line": 115011,
+        "raw": "夸克\t2133"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "夸克",
+        "pinyin": "kuā kè",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%A4%B8%E5%85%8B&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=77965&q=1&word=%E5%A4%B8%E5%85%8B",
+        "page_sha256": "a4964ef19a8bac419a9429e2f8a6e7759e130f92cba7caefe888ac9c221966f3",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "千里",
+      "code": "qian li",
+      "weight": "",
+      "base_frequency": "1959",
+      "dictionary_line": 75285,
+      "source_id": "missing-word-readings-20261221:20",
+      "original_essay": {
+        "line": 69069,
+        "raw": "千里\t1959"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "千里",
+        "pinyin": "qiān lǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%8D%83%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=100380&q=1&word=%E5%8D%83%E9%87%8C",
+        "page_sha256": "94dde9a58b06d5e4edb674d1fd56b729023227f009a1d328d19bc438626f942e",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "里程",
+      "code": "li cheng",
+      "weight": "",
+      "base_frequency": "1923",
+      "dictionary_line": 75286,
+      "source_id": "missing-word-readings-20261221:21",
+      "original_essay": {
+        "line": 398227,
+        "raw": "里程\t1923"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "里程",
+        "pinyin": "lǐ chéng",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=61926&q=1&word=%E9%87%8C",
+        "page_sha256": "a78b95a8014083e6058957a715e4a56a005ba7200e9b347ef6596711c8c758a9",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "云云",
+      "code": "yun yun",
+      "weight": "",
+      "base_frequency": "1840",
+      "dictionary_line": 75287,
+      "source_id": "missing-word-readings-20261221:22",
+      "original_essay": {
+        "line": 23292,
+        "raw": "云云\t1840"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "云云",
+        "pinyin": "yún yún",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%91&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=165511&q=1&word=%E4%BA%91",
+        "page_sha256": "7d5c296e762d2d8ee91ce5ee977283232532fda12bcd9f7cb427cfe92af6a549",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "不划算",
+      "code": "bu hua suan",
+      "weight": "",
+      "base_frequency": "1735",
+      "dictionary_line": 75288,
+      "source_id": "missing-word-readings-20261221:23",
+      "original_essay": {
+        "line": 9722,
+        "raw": "不划算\t1735"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "不划算",
+        "pinyin": "bù huá suàn",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%88%92&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=20848&q=1&word=%E5%88%92",
+        "page_sha256": "612c8d85cc1df71ed4ff7235f523f8944a85534001286ae1c42d4454a9ed0b07",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "里程碑",
+      "code": "li cheng bei",
+      "weight": "",
+      "base_frequency": "1573",
+      "dictionary_line": 75289,
+      "source_id": "missing-word-readings-20261221:24",
+      "original_essay": {
+        "line": 398229,
+        "raw": "里程碑\t1573"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "里程碑",
+        "pinyin": "lǐ chéng bēi",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=61927&q=1&word=%E9%87%8C",
+        "page_sha256": "a78b95a8014083e6058957a715e4a56a005ba7200e9b347ef6596711c8c758a9",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "平方公里",
+      "code": "ping fang gong li",
+      "weight": "",
+      "base_frequency": "1511",
+      "dictionary_line": 75290,
+      "source_id": "missing-word-readings-20261221:25",
+      "original_essay": {
+        "line": 144776,
+        "raw": "平方公里\t1511"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "平方公里",
+        "pinyin": "píng fāng gōng lǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=25753&q=1&word=%E9%87%8C",
+        "page_sha256": "a78b95a8014083e6058957a715e4a56a005ba7200e9b347ef6596711c8c758a9",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "划船",
+      "code": "hua chuan",
+      "weight": "",
+      "base_frequency": "1481",
+      "dictionary_line": 75291,
+      "source_id": "missing-word-readings-20261221:26",
+      "original_essay": {
+        "line": 58172,
+        "raw": "划船\t1481"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "划船",
+        "pinyin": "huá chuán",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%88%92&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=83617&q=1&word=%E5%88%92",
+        "page_sha256": "612c8d85cc1df71ed4ff7235f523f8944a85534001286ae1c42d4454a9ed0b07",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "北斗",
+      "code": "bei dou",
+      "weight": "",
+      "base_frequency": "1407",
+      "dictionary_line": 75292,
+      "source_id": "missing-word-readings-20261221:27",
+      "original_essay": {
+        "line": 67011,
+        "raw": "北斗\t1407"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "北斗",
+        "pinyin": "běi dǒu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%96%97&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=14978&q=1&word=%E6%96%97",
+        "page_sha256": "372c234c74c8023248f918889c118027fd1d4e4de9bf457fd12c0e9bf99b4f37",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "征途",
+      "code": "zheng tu",
+      "weight": "",
+      "base_frequency": "1369",
+      "dictionary_line": 75293,
+      "source_id": "missing-word-readings-20261221:28",
+      "original_essay": {
+        "line": 152222,
+        "raw": "征途\t1369"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "征途",
+        "pinyin": "zhēng tú",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%BE%81%E9%80%94&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=117250&q=1&word=%E5%BE%81%E9%80%94",
+        "page_sha256": "e1d91840f85c4973dba5282d3d448881212997b936d2d83aa90f7fd03812af53",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "王后",
+      "code": "wang hou",
+      "weight": "",
+      "base_frequency": "1324",
+      "dictionary_line": 75294,
+      "source_id": "missing-word-readings-20261221:29",
+      "original_essay": {
+        "line": 270175,
+        "raw": "王后\t1324"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "王后",
+        "pinyin": "wáng hòu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%90%8E&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=162615&q=1&word=%E5%90%8E",
+        "page_sha256": "31ce372b173d0bc40e1e6276fd1f4e722435edfcf9d91f8773a6815ba2ba5f0d",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "尼采",
+      "code": "ni cai",
+      "weight": "",
+      "base_frequency": "1291",
+      "dictionary_line": 75295,
+      "source_id": "missing-word-readings-20261221:30",
+      "original_essay": {
+        "line": 136545,
+        "raw": "尼采\t1291"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "尼采",
+        "pinyin": "ní cǎi",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%87&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=57313&q=1&word=%E9%87%87",
+        "page_sha256": "4e69df7ec1b6c712199adc33ba11aaf745b76d4e564599d4c1dcfc092bd1c291",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "游泳池",
+      "code": "you yong chi",
+      "weight": "",
+      "base_frequency": "1254",
+      "dictionary_line": 75296,
+      "source_id": "missing-word-readings-20261221:31",
+      "original_essay": {
+        "line": 251143,
+        "raw": "游泳池\t1254"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "游泳池",
+        "pinyin": "yóu yǒng chí",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%B8%B8%E6%B3%B3&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=153994&q=1&word=%E6%B8%B8%E6%B3%B3",
+        "page_sha256": "19a267ed1bcca17c72d8b6d9f54b1237b9d097c4f9a1089211789c45d5b1012e",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "香格里拉",
+      "code": "xiang ge li la",
+      "weight": "",
+      "base_frequency": "1234",
+      "dictionary_line": 75297,
+      "source_id": "missing-word-readings-20261221:32",
+      "original_essay": {
+        "line": 429122,
+        "raw": "香格里拉\t1234"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "香格里拉",
+        "pinyin": "xiāng gé lǐ lā",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%A0%BC%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=109773&q=1&word=%E6%A0%BC%E9%87%8C",
+        "page_sha256": "5c1f3c1594c05127e677d04f24627b7ffa07b4f7f10cd9fd3a0606c82218385c",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "中游",
+      "code": "zhong you",
+      "weight": "",
+      "base_frequency": "1196",
+      "dictionary_line": 75298,
+      "source_id": "missing-word-readings-20261221:33",
+      "original_essay": {
+        "line": 17452,
+        "raw": "中游\t1196"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "中游",
+        "pinyin": "zhōng yóu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%B8%AD%E6%B8%B8&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=120085&q=1&word=%E4%B8%AD%E6%B8%B8",
+        "page_sha256": "993c499cde24b2a2c7faff661d5f95ba6f9eedbd65df113114599db4ddd958c3",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "游牧民族",
+      "code": "you mu min zu",
+      "weight": "",
+      "base_frequency": "1196",
+      "dictionary_line": 75299,
+      "source_id": "missing-word-readings-20261221:34",
+      "original_essay": {
+        "line": 251159,
+        "raw": "游牧民族\t1196"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "游牧民族",
+        "pinyin": "yóu mù mín zú",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%B8%B8%E7%89%A7&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=153930&q=1&word=%E6%B8%B8%E7%89%A7",
+        "page_sha256": "808da76faad51c10fe1767531b9a145a173c071c7f64b296cd07988aa69b8c33",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "文采",
+      "code": "wen cai",
+      "weight": "",
+      "base_frequency": "1108",
+      "dictionary_line": 75300,
+      "source_id": "missing-word-readings-20261221:35",
+      "original_essay": {
+        "line": 198967,
+        "raw": "文采\t1108"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "文采",
+        "pinyin": "wén cǎi",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%87&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=162284&q=1&word=%E9%87%87",
+        "page_sha256": "4e69df7ec1b6c712199adc33ba11aaf745b76d4e564599d4c1dcfc092bd1c291",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "伙食",
+      "code": "huo shi",
+      "weight": "",
+      "base_frequency": "1074",
+      "dictionary_line": 75301,
+      "source_id": "missing-word-readings-20261221:36",
+      "original_essay": {
+        "line": 31321,
+        "raw": "伙食\t1074"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "伙食",
+        "pinyin": "huǒ shi",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BC%99%E9%A3%9F&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=84434&q=1&word=%E4%BC%99%E9%A3%9F",
+        "page_sha256": "eafb08d848c360c05685be1ff241539fb0fb95b8b554daa187c65e1340a26e10",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "肥皂",
+      "code": "fei zao",
+      "weight": "",
+      "base_frequency": "1069",
+      "dictionary_line": 75302,
+      "source_id": "missing-word-readings-20261221:37",
+      "original_essay": {
+        "line": 327001,
+        "raw": "肥皂\t1069"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "肥皂",
+        "pinyin": "féi zào",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E7%9A%82&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=34419&q=1&word=%E7%9A%82",
+        "page_sha256": "e00e4669431f65f887c3fc942fa56436df6a69f4a7b1c959d6768199a7d81652",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "里昂",
+      "code": "li ang",
+      "weight": "",
+      "base_frequency": "1044",
+      "dictionary_line": 75303,
+      "source_id": "missing-word-readings-20261221:38",
+      "original_essay": {
+        "line": 398203,
+        "raw": "里昂\t1044"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "里昂",
+        "pinyin": "lǐ áng",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=61934&q=1&word=%E9%87%8C",
+        "page_sha256": "a78b95a8014083e6058957a715e4a56a005ba7200e9b347ef6596711c8c758a9",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "相干",
+      "code": "xiang gan",
+      "weight": "",
+      "base_frequency": "1019",
+      "dictionary_line": 75304,
+      "source_id": "missing-word-readings-20261221:39",
+      "original_essay": {
+        "line": 286501,
+        "raw": "相干\t1019"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "相干",
+        "pinyin": "xiāng gān",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E7%9B%B8%E5%B9%B2&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=109536&q=1&word=%E7%9B%B8%E5%B9%B2",
+        "page_sha256": "4e0b377ba55e379b12a46b42bdf0fd966fed91da7931f57c83c8b007f0afc28d",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "茶几",
+      "code": "cha ji",
+      "weight": "",
+      "base_frequency": "1001",
+      "dictionary_line": 75305,
+      "source_id": "missing-word-readings-20261221:40",
+      "original_essay": {
+        "line": 338870,
+        "raw": "茶几\t1001"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "茶几",
+        "pinyin": "chá jǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%87%A0&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=121637&q=1&word=%E5%87%A0",
+        "page_sha256": "22d0b0db26cdc0210c999e83e13f9635103bf9611d8c4d342dd6453db6257640",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "馬德里",
+      "code": "ma de li",
+      "weight": "",
+      "base_frequency": "1001",
+      "dictionary_line": 75306,
+      "source_id": "missing-word-readings-20261221:41",
+      "original_essay": {
+        "line": 429772,
+        "raw": "馬德里\t1001"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "馬德里",
+        "pinyin": "mǎ dé lǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=26892&q=1&word=%E9%87%8C",
+        "page_sha256": "a78b95a8014083e6058957a715e4a56a005ba7200e9b347ef6596711c8c758a9",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "岳父",
+      "code": "yue fu",
+      "weight": "",
+      "base_frequency": "991",
+      "dictionary_line": 75307,
+      "source_id": "missing-word-readings-20261221:42",
+      "original_essay": {
+        "line": 138507,
+        "raw": "岳父\t991"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "岳父",
+        "pinyin": "yuè fù",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%B2%B3&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=164701&q=1&word=%E5%B2%B3",
+        "page_sha256": "12e9e3b7c026f37315e875f3edc9b3f047c173a10e2cbbbef99357d9eac4cf3c",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "人云亦云",
+      "code": "ren yun yi yun",
+      "weight": "",
+      "base_frequency": "976",
+      "dictionary_line": 75308,
+      "source_id": "missing-word-readings-20261221:43",
+      "original_essay": {
+        "line": 26006,
+        "raw": "人云亦云\t976"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "人云亦云",
+        "pinyin": "rén yún yì yún",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%91&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=136041&q=1&word=%E4%BA%91",
+        "page_sha256": "7d5c296e762d2d8ee91ce5ee977283232532fda12bcd9f7cb427cfe92af6a549",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "征程",
+      "code": "zheng cheng",
+      "weight": "",
+      "base_frequency": "962",
+      "dictionary_line": 75309,
+      "source_id": "missing-word-readings-20261221:44",
+      "original_essay": {
+        "line": 152217,
+        "raw": "征程\t962"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "征程",
+        "pinyin": "zhēng chéng",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%BE%81%E7%A8%8B&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=117257&q=1&word=%E5%BE%81%E7%A8%8B",
+        "page_sha256": "e69f7197cacd3b97283998ecfc12a0900ac4491583adc552abe01826562ab9a1",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "岳母",
+      "code": "yue mu",
+      "weight": "",
+      "base_frequency": "960",
+      "dictionary_line": 75310,
+      "source_id": "missing-word-readings-20261221:45",
+      "original_essay": {
+        "line": 138504,
+        "raw": "岳母\t960"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "岳母",
+        "pinyin": "yuè mǔ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%B2%B3&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=164697&q=1&word=%E5%B2%B3",
+        "page_sha256": "12e9e3b7c026f37315e875f3edc9b3f047c173a10e2cbbbef99357d9eac4cf3c",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "影后",
+      "code": "ying hou",
+      "weight": "",
+      "base_frequency": "952",
+      "dictionary_line": 75311,
+      "source_id": "missing-word-readings-20261221:46",
+      "original_essay": {
+        "line": 151802,
+        "raw": "影后\t952"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "影后",
+        "pinyin": "yǐng hòu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%90%8E&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=158304&q=1&word=%E5%90%8E",
+        "page_sha256": "31ce372b173d0bc40e1e6276fd1f4e722435edfcf9d91f8773a6815ba2ba5f0d",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "占卜",
+      "code": "zhan bu",
+      "weight": "",
+      "base_frequency": "933",
+      "dictionary_line": 75312,
+      "source_id": "missing-word-readings-20261221:47",
+      "original_essay": {
+        "line": 71111,
+        "raw": "占卜\t933"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "占卜",
+        "pinyin": "zhān bǔ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%8D%A0&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=115912&q=1&word=%E5%8D%A0",
+        "page_sha256": "c043c9947f8c25002b727b9c4d92779620e55057f18639ca54e66120d2f83a39",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "百里",
+      "code": "bai li",
+      "weight": "",
+      "base_frequency": "928",
+      "dictionary_line": 75313,
+      "source_id": "missing-word-readings-20261221:48",
+      "original_essay": {
+        "line": 283208,
+        "raw": "百里\t928"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "百里",
+        "pinyin": "bǎi lǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=14222&q=1&word=%E9%87%8C",
+        "page_sha256": "a78b95a8014083e6058957a715e4a56a005ba7200e9b347ef6596711c8c758a9",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "故里",
+      "code": "gu li",
+      "weight": "",
+      "base_frequency": "914",
+      "dictionary_line": 75314,
+      "source_id": "missing-word-readings-20261221:49",
+      "original_essay": {
+        "line": 195137,
+        "raw": "故里\t914"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "故里",
+        "pinyin": "gù lǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%95%85%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=71483&q=1&word=%E6%95%85%E9%87%8C",
+        "page_sha256": "0887c485857a2590f0a9d0fdee0eea7f5ed9a195b19e19d103838c92511f091e",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "漏斗",
+      "code": "lou dou",
+      "weight": "",
+      "base_frequency": "914",
+      "dictionary_line": 75315,
+      "source_id": "missing-word-readings-20261221:50",
+      "original_essay": {
+        "line": 254150,
+        "raw": "漏斗\t914"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "漏斗",
+        "pinyin": "lòu dǒu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%BC%8F%E6%96%97&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=60738&q=1&word=%E6%BC%8F%E6%96%97",
+        "page_sha256": "6e5d935b1ee8699ee5b87cc6ef1cf983e601865296b89b862b6e6d03d774349f",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "興高采烈",
+      "code": "xing gao cai lie",
+      "weight": "",
+      "base_frequency": "897",
+      "dictionary_line": 75316,
+      "source_id": "missing-word-readings-20261221:51",
+      "original_essay": {
+        "line": 334572,
+        "raw": "興高采烈\t897"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "興高采烈",
+        "pinyin": "xìng gāo cǎi liè",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%87&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=111197&q=1&word=%E9%87%87",
+        "page_sha256": "4e69df7ec1b6c712199adc33ba11aaf745b76d4e564599d4c1dcfc092bd1c291",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "不知所云",
+      "code": "bu zhi suo yun",
+      "weight": "",
+      "base_frequency": "885",
+      "dictionary_line": 75317,
+      "source_id": "missing-word-readings-20261221:52",
+      "original_essay": {
+        "line": 13017,
+        "raw": "不知所云\t885"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "不知所云",
+        "pinyin": "bù zhī suǒ yún",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BA%91&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=21245&q=1&word=%E4%BA%91",
+        "page_sha256": "7d5c296e762d2d8ee91ce5ee977283232532fda12bcd9f7cb427cfe92af6a549",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "游牧",
+      "code": "you mu",
+      "weight": "",
+      "base_frequency": "885",
+      "dictionary_line": 75318,
+      "source_id": "missing-word-readings-20261221:53",
+      "original_essay": {
+        "line": 251158,
+        "raw": "游牧\t885"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "游牧",
+        "pinyin": "yóu mù",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%B8%B8%E7%89%A7&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=153929&q=1&word=%E6%B8%B8%E7%89%A7",
+        "page_sha256": "808da76faad51c10fe1767531b9a145a173c071c7f64b296cd07988aa69b8c33",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "香皂",
+      "code": "xiang zao",
+      "weight": "",
+      "base_frequency": "869",
+      "dictionary_line": 75319,
+      "source_id": "missing-word-readings-20261221:54",
+      "original_essay": {
+        "line": 429267,
+        "raw": "香皂\t869"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "香皂",
+        "pinyin": "xiāng zào",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E7%9A%82&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=109856&q=1&word=%E7%9A%82",
+        "page_sha256": "e00e4669431f65f887c3fc942fa56436df6a69f4a7b1c959d6768199a7d81652",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "千里馬",
+      "code": "qian li ma",
+      "weight": "",
+      "base_frequency": "863",
+      "dictionary_line": 75320,
+      "source_id": "missing-word-readings-20261221:55",
+      "original_essay": {
+        "line": 69112,
+        "raw": "千里馬\t863"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "千里馬",
+        "pinyin": "qiān lǐ mǎ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%8D%83%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=100381&q=1&word=%E5%8D%83%E9%87%8C",
+        "page_sha256": "94dde9a58b06d5e4edb674d1fd56b729023227f009a1d328d19bc438626f942e",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "斯里蘭卡",
+      "code": "si li lan ka",
+      "weight": "",
+      "base_frequency": "831",
+      "dictionary_line": 75321,
+      "source_id": "missing-word-readings-20261221:56",
+      "original_essay": {
+        "line": 199701,
+        "raw": "斯里蘭卡\t831"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "斯里蘭卡",
+        "pinyin": "sī lǐ lán kǎ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%96%AF%E9%87%8C%E8%98%AD%E5%8D%A1&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=143214&q=1&word=%E6%96%AF%E9%87%8C%E8%98%AD%E5%8D%A1",
+        "page_sha256": "ce8e38c54137e92b268b3770f6469bdb709418944c8a689db0ab22ef76ac778e",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "占星",
+      "code": "zhan xing",
+      "weight": "",
+      "base_frequency": "807",
+      "dictionary_line": 75322,
+      "source_id": "missing-word-readings-20261221:57",
+      "original_essay": {
+        "line": 71128,
+        "raw": "占星\t807"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "占星",
+        "pinyin": "zhān xīng",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%8D%A0&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=115921&q=1&word=%E5%8D%A0",
+        "page_sha256": "c043c9947f8c25002b727b9c4d92779620e55057f18639ca54e66120d2f83a39",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "神采",
+      "code": "shen cai",
+      "weight": "",
+      "base_frequency": "796",
+      "dictionary_line": 75323,
+      "source_id": "missing-word-readings-20261221:58",
+      "original_essay": {
+        "line": 295391,
+        "raw": "神采\t796"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "神采",
+        "pinyin": "shén cǎi",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%87&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=131542&q=1&word=%E9%87%87",
+        "page_sha256": "4e69df7ec1b6c712199adc33ba11aaf745b76d4e564599d4c1dcfc092bd1c291",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "吉凶",
+      "code": "ji xiong",
+      "weight": "",
+      "base_frequency": "769",
+      "dictionary_line": 75324,
+      "source_id": "missing-word-readings-20261221:59",
+      "original_essay": {
+        "line": 80610,
+        "raw": "吉凶\t769"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "吉凶",
+        "pinyin": "jí xiōng",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%90%89%E5%87%B6&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=87956&q=1&word=%E5%90%89%E5%87%B6",
+        "page_sha256": "069175d3b4e19bda72196cda5aafb8ea6ed17f0d7da7709bdd2aec468a88c05e",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "斗篷",
+      "code": "dou peng",
+      "weight": "",
+      "base_frequency": "766",
+      "dictionary_line": 75325,
+      "source_id": "missing-word-readings-20261221:60",
+      "original_essay": {
+        "line": 199146,
+        "raw": "斗篷\t766"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "斗篷",
+        "pinyin": "dǒu péng",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%96%97&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=43308&q=1&word=%E6%96%97",
+        "page_sha256": "372c234c74c8023248f918889c118027fd1d4e4de9bf457fd12c0e9bf99b4f37",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "准予",
+      "code": "zhun yu",
+      "weight": "",
+      "base_frequency": "765",
+      "dictionary_line": 75326,
+      "source_id": "missing-word-readings-20261221:61",
+      "original_essay": {
+        "line": 55001,
+        "raw": "准予\t765"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "准予",
+        "pinyin": "zhǔn yǔ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%87%86&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=119513&q=1&word=%E5%87%86",
+        "page_sha256": "7d734212a0f9d995c3fbf82e3f2807d1d13bd64d1c90ec28203003ecec08f007",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "神采飛揚",
+      "code": "shen cai fei yang",
+      "weight": "",
+      "base_frequency": "765",
+      "dictionary_line": 75327,
+      "source_id": "missing-word-readings-20261221:62",
+      "original_essay": {
+        "line": 295397,
+        "raw": "神采飛揚\t765"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "神采飛揚",
+        "pinyin": "shén cǎi fēi yáng",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%87&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=131543&q=1&word=%E9%87%87",
+        "page_sha256": "4e69df7ec1b6c712199adc33ba11aaf745b76d4e564599d4c1dcfc092bd1c291",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "后羿",
+      "code": "hou yi",
+      "weight": "",
+      "base_frequency": "761",
+      "dictionary_line": 75328,
+      "source_id": "missing-word-readings-20261221:63",
+      "original_essay": {
+        "line": 82033,
+        "raw": "后羿\t761"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "后羿",
+        "pinyin": "hòu yì",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E5%90%8E&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=81296&q=1&word=%E5%90%8E",
+        "page_sha256": "31ce372b173d0bc40e1e6276fd1f4e722435edfcf9d91f8773a6815ba2ba5f0d",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "拮据",
+      "code": "jie ju",
+      "weight": "",
+      "base_frequency": "754",
+      "dictionary_line": 75329,
+      "source_id": "missing-word-readings-20261221:64",
+      "original_essay": {
+        "line": 179822,
+        "raw": "拮据\t754"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "拮据",
+        "pinyin": "jié jū",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%8B%AE%E6%8D%AE&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=90167&q=1&word=%E6%8B%AE%E6%8D%AE",
+        "page_sha256": "dae27959d237c9953c56753b83720bde3ff4d59d9f1244da04f477ef5f8582d9",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "里斯本",
+      "code": "li si ben",
+      "weight": "",
+      "base_frequency": "740",
+      "dictionary_line": 75330,
+      "source_id": "missing-word-readings-20261221:65",
+      "original_essay": {
+        "line": 398202,
+        "raw": "里斯本\t740"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "里斯本",
+        "pinyin": "lǐ sī běn",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=61933&q=1&word=%E9%87%8C",
+        "page_sha256": "a78b95a8014083e6058957a715e4a56a005ba7200e9b347ef6596711c8c758a9",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "游水",
+      "code": "you shui",
+      "weight": "",
+      "base_frequency": "739",
+      "dictionary_line": 75331,
+      "source_id": "missing-word-readings-20261221:66",
+      "original_essay": {
+        "line": 251133,
+        "raw": "游水\t739"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "游水",
+        "pinyin": "yóu shuǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%B8%B8%E6%B0%B4&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=153970&q=1&word=%E6%B8%B8%E6%B0%B4",
+        "page_sha256": "c241dc4ecdb57fe07eecfb643456d2b1642af16637baccf538ebfe33c5b7d045",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "里人",
+      "code": "li ren",
+      "weight": "",
+      "base_frequency": "736",
+      "dictionary_line": 75332,
+      "source_id": "missing-word-readings-20261221:67",
+      "original_essay": {
+        "line": 398165,
+        "raw": "里人\t736"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "里人",
+        "pinyin": "lǐ rén",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=61930&q=1&word=%E9%87%8C",
+        "page_sha256": "a78b95a8014083e6058957a715e4a56a005ba7200e9b347ef6596711c8c758a9",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "泰斗",
+      "code": "tai dou",
+      "weight": "",
+      "base_frequency": "734",
+      "dictionary_line": 75333,
+      "source_id": "missing-word-readings-20261221:68",
+      "original_essay": {
+        "line": 243871,
+        "raw": "泰斗\t734"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "泰斗",
+        "pinyin": "tài dǒu",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E6%96%97&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=49957&q=1&word=%E6%96%97",
+        "page_sha256": "372c234c74c8023248f918889c118027fd1d4e4de9bf457fd12c0e9bf99b4f37",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "精采",
+      "code": "jing cai",
+      "weight": "",
+      "base_frequency": "728",
+      "dictionary_line": 75334,
+      "source_id": "missing-word-readings-20261221:69",
+      "original_essay": {
+        "line": 307773,
+        "raw": "精采\t728"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "精采",
+        "pinyin": "jīng cǎi",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%87&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=95685&q=1&word=%E9%87%87",
+        "page_sha256": "4e69df7ec1b6c712199adc33ba11aaf745b76d4e564599d4c1dcfc092bd1c291",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "辟邪",
+      "code": "bi xie",
+      "weight": "",
+      "base_frequency": "726",
+      "dictionary_line": 75335,
+      "source_id": "missing-word-readings-20261221:70",
+      "original_essay": {
+        "line": 381809,
+        "raw": "辟邪\t726"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "辟邪",
+        "pinyin": "bì xié",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E8%BE%9F%E9%82%AA&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=18075&q=1&word=%E8%BE%9F%E9%82%AA#order1",
+        "page_sha256": "408142212efa52990ec03da17a12cd197bbfb4a3542783becffd3b491913ec98",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "辟邪",
+      "code": "pi xie",
+      "weight": "",
+      "base_frequency": "726",
+      "dictionary_line": 75336,
+      "source_id": "missing-word-readings-20261221:71",
+      "original_essay": {
+        "line": 381809,
+        "raw": "辟邪\t726"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "辟邪",
+        "pinyin": "pì xié",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E8%BE%9F%E9%82%AA&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=24971&q=1&word=%E8%BE%9F%E9%82%AA#order2",
+        "page_sha256": "408142212efa52990ec03da17a12cd197bbfb4a3542783becffd3b491913ec98",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "八里",
+      "code": "ba li",
+      "weight": "",
+      "base_frequency": "724",
+      "dictionary_line": 75337,
+      "source_id": "missing-word-readings-20261221:72",
+      "original_essay": {
+        "line": 50538,
+        "raw": "八里\t724"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "八里",
+        "pinyin": "bā lǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=12016&q=1&word=%E9%87%8C",
+        "page_sha256": "a78b95a8014083e6058957a715e4a56a005ba7200e9b347ef6596711c8c758a9",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "肥皂劇",
+      "code": "fei zao ju",
+      "weight": "",
+      "base_frequency": "721",
+      "dictionary_line": 75338,
+      "source_id": "missing-word-readings-20261221:73",
+      "original_essay": {
+        "line": 327002,
+        "raw": "肥皂劇\t721"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "肥皂劇",
+        "pinyin": "féi zào jù",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E7%9A%82&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=34423&q=1&word=%E7%9A%82",
+        "page_sha256": "e00e4669431f65f887c3fc942fa56436df6a69f4a7b1c959d6768199a7d81652",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "北里",
+      "code": "bei li",
+      "weight": "",
+      "base_frequency": "708",
+      "dictionary_line": 75339,
+      "source_id": "missing-word-readings-20261221:74",
+      "original_essay": {
+        "line": 67257,
+        "raw": "北里\t708"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "北里",
+        "pinyin": "běi lǐ",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E9%87%8C&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=14991&q=1&word=%E9%87%8C",
+        "page_sha256": "a78b95a8014083e6058957a715e4a56a005ba7200e9b347ef6596711c8c758a9",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    },
+    {
+      "text": "伙食費",
+      "code": "huo shi fei",
+      "weight": "",
+      "base_frequency": "700",
+      "dictionary_line": 75340,
+      "source_id": "missing-word-readings-20261221:75",
+      "original_essay": {
+        "line": 31325,
+        "raw": "伙食費\t700"
+      },
+      "reading_evidence": {
+        "source": "教育部《重編國語辭典修訂本》检索列表",
+        "retrieved_date": "2026-12-21",
+        "text": "伙食費",
+        "pinyin": "huǒ shí fèi",
+        "search_url": "https://dict.revised.moe.edu.tw/search.jsp?word=%E4%BC%99%E9%A3%9F&la=0&powerMode=0&sound=1&size=100",
+        "entry_url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=84432&q=1&word=%E4%BC%99%E9%A3%9F",
+        "page_sha256": "eafb08d848c360c05685be1ff241539fb0fb95b8b554daa187c65e1340a26e10",
+        "scope": "完全相同词形的列表拼音；不以单字拼接、跨体系转换或空正文详情页面为依据，不声称穷尽地域与义项。"
+      },
+      "previous_automatic_codes": [],
+      "selection_reason": "原词频表已有此词但当前未编入；依同词形整词拼音补入编码，保留原基础词频和所有单字决定。"
+    }
+  ],
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "cf6dbb3f4c0eeebe52ebb21a4d68e091140e65a5573072b6e5a6861c4ccb94ce",
+      "after_sha256": "cf43d7dd02abe82d51326c52c9cee70a1ea2790cb05e89b5302c8bf95eb1fff0",
+      "appended": "阿里\ta li\n公里\tgong li\n小丑\txiao chou\n批准\tpi zhun\n皇后\thuang hou\n佣金\tyong jin\n游泳\tyou yong\n征服\tzheng fu\n傢伙\tjia huo\n划算\thua suan\n若干\truo gan\n天后\ttian hou\n干涉\tgan she\n太后\ttai hou\n上游\tshang you\n下游\txia you\n倒霉\tdao mei\n岩石\tyan shi\n夸克\tkua ke\n千里\tqian li\n里程\tli cheng\n云云\tyun yun\n不划算\tbu hua suan\n里程碑\tli cheng bei\n平方公里\tping fang gong li\n划船\thua chuan\n北斗\tbei dou\n征途\tzheng tu\n王后\twang hou\n尼采\tni cai\n游泳池\tyou yong chi\n香格里拉\txiang ge li la\n中游\tzhong you\n游牧民族\tyou mu min zu\n文采\twen cai\n伙食\thuo shi\n肥皂\tfei zao\n里昂\tli ang\n相干\txiang gan\n茶几\tcha ji\n馬德里\tma de li\n岳父\tyue fu\n人云亦云\tren yun yi yun\n征程\tzheng cheng\n岳母\tyue mu\n影后\tying hou\n占卜\tzhan bu\n百里\tbai li\n故里\tgu li\n漏斗\tlou dou\n興高采烈\txing gao cai lie\n不知所云\tbu zhi suo yun\n游牧\tyou mu\n香皂\txiang zao\n千里馬\tqian li ma\n斯里蘭卡\tsi li lan ka\n占星\tzhan xing\n神采\tshen cai\n吉凶\tji xiong\n斗篷\tdou peng\n准予\tzhun yu\n神采飛揚\tshen cai fei yang\n后羿\thou yi\n拮据\tjie ju\n里斯本\tli si ben\n游水\tyou shui\n里人\tli ren\n泰斗\ttai dou\n精采\tjing cai\n辟邪\tbi xie\n辟邪\tpi xie\n八里\tba li\n肥皂劇\tfei zao ju\n北里\tbei li\n伙食費\thuo shi fei\n"
+    },
+    "provenance.tsv": {
+      "before_sha256": "55bfeaa934893781e9ace1279b14d5a05e19017a2e2c918337d7c6789650da57",
+      "after_sha256": "73c518a4389ca94680bf778069fc5986dd95b4a128b1fb9e2d49f6ee9de40898",
+      "appended": "75234\tmissing-word-readings-20261221:1\t阿里\t阿里\ta li\t\t75266\t\tmissing-word-readings-20261221:1\n75235\tmissing-word-readings-20261221:2\t公里\t公里\tgong li\t\t75267\t\tmissing-word-readings-20261221:2\n75236\tmissing-word-readings-20261221:3\t小丑\t小丑\txiao chou\t\t75268\t\tmissing-word-readings-20261221:3\n75237\tmissing-word-readings-20261221:4\t批准\t批准\tpi zhun\t\t75269\t\tmissing-word-readings-20261221:4\n75238\tmissing-word-readings-20261221:5\t皇后\t皇后\thuang hou\t\t75270\t\tmissing-word-readings-20261221:5\n75239\tmissing-word-readings-20261221:6\t佣金\t佣金\tyong jin\t\t75271\t\tmissing-word-readings-20261221:6\n75240\tmissing-word-readings-20261221:7\t游泳\t游泳\tyou yong\t\t75272\t\tmissing-word-readings-20261221:7\n75241\tmissing-word-readings-20261221:8\t征服\t征服\tzheng fu\t\t75273\t\tmissing-word-readings-20261221:8\n75242\tmissing-word-readings-20261221:9\t傢伙\t傢伙\tjia huo\t\t75274\t\tmissing-word-readings-20261221:9\n75243\tmissing-word-readings-20261221:10\t划算\t划算\thua suan\t\t75275\t\tmissing-word-readings-20261221:10\n75244\tmissing-word-readings-20261221:11\t若干\t若干\truo gan\t\t75276\t\tmissing-word-readings-20261221:11\n75245\tmissing-word-readings-20261221:12\t天后\t天后\ttian hou\t\t75277\t\tmissing-word-readings-20261221:12\n75246\tmissing-word-readings-20261221:13\t干涉\t干涉\tgan she\t\t75278\t\tmissing-word-readings-20261221:13\n75247\tmissing-word-readings-20261221:14\t太后\t太后\ttai hou\t\t75279\t\tmissing-word-readings-20261221:14\n75248\tmissing-word-readings-20261221:15\t上游\t上游\tshang you\t\t75280\t\tmissing-word-readings-20261221:15\n75249\tmissing-word-readings-20261221:16\t下游\t下游\txia you\t\t75281\t\tmissing-word-readings-20261221:16\n75250\tmissing-word-readings-20261221:17\t倒霉\t倒霉\tdao mei\t\t75282\t\tmissing-word-readings-20261221:17\n75251\tmissing-word-readings-20261221:18\t岩石\t岩石\tyan shi\t\t75283\t\tmissing-word-readings-20261221:18\n75252\tmissing-word-readings-20261221:19\t夸克\t夸克\tkua ke\t\t75284\t\tmissing-word-readings-20261221:19\n75253\tmissing-word-readings-20261221:20\t千里\t千里\tqian li\t\t75285\t\tmissing-word-readings-20261221:20\n75254\tmissing-word-readings-20261221:21\t里程\t里程\tli cheng\t\t75286\t\tmissing-word-readings-20261221:21\n75255\tmissing-word-readings-20261221:22\t云云\t云云\tyun yun\t\t75287\t\tmissing-word-readings-20261221:22\n75256\tmissing-word-readings-20261221:23\t不划算\t不划算\tbu hua suan\t\t75288\t\tmissing-word-readings-20261221:23\n75257\tmissing-word-readings-20261221:24\t里程碑\t里程碑\tli cheng bei\t\t75289\t\tmissing-word-readings-20261221:24\n75258\tmissing-word-readings-20261221:25\t平方公里\t平方公里\tping fang gong li\t\t75290\t\tmissing-word-readings-20261221:25\n75259\tmissing-word-readings-20261221:26\t划船\t划船\thua chuan\t\t75291\t\tmissing-word-readings-20261221:26\n75260\tmissing-word-readings-20261221:27\t北斗\t北斗\tbei dou\t\t75292\t\tmissing-word-readings-20261221:27\n75261\tmissing-word-readings-20261221:28\t征途\t征途\tzheng tu\t\t75293\t\tmissing-word-readings-20261221:28\n75262\tmissing-word-readings-20261221:29\t王后\t王后\twang hou\t\t75294\t\tmissing-word-readings-20261221:29\n75263\tmissing-word-readings-20261221:30\t尼采\t尼采\tni cai\t\t75295\t\tmissing-word-readings-20261221:30\n75264\tmissing-word-readings-20261221:31\t游泳池\t游泳池\tyou yong chi\t\t75296\t\tmissing-word-readings-20261221:31\n75265\tmissing-word-readings-20261221:32\t香格里拉\t香格里拉\txiang ge li la\t\t75297\t\tmissing-word-readings-20261221:32\n75266\tmissing-word-readings-20261221:33\t中游\t中游\tzhong you\t\t75298\t\tmissing-word-readings-20261221:33\n75267\tmissing-word-readings-20261221:34\t游牧民族\t游牧民族\tyou mu min zu\t\t75299\t\tmissing-word-readings-20261221:34\n75268\tmissing-word-readings-20261221:35\t文采\t文采\twen cai\t\t75300\t\tmissing-word-readings-20261221:35\n75269\tmissing-word-readings-20261221:36\t伙食\t伙食\thuo shi\t\t75301\t\tmissing-word-readings-20261221:36\n75270\tmissing-word-readings-20261221:37\t肥皂\t肥皂\tfei zao\t\t75302\t\tmissing-word-readings-20261221:37\n75271\tmissing-word-readings-20261221:38\t里昂\t里昂\tli ang\t\t75303\t\tmissing-word-readings-20261221:38\n75272\tmissing-word-readings-20261221:39\t相干\t相干\txiang gan\t\t75304\t\tmissing-word-readings-20261221:39\n75273\tmissing-word-readings-20261221:40\t茶几\t茶几\tcha ji\t\t75305\t\tmissing-word-readings-20261221:40\n75274\tmissing-word-readings-20261221:41\t馬德里\t馬德里\tma de li\t\t75306\t\tmissing-word-readings-20261221:41\n75275\tmissing-word-readings-20261221:42\t岳父\t岳父\tyue fu\t\t75307\t\tmissing-word-readings-20261221:42\n75276\tmissing-word-readings-20261221:43\t人云亦云\t人云亦云\tren yun yi yun\t\t75308\t\tmissing-word-readings-20261221:43\n75277\tmissing-word-readings-20261221:44\t征程\t征程\tzheng cheng\t\t75309\t\tmissing-word-readings-20261221:44\n75278\tmissing-word-readings-20261221:45\t岳母\t岳母\tyue mu\t\t75310\t\tmissing-word-readings-20261221:45\n75279\tmissing-word-readings-20261221:46\t影后\t影后\tying hou\t\t75311\t\tmissing-word-readings-20261221:46\n75280\tmissing-word-readings-20261221:47\t占卜\t占卜\tzhan bu\t\t75312\t\tmissing-word-readings-20261221:47\n75281\tmissing-word-readings-20261221:48\t百里\t百里\tbai li\t\t75313\t\tmissing-word-readings-20261221:48\n75282\tmissing-word-readings-20261221:49\t故里\t故里\tgu li\t\t75314\t\tmissing-word-readings-20261221:49\n75283\tmissing-word-readings-20261221:50\t漏斗\t漏斗\tlou dou\t\t75315\t\tmissing-word-readings-20261221:50\n75284\tmissing-word-readings-20261221:51\t興高采烈\t興高采烈\txing gao cai lie\t\t75316\t\tmissing-word-readings-20261221:51\n75285\tmissing-word-readings-20261221:52\t不知所云\t不知所云\tbu zhi suo yun\t\t75317\t\tmissing-word-readings-20261221:52\n75286\tmissing-word-readings-20261221:53\t游牧\t游牧\tyou mu\t\t75318\t\tmissing-word-readings-20261221:53\n75287\tmissing-word-readings-20261221:54\t香皂\t香皂\txiang zao\t\t75319\t\tmissing-word-readings-20261221:54\n75288\tmissing-word-readings-20261221:55\t千里馬\t千里馬\tqian li ma\t\t75320\t\tmissing-word-readings-20261221:55\n75289\tmissing-word-readings-20261221:56\t斯里蘭卡\t斯里蘭卡\tsi li lan ka\t\t75321\t\tmissing-word-readings-20261221:56\n75290\tmissing-word-readings-20261221:57\t占星\t占星\tzhan xing\t\t75322\t\tmissing-word-readings-20261221:57\n75291\tmissing-word-readings-20261221:58\t神采\t神采\tshen cai\t\t75323\t\tmissing-word-readings-20261221:58\n75292\tmissing-word-readings-20261221:59\t吉凶\t吉凶\tji xiong\t\t75324\t\tmissing-word-readings-20261221:59\n75293\tmissing-word-readings-20261221:60\t斗篷\t斗篷\tdou peng\t\t75325\t\tmissing-word-readings-20261221:60\n75294\tmissing-word-readings-20261221:61\t准予\t准予\tzhun yu\t\t75326\t\tmissing-word-readings-20261221:61\n75295\tmissing-word-readings-20261221:62\t神采飛揚\t神采飛揚\tshen cai fei yang\t\t75327\t\tmissing-word-readings-20261221:62\n75296\tmissing-word-readings-20261221:63\t后羿\t后羿\thou yi\t\t75328\t\tmissing-word-readings-20261221:63\n75297\tmissing-word-readings-20261221:64\t拮据\t拮据\tjie ju\t\t75329\t\tmissing-word-readings-20261221:64\n75298\tmissing-word-readings-20261221:65\t里斯本\t里斯本\tli si ben\t\t75330\t\tmissing-word-readings-20261221:65\n75299\tmissing-word-readings-20261221:66\t游水\t游水\tyou shui\t\t75331\t\tmissing-word-readings-20261221:66\n75300\tmissing-word-readings-20261221:67\t里人\t里人\tli ren\t\t75332\t\tmissing-word-readings-20261221:67\n75301\tmissing-word-readings-20261221:68\t泰斗\t泰斗\ttai dou\t\t75333\t\tmissing-word-readings-20261221:68\n75302\tmissing-word-readings-20261221:69\t精采\t精采\tjing cai\t\t75334\t\tmissing-word-readings-20261221:69\n75303\tmissing-word-readings-20261221:70\t辟邪\t辟邪\tbi xie\t\t75335\t\tmissing-word-readings-20261221:70\n75304\tmissing-word-readings-20261221:71\t辟邪\t辟邪\tpi xie\t\t75336\t\tmissing-word-readings-20261221:71\n75305\tmissing-word-readings-20261221:72\t八里\t八里\tba li\t\t75337\t\tmissing-word-readings-20261221:72\n75306\tmissing-word-readings-20261221:73\t肥皂劇\t肥皂劇\tfei zao ju\t\t75338\t\tmissing-word-readings-20261221:73\n75307\tmissing-word-readings-20261221:74\t北里\t北里\tbei li\t\t75339\t\tmissing-word-readings-20261221:74\n75308\tmissing-word-readings-20261221:75\t伙食費\t伙食費\thuo shi fei\t\t75340\t\tmissing-word-readings-20261221:75\n"
+    }
+  },
+  "unchanged_essay_sha256": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a"
+}

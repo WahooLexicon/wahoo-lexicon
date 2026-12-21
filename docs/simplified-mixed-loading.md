@@ -1,14 +1,14 @@
 # 简体英文与混合词加载规则
 
-v0.9.0 发布构建将简体405条英文与中英混合词分流到 `wahoo_simplified_mixed.dict.yaml`；中文表仍为 `wahoo_main.dict.yaml`，中文入口只导入中文表。完整源主表保持617,155条读音记录不变。
+v0.9.0 发布构建将简体405条英文与中英混合词分流到 `wahoo_simplified_mixed.dict.yaml`；中文表仍为 `wahoo_main.dict.yaml`，中文入口只导入中文表。该发布标签的完整源主表为617,155条读音记录；当前未发布工作副本已精简为136,679条显式记录，另由词频生成480,478条读音。
 
-完整源主表 `candidates/wahoo_main/wahoo_main.dict.yaml` 保留全部词条、原编码、原有百分比权重及来源。发布构建按简体自己的精确分流清单生成中文拼音表和英文／中英混合词表；两者均引用 `vocabulary: wahoo_simplified_essay`，基础词频来自 `wahoo_simplified_essay.txt`，普通词条权重留空，不另填固定权重。
+源主表 `candidates/wahoo_main/wahoo_main.dict.yaml` 保留全部405条英文／混合词、必要中文显式编码和原有百分比；其余中文记录的原编码及来源按[精简维护说明](simplified-compaction.md)保留。发布构建按简体自己的精确分流清单生成中文拼音表和英文／中英混合词表；两者均引用 `vocabulary: wahoo_simplified_essay`，基础词频来自 `wahoo_simplified_essay.txt`，普通词条权重留空，不另填固定权重。
 
 英文／混合词须使用独立的 `script_translator` 和独立 prism，由对应依赖方案生成。不得把混合词表加入中文主表的 `import_tables`，不得复用中文 prism，也不得将单字母编码重新导入中文拼音音节表。完整源主表用于维护与构建，不得与生成的分流表重复加载。
 
 保留简体原有编码，不照搬繁体逐字母编码，不臆造汉语读音。分流须结合词形和精确来源记录，不能仅凭编码含单字母判定；中文词条“呣 m”不属于英文／混合词。简繁分流清单分别维护，不跨体系转移词条或词频。
 
-参照繁体随包最小方案，混合词翻译器关闭自动造句、用户学习和补全，设置 `initial_quality: 1`；该值是翻译器配置，不是基础词频。简拼规则须按简体原编码单独核验。产品方案如启用模糊音、纠错、补全或用户词典，应分别配置并验证，不能直接套用繁体的验收结果。
+参照繁体随包最小方案，当前源码通过 `lua_translator@*wahoo_mixed` 自动加载 `lua/wahoo_mixed.lua`，模块在 `mixed_words` 命名空间创建独立 `script_translator`，仅拦截其 `sentence` 候选。保留正常混合词、部分匹配和中文组句，关闭用户学习和补全，设置 `initial_quality: 1`；该值是翻译器配置，不是基础词频。简拼规则须按简体原编码单独核验。产品方案如启用模糊音、纠错、补全或用户词典，应分别配置并验证，不能直接套用繁体的验收结果。
 
 精确分流元数据须记录完整源文件哈希、来源行、原记录、运行时对应位置及中文表和混合词表的正文哈希，并支持无损还原完整源记录。新增或修改相关词条后须同步清单、哈希和构建校验；历史来源与旧版本记录保持原样。
 
@@ -16,4 +16,6 @@ v0.9.0 发布构建将简体405条英文与中英混合词分流到 `wahoo_simpl
 
 混合词依赖方案 `wahoo_simplified_mixed.schema.yaml` 只为原记录的中文音节生成首字母及 zh/ch/sh 派生拼写；整段英文编码保持，例如 `AI编程` 可输入 `aibc`，`C位` 可输入 `cw`，`DeepSeek` 仍输入 `deepseek`。派生仅用于独立混合词 prism，普通中文仍使用标准简拼。词形、源编码和词频不因这些拼写规则改变。
 
-分流清单为 `candidates/wahoo_main/metadata/mixed-code-routing-20261220.json`。中文表与混合表的正文必须能逐字节还原完整源表；中文“呣 m”仍在中文表。安装时须复制全部 `rime/` 文件并重新部署，不加载完整维护源表，不重复导入旧8105表。
+当前分流清单为 `candidates/wahoo_main/metadata/mixed-code-routing-compaction-20261221.json`，旧清单保留。中文表与混合表的正文必须能逐字节还原当前显式源表；中文“呣 m”仍在中文表。安装时须复制全部 `rime/` 文件并重新部署，不加载完整维护源表，不重复导入旧8105表。
+
+当前源码构建的最小方案新增 `librime-lua` 依赖，需支持模块自动加载及 `Component.ScriptTranslator`。完整复制 `rime/` 目录即可加载模块，无需覆盖已有 `rime.lua`。受测引擎为本机固定的 librime 1.13.1、1.18.0（均有Lua扩展），不保证任意旧版兼容。仅设置 `script_translator/enable_sentence: false` 无法实现拦截；包装器不阻止底层组句计算，也不禁止人工逐段选择。这是尚未发布的源码修订，不追溯改写旧v0.9.0附件。

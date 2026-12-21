@@ -1,0 +1,31 @@
+{
+  "schema": "wahoo-user-shan-reading-fix-v1",
+  "id": "user-shan-reading-fix-20261221",
+  "baseline": "traditional",
+  "reason": "用户明确要求将膻的原读音tan改为shan，原100.00%权重不变。膻dan 0.00%与基础词频文件保持不变，历史记录保留原样。",
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "cf43d7dd02abe82d51326c52c9cee70a1ea2790cb05e89b5302c8bf95eb1fff0",
+      "after_sha256": "39c06750a496c1e524811f0f4e5e0021822e23872b736680e8b6fe8a42d194ac",
+      "changes": [
+        {
+          "line": 22064,
+          "before": "膻\ttan\t100.00%\n",
+          "after": "膻\tshan\t100.00%\n"
+        }
+      ]
+    },
+    "provenance.tsv": {
+      "before_sha256": "73c518a4389ca94680bf778069fc5986dd95b4a128b1fb9e2d49f6ee9de40898",
+      "after_sha256": "c5336527f07d9d14f975a7641289b7b56e066f23544cb2a8a278a8b7cac1fb14",
+      "changes": [
+        {
+          "line": 22029,
+          "before": "22032\t23466\t膻\t膻\ttan\t100.00%\t22064\t22081\t\n",
+          "after": "22032\t23466\t膻\t膻\tshan\t100.00%\t22064\t22081\tuser-shan-reading-fix-20261221\n"
+        }
+      ]
+    }
+  },
+  "unchanged_essay_sha256": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a"
+}

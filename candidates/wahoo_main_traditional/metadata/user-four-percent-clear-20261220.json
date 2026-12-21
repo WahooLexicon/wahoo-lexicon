@@ -1,0 +1,103 @@
+{
+  "schema": "wahoo-user-four-percent-clear-v1",
+  "id": "user-four-percent-clear-20261220",
+  "baseline": "traditional",
+  "reason": "按用户表格清空業 ye、臺 tai、籲 yu、確 que四条的百分比字段，保留字形与读音；不恢复此前删除的其他读音或基础词频。",
+  "source_table": {
+    "name": "修改百分比权重1.md",
+    "sha256": "c2ddcf68745e3221c43a3879674aaf1ece4afd409cfc404e249e1b7c08804429"
+  },
+  "records": [
+    {
+      "review_id": "R005",
+      "source_line": 6895,
+      "text": "業",
+      "code": "ye",
+      "before_weight": "100%",
+      "after_weight": "",
+      "dictionary_line": 6873
+    },
+    {
+      "review_id": "R035",
+      "source_line": 8807,
+      "text": "臺",
+      "code": "tai",
+      "before_weight": "99.98%",
+      "after_weight": "",
+      "dictionary_line": 8644
+    },
+    {
+      "review_id": "R041",
+      "source_line": 8835,
+      "text": "籲",
+      "code": "yu",
+      "before_weight": "99.98%",
+      "after_weight": "",
+      "dictionary_line": 8671
+    },
+    {
+      "review_id": "R078",
+      "source_line": 20583,
+      "text": "確",
+      "code": "que",
+      "before_weight": "100.00%",
+      "after_weight": "",
+      "dictionary_line": 19524
+    }
+  ],
+  "unchanged_essay_sha256": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a",
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "db3b4c6a43ee954ce1303b78f25e23b06fe7ba2ecb808c584738811f0d93df3a",
+      "after_sha256": "7c9605d8ed05fe5950acf6e85dd24c66d495d67c7a19f10eda19b9e6b4f2a92b",
+      "changes": [
+        {
+          "line": 6873,
+          "before": "業\tye\t100%\n",
+          "after": "業\tye\n"
+        },
+        {
+          "line": 8644,
+          "before": "臺\ttai\t99.98%\n",
+          "after": "臺\ttai\n"
+        },
+        {
+          "line": 8671,
+          "before": "籲\tyu\t99.98%\n",
+          "after": "籲\tyu\n"
+        },
+        {
+          "line": 19524,
+          "before": "確\tque\t100.00%\n",
+          "after": "確\tque\n"
+        }
+      ]
+    },
+    "provenance.tsv": {
+      "before_sha256": "d2c7c5adef396b98230181fd57d617b048554063e4aaaef6efd8fc837b216b78",
+      "after_sha256": "a1ef9d0098722f86ecf77b7ed1e70be6403cf456c5e2ac82a28ad8182e92cf51",
+      "changes": [
+        {
+          "line": 6838,
+          "before": "6838\t6895,15849\t業\t業\tye\t100%\t6873\t6875\t\n",
+          "after": "6838\t6895,15849\t業\t業\tye\t\t6873\t6875\t\n"
+        },
+        {
+          "line": 8609,
+          "before": "8610\t8807,23552\t臺\t臺\ttai\t99.98%\t8644\t8648\t\n",
+          "after": "8610\t8807,23552\t臺\t臺\ttai\t\t8644\t8648\t\n"
+        },
+        {
+          "line": 8636,
+          "before": "8638\t8835,21797\t籲\t籲\tyu\t99.98%\t8671\t8676\t\n",
+          "after": "8638\t8835,21797\t籲\t籲\tyu\t\t8671\t8676\t\n"
+        },
+        {
+          "line": 19489,
+          "before": "19492\t20583,20676\t確\t確\tque\t100.00%\t19524\t19541\t\n",
+          "after": "19492\t20583,20676\t確\t確\tque\t\t19524\t19541\t\n"
+        }
+      ]
+    }
+  }
+}

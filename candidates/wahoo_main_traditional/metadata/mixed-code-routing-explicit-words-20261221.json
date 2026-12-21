@@ -1,0 +1,3672 @@
+{
+  "schema": 1,
+  "id": "mixed-code-routing-explicit-words-20261221",
+  "baseline": "traditional",
+  "reason": "把英文与中英混合词从中文拼音音节表分离，由独立拼音翻译器及独立 prism 加载；完整源记录、原编码及基础词频保留。",
+  "source_dictionary": "wahoo_main_traditional.dict.yaml",
+  "source_dictionary_sha256": "1fbecc2f16ab6e2c4cfaa07733c74e15f1cf345b96d2a16fd9f1c236307f22d2",
+  "essay_sha256": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a",
+  "runtime_payload_sha256": {
+    "wahoo_traditional": "9e7370af0cad0024595c13c39bf0a2cdd8a7188feab10117ef8bd030af905559",
+    "wahoo_traditional_mixed": "7b0a9616833c37c3f98e4289c877bf68e24caf3eba0202fec5f1dd5b4cf93161"
+  },
+  "records": [
+    {
+      "source_line": 67609,
+      "source_body_line": 67573,
+      "source_record": "STEAM教育\ts t e a m jiao yu",
+      "provenance_output_entry": "67577",
+      "source_lines": "doubao-20261215:57",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 1
+    },
+    {
+      "source_line": 67660,
+      "source_body_line": 67624,
+      "source_record": "Uber\tu b e r",
+      "provenance_output_entry": "67628",
+      "source_lines": "doubao-20261215:110",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 2
+    },
+    {
+      "source_line": 67694,
+      "source_body_line": 67658,
+      "source_record": "YouBike\ty o u b i k e",
+      "provenance_output_entry": "67662",
+      "source_lines": "doubao-20261215:144",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 3
+    },
+    {
+      "source_line": 67734,
+      "source_body_line": 67698,
+      "source_record": "TPASS\tt p a s s",
+      "provenance_output_entry": "67702",
+      "source_lines": "doubao-20261215:184",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 4
+    },
+    {
+      "source_line": 67878,
+      "source_body_line": 67842,
+      "source_record": "藝FUN券\tyi f u n quan",
+      "provenance_output_entry": "67846",
+      "source_lines": "doubao-20261215:330",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 5
+    },
+    {
+      "source_line": 67885,
+      "source_body_line": 67849,
+      "source_record": "i原券\ti yuan quan",
+      "provenance_output_entry": "67853",
+      "source_lines": "doubao-20261215:337",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 6
+    },
+    {
+      "source_line": 67986,
+      "source_body_line": 67950,
+      "source_record": "好der\thao d e r",
+      "provenance_output_entry": "67954",
+      "source_lines": "doubao-20261215:440",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 7
+    },
+    {
+      "source_line": 67987,
+      "source_body_line": 67951,
+      "source_record": "潮爽der\tchao shuang d e r",
+      "provenance_output_entry": "67955",
+      "source_lines": "doubao-20261215:441",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 8
+    },
+    {
+      "source_line": 68026,
+      "source_body_line": 67990,
+      "source_record": "OIN\to i n",
+      "provenance_output_entry": "67994",
+      "source_lines": "doubao-20261215:485",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 9
+    },
+    {
+      "source_line": 68091,
+      "source_body_line": 68055,
+      "source_record": "臺灣Pay\ttai wan p a y",
+      "provenance_output_entry": "68059",
+      "source_lines": "doubao-20261215:551",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 10
+    },
+    {
+      "source_line": 68101,
+      "source_body_line": 68065,
+      "source_record": "社交距離App\tshe jiao ju li a p p",
+      "provenance_output_entry": "68069",
+      "source_lines": "doubao-20261215:562",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 11
+    },
+    {
+      "source_line": 68252,
+      "source_body_line": 68216,
+      "source_record": "ESG評鑑\te s g ping jian",
+      "provenance_output_entry": "68220",
+      "source_lines": "doubao-20261215:719",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 12
+    },
+    {
+      "source_line": 68258,
+      "source_body_line": 68222,
+      "source_record": "CPTPP\tc p t p p",
+      "provenance_output_entry": "68226",
+      "source_lines": "doubao-20261215:725",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 13
+    },
+    {
+      "source_line": 68266,
+      "source_body_line": 68230,
+      "source_record": "APEC\ta p e c",
+      "provenance_output_entry": "68234",
+      "source_lines": "doubao-20261215:734",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 14
+    },
+    {
+      "source_line": 68269,
+      "source_body_line": 68233,
+      "source_record": "WHA\tw h a",
+      "provenance_output_entry": "68237",
+      "source_lines": "doubao-20261215:737",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 15
+    },
+    {
+      "source_line": 68319,
+      "source_body_line": 68283,
+      "source_record": "KOL\tk o l",
+      "provenance_output_entry": "68287",
+      "source_lines": "doubao-20261215:791",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 16
+    },
+    {
+      "source_line": 68326,
+      "source_body_line": 68290,
+      "source_record": "MCN\tm c n",
+      "provenance_output_entry": "68294",
+      "source_lines": "doubao-20261215:798",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 17
+    },
+    {
+      "source_line": 68338,
+      "source_body_line": 68302,
+      "source_record": "YouTube頻道\ty o u t u b e pin dao",
+      "provenance_output_entry": "68306",
+      "source_lines": "doubao-20261215:811",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 18
+    },
+    {
+      "source_line": 68341,
+      "source_body_line": 68305,
+      "source_record": "KOC\tk o c",
+      "provenance_output_entry": "68309",
+      "source_lines": "doubao-20261215:814",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 19
+    },
+    {
+      "source_line": 68347,
+      "source_body_line": 68311,
+      "source_record": "Podcast\tp o d c a s t",
+      "provenance_output_entry": "68315",
+      "source_lines": "doubao-20261215:820",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 20
+    },
+    {
+      "source_line": 68406,
+      "source_body_line": 68370,
+      "source_record": "DSE\td s e",
+      "provenance_output_entry": "68374",
+      "source_lines": "doubao-20261215:881",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 21
+    },
+    {
+      "source_line": 68412,
+      "source_body_line": 68376,
+      "source_record": "JUPAS\tj u p a s",
+      "provenance_output_entry": "68380",
+      "source_lines": "doubao-20261215:887",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 22
+    },
+    {
+      "source_line": 68485,
+      "source_body_line": 68449,
+      "source_record": "USR\tu s r",
+      "provenance_output_entry": "68453",
+      "source_lines": "doubao-20261215:960",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 23
+    },
+    {
+      "source_line": 68601,
+      "source_body_line": 68565,
+      "source_record": "Cosplay\tc o s p l a y",
+      "provenance_output_entry": "68569",
+      "source_lines": "doubao-20261215:1077",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 24
+    },
+    {
+      "source_line": 68673,
+      "source_body_line": 68637,
+      "source_record": "OOTD\to o t d",
+      "provenance_output_entry": "68641",
+      "source_lines": "doubao-20261215:1151",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 25
+    },
+    {
+      "source_line": 68797,
+      "source_body_line": 68761,
+      "source_record": "搭lift\tda l i f t",
+      "provenance_output_entry": "68765",
+      "source_lines": "doubao-20261215:1276",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 26
+    },
+    {
+      "source_line": 68802,
+      "source_body_line": 68766,
+      "source_record": "hea\th e a",
+      "provenance_output_entry": "68770",
+      "source_lines": "doubao-20261215:1281",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 27
+    },
+    {
+      "source_line": 68851,
+      "source_body_line": 68815,
+      "source_record": "好hea\thao h e a",
+      "provenance_output_entry": "68819",
+      "source_lines": "doubao-20261215:1333",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 28
+    },
+    {
+      "source_line": 68862,
+      "source_body_line": 68826,
+      "source_record": "好friend\thao f r i e n d",
+      "provenance_output_entry": "68830",
+      "source_lines": "doubao-20261215:1344",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 29
+    },
+    {
+      "source_line": 68863,
+      "source_body_line": 68827,
+      "source_record": "好man\thao m a n",
+      "provenance_output_entry": "68831",
+      "source_lines": "doubao-20261215:1345",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 30
+    },
+    {
+      "source_line": 68864,
+      "source_body_line": 68828,
+      "source_record": "好cute\thao c u t e",
+      "provenance_output_entry": "68832",
+      "source_lines": "doubao-20261215:1346",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 31
+    },
+    {
+      "source_line": 68892,
+      "source_body_line": 68856,
+      "source_record": "好cool\thao c o o l",
+      "provenance_output_entry": "68860",
+      "source_lines": "doubao-20261215:1377",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 32
+    },
+    {
+      "source_line": 68893,
+      "source_body_line": 68857,
+      "source_record": "好in\thao i n",
+      "provenance_output_entry": "68861",
+      "source_lines": "doubao-20261215:1378",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 33
+    },
+    {
+      "source_line": 68894,
+      "source_body_line": 68858,
+      "source_record": "好out\thao o u t",
+      "provenance_output_entry": "68862",
+      "source_lines": "doubao-20261215:1379",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 34
+    },
+    {
+      "source_line": 68906,
+      "source_body_line": 68870,
+      "source_record": "呃like\te l i k e",
+      "provenance_output_entry": "68874",
+      "source_lines": "doubao-20261215:1391",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 35
+    },
+    {
+      "source_line": 68924,
+      "source_body_line": 68888,
+      "source_record": "hea做\th e a zuo",
+      "provenance_output_entry": "68892",
+      "source_lines": "doubao-20261215:1409",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 36
+    },
+    {
+      "source_line": 68927,
+      "source_body_line": 68891,
+      "source_record": "爆seed\tbao s e e d",
+      "provenance_output_entry": "68895",
+      "source_lines": "doubao-20261215:1412",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 37
+    },
+    {
+      "source_line": 68937,
+      "source_body_line": 68901,
+      "source_record": "friend過打band\tf r i e n d guo da b a n d",
+      "provenance_output_entry": "68905",
+      "source_lines": "doubao-20261215:1422",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 38
+    },
+    {
+      "source_line": 68938,
+      "source_body_line": 68902,
+      "source_record": "好smart\thao s m a r t",
+      "provenance_output_entry": "68906",
+      "source_lines": "doubao-20261215:1423",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 39
+    },
+    {
+      "source_line": 68939,
+      "source_body_line": 68903,
+      "source_record": "好pro\thao p r o",
+      "provenance_output_entry": "68907",
+      "source_lines": "doubao-20261215:1424",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 40
+    },
+    {
+      "source_line": 68940,
+      "source_body_line": 68904,
+      "source_record": "好nice\thao n i c e",
+      "provenance_output_entry": "68908",
+      "source_lines": "doubao-20261215:1425",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 41
+    },
+    {
+      "source_line": 68958,
+      "source_body_line": 68922,
+      "source_record": "搞gag\tgao g a g",
+      "provenance_output_entry": "68926",
+      "source_lines": "doubao-20261215:1443",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 42
+    },
+    {
+      "source_line": 68969,
+      "source_body_line": 68933,
+      "source_record": "OT錢\to t qian",
+      "provenance_output_entry": "68937",
+      "source_lines": "doubao-20261215:1454",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 43
+    },
+    {
+      "source_line": 68983,
+      "source_body_line": 68947,
+      "source_record": "好hot\thao h o t",
+      "provenance_output_entry": "68951",
+      "source_lines": "doubao-20261215:1468",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 44
+    },
+    {
+      "source_line": 68984,
+      "source_body_line": 68948,
+      "source_record": "好hit\thao h i t",
+      "provenance_output_entry": "68952",
+      "source_lines": "doubao-20261215:1469",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 45
+    },
+    {
+      "source_line": 68985,
+      "source_body_line": 68949,
+      "source_record": "old school\to l d s c h o o l",
+      "provenance_output_entry": "68953",
+      "source_lines": "doubao-20261215:1470",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 46
+    },
+    {
+      "source_line": 68986,
+      "source_body_line": 68950,
+      "source_record": "vintage\tv i n t a g e",
+      "provenance_output_entry": "68954",
+      "source_lines": "doubao-20261215:1471",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 47
+    },
+    {
+      "source_line": 68987,
+      "source_body_line": 68951,
+      "source_record": "好sharp\thao s h a r p",
+      "provenance_output_entry": "68955",
+      "source_lines": "doubao-20261215:1472",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 48
+    },
+    {
+      "source_line": 69013,
+      "source_body_line": 68977,
+      "source_record": "hea爆\th e a bao",
+      "provenance_output_entry": "68981",
+      "source_lines": "doubao-20261215:1499",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 49
+    },
+    {
+      "source_line": 69015,
+      "source_body_line": 68979,
+      "source_record": "爆like\tbao l i k e",
+      "provenance_output_entry": "68983",
+      "source_lines": "doubao-20261215:1501",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 50
+    },
+    {
+      "source_line": 69029,
+      "source_body_line": 68993,
+      "source_record": "出post\tchu p o s t",
+      "provenance_output_entry": "68997",
+      "source_lines": "doubao-20261215:1515",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 51
+    },
+    {
+      "source_line": 69031,
+      "source_body_line": 68995,
+      "source_record": "book場\tb o o k chang",
+      "provenance_output_entry": "68999",
+      "source_lines": "doubao-20261215:1517",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 52
+    },
+    {
+      "source_line": 69032,
+      "source_body_line": 68996,
+      "source_record": "in charge\ti n c h a r g e",
+      "provenance_output_entry": "69000",
+      "source_lines": "doubao-20261215:1518",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 53
+    },
+    {
+      "source_line": 69082,
+      "source_body_line": 69046,
+      "source_record": "hit爆\th i t bao",
+      "provenance_output_entry": "69050",
+      "source_lines": "doubao-20261215:1569",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 54
+    },
+    {
+      "source_line": 69083,
+      "source_body_line": 69047,
+      "source_record": "retro\tr e t r o",
+      "provenance_output_entry": "69051",
+      "source_lines": "doubao-20261215:1570",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 55
+    },
+    {
+      "source_line": 69084,
+      "source_body_line": 69048,
+      "source_record": "好solid\thao s o l i d",
+      "provenance_output_entry": "69052",
+      "source_lines": "doubao-20261215:1571",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 56
+    },
+    {
+      "source_line": 69085,
+      "source_body_line": 69049,
+      "source_record": "好fresh\thao f r e s h",
+      "provenance_output_entry": "69053",
+      "source_lines": "doubao-20261215:1572",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 57
+    },
+    {
+      "source_line": 69086,
+      "source_body_line": 69050,
+      "source_record": "好firm\thao f i r m",
+      "provenance_output_entry": "69054",
+      "source_lines": "doubao-20261215:1573",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 58
+    },
+    {
+      "source_line": 69109,
+      "source_body_line": 69073,
+      "source_record": "唔work\twu w o r k",
+      "provenance_output_entry": "69077",
+      "source_lines": "doubao-20261215:1597",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 59
+    },
+    {
+      "source_line": 69123,
+      "source_body_line": 69087,
+      "source_record": "好fake\thao f a k e",
+      "provenance_output_entry": "69091",
+      "source_lines": "doubao-20261215:1611",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 60
+    },
+    {
+      "source_line": 69124,
+      "source_body_line": 69088,
+      "source_record": "book枱\tb o o k tai",
+      "provenance_output_entry": "69092",
+      "source_lines": "doubao-20261215:1612",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 61
+    },
+    {
+      "source_line": 69125,
+      "source_body_line": 69089,
+      "source_record": "double check\td o u b l e c h e c k",
+      "provenance_output_entry": "69093",
+      "source_lines": "doubao-20261215:1613",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 62
+    },
+    {
+      "source_line": 69126,
+      "source_body_line": 69090,
+      "source_record": "follow up\tf o l l o w u p",
+      "provenance_output_entry": "69094",
+      "source_lines": "doubao-20261215:1614",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 63
+    },
+    {
+      "source_line": 69127,
+      "source_body_line": 69091,
+      "source_record": "OT到爆\to t dao bao",
+      "provenance_output_entry": "69095",
+      "source_lines": "doubao-20261215:1615",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 64
+    },
+    {
+      "source_line": 69144,
+      "source_body_line": 69108,
+      "source_record": "好sick\thao s i c k",
+      "provenance_output_entry": "69112",
+      "source_lines": "doubao-20261215:1632",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 65
+    },
+    {
+      "source_line": 69149,
+      "source_body_line": 69113,
+      "source_record": "chill\tc h i l l",
+      "provenance_output_entry": "69117",
+      "source_lines": "doubao-20261215:1637",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 66
+    },
+    {
+      "source_line": 69151,
+      "source_body_line": 69115,
+      "source_record": "唔make sense\twu m a k e s e n s e",
+      "provenance_output_entry": "69119",
+      "source_lines": "doubao-20261215:1639",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 67
+    },
+    {
+      "source_line": 69158,
+      "source_body_line": 69122,
+      "source_record": "好juicy\thao j u i c y",
+      "provenance_output_entry": "69126",
+      "source_lines": "doubao-20261215:1646",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 68
+    },
+    {
+      "source_line": 69164,
+      "source_body_line": 69128,
+      "source_record": "好chill\thao c h i l l",
+      "provenance_output_entry": "69132",
+      "source_lines": "doubao-20261215:1652",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 69
+    },
+    {
+      "source_line": 69166,
+      "source_body_line": 69130,
+      "source_record": "唔啱channel\twu yan c h a n n e l",
+      "provenance_output_entry": "69134",
+      "source_lines": "doubao-20261215:1654",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 70
+    },
+    {
+      "source_line": 69168,
+      "source_body_line": 69132,
+      "source_record": "抽水post\tchou shui p o s t",
+      "provenance_output_entry": "69136",
+      "source_lines": "doubao-20261215:1656",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 71
+    },
+    {
+      "source_line": 69182,
+      "source_body_line": 69146,
+      "source_record": "出story\tchu s t o r y",
+      "provenance_output_entry": "69150",
+      "source_lines": "doubao-20261215:1670",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 72
+    },
+    {
+      "source_line": 69188,
+      "source_body_line": 69152,
+      "source_record": "出reel\tchu r e e l",
+      "provenance_output_entry": "69156",
+      "source_lines": "doubao-20261215:1676",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 73
+    },
+    {
+      "source_line": 69280,
+      "source_body_line": 69244,
+      "source_record": "Maker\tm a k e r",
+      "provenance_output_entry": "69248",
+      "source_lines": "doubao-20261215:1771",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 74
+    },
+    {
+      "source_line": 69323,
+      "source_body_line": 69287,
+      "source_record": "FIRE\tf i r e",
+      "provenance_output_entry": "69291",
+      "source_lines": "doubao-20261215:1814",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 75
+    },
+    {
+      "source_line": 69340,
+      "source_body_line": 69304,
+      "source_record": "IC設計\ti c she ji",
+      "provenance_output_entry": "69308",
+      "source_lines": "doubao-20261215:1831",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 76
+    },
+    {
+      "source_line": 69349,
+      "source_body_line": 69313,
+      "source_record": "MICE\tm i c e",
+      "provenance_output_entry": "69317",
+      "source_lines": "doubao-20261215:1840",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 77
+    },
+    {
+      "source_line": 69390,
+      "source_body_line": 69354,
+      "source_record": "CDMO\tc d m o",
+      "provenance_output_entry": "69358",
+      "source_lines": "doubao-20261215:1882",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 78
+    },
+    {
+      "source_line": 69437,
+      "source_body_line": 69401,
+      "source_record": "N無人士\tn wu ren shi",
+      "provenance_output_entry": "69405",
+      "source_lines": "doubao-20261215:1929",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 79
+    },
+    {
+      "source_line": 69612,
+      "source_body_line": 69576,
+      "source_record": "NFT\tn f t",
+      "provenance_output_entry": "69580",
+      "source_lines": "doubao-20261215:2106",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 80
+    },
+    {
+      "source_line": 69623,
+      "source_body_line": 69587,
+      "source_record": "生成式AI\tsheng cheng shi a i",
+      "provenance_output_entry": "69591",
+      "source_lines": "doubao-20261215:2117",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 81
+    },
+    {
+      "source_line": 69624,
+      "source_body_line": 69588,
+      "source_record": "AI生成\ta i sheng cheng",
+      "provenance_output_entry": "69592",
+      "source_lines": "doubao-20261215:2118",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 82
+    },
+    {
+      "source_line": 69629,
+      "source_body_line": 69593,
+      "source_record": "AI伺服器\ta i ci fu qi",
+      "provenance_output_entry": "69597",
+      "source_lines": "doubao-20261215:2123",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 83
+    },
+    {
+      "source_line": 69631,
+      "source_body_line": 69595,
+      "source_record": "AI助手\ta i zhu shou",
+      "provenance_output_entry": "69599",
+      "source_lines": "doubao-20261215:2125",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 84
+    },
+    {
+      "source_line": 69635,
+      "source_body_line": 69599,
+      "source_record": "AI代理\ta i dai li",
+      "provenance_output_entry": "69603",
+      "source_lines": "doubao-20261215:2129",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 85
+    },
+    {
+      "source_line": 69901,
+      "source_body_line": 69865,
+      "source_record": "CAS臺灣優良農產品\tc a s tai wan you liang nong chan pin",
+      "provenance_output_entry": "69869",
+      "source_lines": "doubao-20261215:2409",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 86
+    },
+    {
+      "source_line": 69932,
+      "source_body_line": 69896,
+      "source_record": "HBL\th b l",
+      "provenance_output_entry": "69900",
+      "source_lines": "doubao-20261215:2442",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 87
+    },
+    {
+      "source_line": 69933,
+      "source_body_line": 69897,
+      "source_record": "UBA\tu b a",
+      "provenance_output_entry": "69901",
+      "source_lines": "doubao-20261215:2443",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 88
+    },
+    {
+      "source_line": 69947,
+      "source_body_line": 69911,
+      "source_record": "World Gym\tw o r l d g y m",
+      "provenance_output_entry": "69915",
+      "source_lines": "doubao-20261215:2457",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 89
+    },
+    {
+      "source_line": 69956,
+      "source_body_line": 69920,
+      "source_record": "PLG\tp l g",
+      "provenance_output_entry": "69924",
+      "source_lines": "doubao-20261215:2466",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 90
+    },
+    {
+      "source_line": 70090,
+      "source_body_line": 70054,
+      "source_record": "iBond\ti b o n d",
+      "provenance_output_entry": "70058",
+      "source_lines": "doubao-20261215:2606",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 91
+    },
+    {
+      "source_line": 70108,
+      "source_body_line": 70072,
+      "source_record": "ETF\te t f",
+      "provenance_output_entry": "70076",
+      "source_lines": "doubao-20261215:2625",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 92
+    },
+    {
+      "source_line": 70151,
+      "source_body_line": 70115,
+      "source_record": "BNPL\tb n p l",
+      "provenance_output_entry": "70119",
+      "source_lines": "doubao-20261215:2669",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 93
+    },
+    {
+      "source_line": 70161,
+      "source_body_line": 70125,
+      "source_record": "主動式ETF\tzhu dong shi e t f",
+      "provenance_output_entry": "70129",
+      "source_lines": "doubao-20261215:2679",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 94
+    },
+    {
+      "source_line": 70193,
+      "source_body_line": 70157,
+      "source_record": "OMO\to m o",
+      "provenance_output_entry": "70161",
+      "source_lines": "doubao-20261215:2711",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 95
+    },
+    {
+      "source_line": 70375,
+      "source_body_line": 70339,
+      "source_record": "卡拉OK\tka la o k",
+      "provenance_output_entry": "70343",
+      "source_lines": "doubao-20261215:2896",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 96
+    },
+    {
+      "source_line": 70486,
+      "source_body_line": 70450,
+      "source_record": "AI繪圖\ta i hui tu",
+      "provenance_output_entry": "70454",
+      "source_lines": "doubao-20261215:3008",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 97
+    },
+    {
+      "source_line": 70500,
+      "source_body_line": 70464,
+      "source_record": "Sketch\ts k e t c h",
+      "provenance_output_entry": "70468",
+      "source_lines": "doubao-20261215:3022",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 98
+    },
+    {
+      "source_line": 70502,
+      "source_body_line": 70466,
+      "source_record": "Figma\tf i g m a",
+      "provenance_output_entry": "70470",
+      "source_lines": "doubao-20261215:3024",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 99
+    },
+    {
+      "source_line": 70503,
+      "source_body_line": 70467,
+      "source_record": "Adobe XD\ta d o b e x d",
+      "provenance_output_entry": "70471",
+      "source_lines": "doubao-20261215:3025",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 100
+    },
+    {
+      "source_line": 70507,
+      "source_body_line": 70471,
+      "source_record": "MasterGo\tm a s t e r g o",
+      "provenance_output_entry": "70475",
+      "source_lines": "doubao-20261215:3029",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 101
+    },
+    {
+      "source_line": 70508,
+      "source_body_line": 70472,
+      "source_record": "Pixso\tp i x s o",
+      "provenance_output_entry": "70476",
+      "source_lines": "doubao-20261215:3030",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 102
+    },
+    {
+      "source_line": 70523,
+      "source_body_line": 70487,
+      "source_record": "AI換臉\ta i huan lian",
+      "provenance_output_entry": "70491",
+      "source_lines": "doubao-20261215:3045",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 103
+    },
+    {
+      "source_line": 70524,
+      "source_body_line": 70488,
+      "source_record": "AI配音\ta i pei yin",
+      "provenance_output_entry": "70492",
+      "source_lines": "doubao-20261215:3046",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 104
+    },
+    {
+      "source_line": 70525,
+      "source_body_line": 70489,
+      "source_record": "AI字幕\ta i zi mu",
+      "provenance_output_entry": "70493",
+      "source_lines": "doubao-20261215:3047",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 105
+    },
+    {
+      "source_line": 70580,
+      "source_body_line": 70544,
+      "source_record": "AI動畫\ta i dong hua",
+      "provenance_output_entry": "70548",
+      "source_lines": "doubao-20261215:3102",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 106
+    },
+    {
+      "source_line": 70587,
+      "source_body_line": 70551,
+      "source_record": "AI建模\ta i jian mo",
+      "provenance_output_entry": "70555",
+      "source_lines": "doubao-20261215:3109",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 107
+    },
+    {
+      "source_line": 70590,
+      "source_body_line": 70554,
+      "source_record": "AI設計工具\ta i she ji gong ju",
+      "provenance_output_entry": "70558",
+      "source_lines": "doubao-20261215:3112",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 108
+    },
+    {
+      "source_line": 70596,
+      "source_body_line": 70560,
+      "source_record": "AI版權爭議\ta i ban quan zheng yi",
+      "provenance_output_entry": "70564",
+      "source_lines": "doubao-20261215:3118",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 109
+    },
+    {
+      "source_line": 70658,
+      "source_body_line": 70622,
+      "source_record": "AI創意總監\ta i chuang yi zong jian",
+      "provenance_output_entry": "70626",
+      "source_lines": "doubao-20261215:3180",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 110
+    },
+    {
+      "source_line": 70660,
+      "source_body_line": 70624,
+      "source_record": "設計評審AI\tshe ji ping shen a i",
+      "provenance_output_entry": "70628",
+      "source_lines": "doubao-20261215:3182",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 111
+    },
+    {
+      "source_line": 70671,
+      "source_body_line": 70635,
+      "source_record": "IP形象\ti p xing xiang",
+      "provenance_output_entry": "70639",
+      "source_lines": "doubao-20261215:3193",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 112
+    },
+    {
+      "source_line": 70672,
+      "source_body_line": 70636,
+      "source_record": "IP授權\ti p shou quan",
+      "provenance_output_entry": "70640",
+      "source_lines": "doubao-20261215:3194",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 113
+    },
+    {
+      "source_line": 70677,
+      "source_body_line": 70641,
+      "source_record": "IP孵化\ti p fu hua",
+      "provenance_output_entry": "70645",
+      "source_lines": "doubao-20261215:3199",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 114
+    },
+    {
+      "source_line": 70678,
+      "source_body_line": 70642,
+      "source_record": "IP衍生品\ti p yan sheng pin",
+      "provenance_output_entry": "70646",
+      "source_lines": "doubao-20261215:3200",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 115
+    },
+    {
+      "source_line": 70688,
+      "source_body_line": 70652,
+      "source_record": "PBR材質\tp b r cai zhi",
+      "provenance_output_entry": "70656",
+      "source_lines": "doubao-20261215:3210",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 116
+    },
+    {
+      "source_line": 70771,
+      "source_body_line": 70735,
+      "source_record": "A/B測試\ta b ce shi",
+      "provenance_output_entry": "70739",
+      "source_lines": "doubao-20261215:3293",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 117
+    },
+    {
+      "source_line": 70772,
+      "source_body_line": 70736,
+      "source_record": "NPS\tn p s",
+      "provenance_output_entry": "70740",
+      "source_lines": "doubao-20261215:3294",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 118
+    },
+    {
+      "source_line": 70859,
+      "source_body_line": 70823,
+      "source_record": "MG動畫\tm g dong hua",
+      "provenance_output_entry": "70827",
+      "source_lines": "doubao-20261215:3381",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 119
+    },
+    {
+      "source_line": 70891,
+      "source_body_line": 70855,
+      "source_record": "UV上光\tu v shang guang",
+      "provenance_output_entry": "70859",
+      "source_lines": "doubao-20261215:3413",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 120
+    },
+    {
+      "source_line": 70892,
+      "source_body_line": 70856,
+      "source_record": "區域性UV\tqu yu xing u v",
+      "provenance_output_entry": "70860",
+      "source_lines": "doubao-20261215:3414",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 121
+    },
+    {
+      "source_line": 70893,
+      "source_body_line": 70857,
+      "source_record": "局部UV\tju bu u v",
+      "provenance_output_entry": "70861",
+      "source_lines": "doubao-20261215:3415",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 122
+    },
+    {
+      "source_line": 70930,
+      "source_body_line": 70894,
+      "source_record": "ICC特性檔案\ti c c te xing dang an",
+      "provenance_output_entry": "70898",
+      "source_lines": "doubao-20261215:3453",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 123
+    },
+    {
+      "source_line": 71037,
+      "source_body_line": 71001,
+      "source_record": "CMF設計\tc m f she ji",
+      "provenance_output_entry": "71005",
+      "source_lines": "doubao-20261215:3561",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 124
+    },
+    {
+      "source_line": 71059,
+      "source_body_line": 71023,
+      "source_record": "PPT美化\tp p t mei hua",
+      "provenance_output_entry": "71027",
+      "source_lines": "doubao-20261215:3583",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 125
+    },
+    {
+      "source_line": 71065,
+      "source_body_line": 71029,
+      "source_record": "BP設計\tb p she ji",
+      "provenance_output_entry": "71033",
+      "source_lines": "doubao-20261215:3589",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 126
+    },
+    {
+      "source_line": 71083,
+      "source_body_line": 71047,
+      "source_record": "KV設計\tk v she ji",
+      "provenance_output_entry": "71051",
+      "source_lines": "doubao-20261215:3607",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 127
+    },
+    {
+      "source_line": 71126,
+      "source_body_line": 71090,
+      "source_record": "social海報\ts o c i a l hai bao",
+      "provenance_output_entry": "71094",
+      "source_lines": "doubao-20261215:3651",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 128
+    },
+    {
+      "source_line": 71158,
+      "source_body_line": 71122,
+      "source_record": "LUT調色\tl u t diao se",
+      "provenance_output_entry": "71126",
+      "source_lines": "doubao-20261215:3683",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 129
+    },
+    {
+      "source_line": 71166,
+      "source_body_line": 71130,
+      "source_record": "LED虛擬棚\tl e d xu ni peng",
+      "provenance_output_entry": "71134",
+      "source_lines": "doubao-20261215:3691",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 130
+    },
+    {
+      "source_line": 71175,
+      "source_body_line": 71139,
+      "source_record": "戶外LED螢幕\thu wai l e d ying mu",
+      "provenance_output_entry": "71143",
+      "source_lines": "doubao-20261215:3700",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 131
+    },
+    {
+      "source_line": 71176,
+      "source_body_line": 71140,
+      "source_record": "戶外LED屏\thu wai l e d ping",
+      "provenance_output_entry": "71144",
+      "source_lines": "doubao-20261215:3701",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 132
+    },
+    {
+      "source_line": 71246,
+      "source_body_line": 71210,
+      "source_record": "UI介面美術\tu i jie mian mei shu",
+      "provenance_output_entry": "71214",
+      "source_lines": "doubao-20261215:3772",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 133
+    },
+    {
+      "source_line": 71247,
+      "source_body_line": 71211,
+      "source_record": "UI界面美術\tu i jie mian mei shu",
+      "provenance_output_entry": "71215",
+      "source_lines": "doubao-20261215:3773",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 134
+    },
+    {
+      "source_line": 71414,
+      "source_body_line": 71378,
+      "source_record": "SI設計\ts i she ji",
+      "provenance_output_entry": "71382",
+      "source_lines": "doubao-20261215:3940",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 135
+    },
+    {
+      "source_line": 71464,
+      "source_body_line": 71428,
+      "source_record": "AE\ta e",
+      "provenance_output_entry": "71432",
+      "source_lines": "doubao-20261215:3990",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 136
+    },
+    {
+      "source_line": 71528,
+      "source_body_line": 71492,
+      "source_record": "SaaS\ts a a s",
+      "provenance_output_entry": "71496",
+      "source_lines": "doubao-20261215:4054",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 137
+    },
+    {
+      "source_line": 71529,
+      "source_body_line": 71493,
+      "source_record": "PaaS\tp a a s",
+      "provenance_output_entry": "71497",
+      "source_lines": "doubao-20261215:4055",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 138
+    },
+    {
+      "source_line": 71530,
+      "source_body_line": 71494,
+      "source_record": "IaaS\ti a a s",
+      "provenance_output_entry": "71498",
+      "source_lines": "doubao-20261215:4056",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 139
+    },
+    {
+      "source_line": 71531,
+      "source_body_line": 71495,
+      "source_record": "SCRM\ts c r m",
+      "provenance_output_entry": "71499",
+      "source_lines": "doubao-20261215:4057",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 140
+    },
+    {
+      "source_line": 71571,
+      "source_body_line": 71535,
+      "source_record": "RISC-V\tr i s c v",
+      "provenance_output_entry": "71539",
+      "source_lines": "doubao-20261215:4098",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 141
+    },
+    {
+      "source_line": 71589,
+      "source_body_line": 71553,
+      "source_record": "API閘道器\ta p i zha dao qi",
+      "provenance_output_entry": "71557",
+      "source_lines": "doubao-20261215:4116",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 142
+    },
+    {
+      "source_line": 71590,
+      "source_body_line": 71554,
+      "source_record": "API網關\ta p i wang guan",
+      "provenance_output_entry": "71558",
+      "source_lines": "doubao-20261215:4117",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 143
+    },
+    {
+      "source_line": 71607,
+      "source_body_line": 71571,
+      "source_record": "RPC框架\tr p c kuang jia",
+      "provenance_output_entry": "71575",
+      "source_lines": "doubao-20261215:4134",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 144
+    },
+    {
+      "source_line": 71610,
+      "source_body_line": 71574,
+      "source_record": "分散式ID\tfen san shi i d",
+      "provenance_output_entry": "71578",
+      "source_lines": "doubao-20261215:4137",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 145
+    },
+    {
+      "source_line": 71611,
+      "source_body_line": 71575,
+      "source_record": "分佈式ID\tfen bu shi i d",
+      "provenance_output_entry": "71579",
+      "source_lines": "doubao-20261215:4138",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 146
+    },
+    {
+      "source_line": 71911,
+      "source_body_line": 71875,
+      "source_record": "SaaS化\ts a a s hua",
+      "provenance_output_entry": "71879",
+      "source_lines": "doubao-20261215:4439",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 147
+    },
+    {
+      "source_line": 71922,
+      "source_body_line": 71886,
+      "source_record": "iPaaS\ti p a a s",
+      "provenance_output_entry": "71890",
+      "source_lines": "doubao-20261215:4450",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 148
+    },
+    {
+      "source_line": 71923,
+      "source_body_line": 71887,
+      "source_record": "aPaaS\ta p a a s",
+      "provenance_output_entry": "71891",
+      "source_lines": "doubao-20261215:4451",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 149
+    },
+    {
+      "source_line": 71959,
+      "source_body_line": 71923,
+      "source_record": "ROI模型\tr o i mo xing",
+      "provenance_output_entry": "71927",
+      "source_lines": "doubao-20261215:4487",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 150
+    },
+    {
+      "source_line": 72013,
+      "source_body_line": 71977,
+      "source_record": "埋點SDK\tmai dian s d k",
+      "provenance_output_entry": "71981",
+      "source_lines": "doubao-20261215:4542",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 151
+    },
+    {
+      "source_line": 72107,
+      "source_body_line": 72071,
+      "source_record": "AB實驗平臺\ta b shi yan ping tai",
+      "provenance_output_entry": "72075",
+      "source_lines": "doubao-20261215:4636",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 152
+    },
+    {
+      "source_line": 72125,
+      "source_body_line": 72089,
+      "source_record": "去IOE\tqu i o e",
+      "provenance_output_entry": "72093",
+      "source_lines": "doubao-20261215:4654",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 153
+    },
+    {
+      "source_line": 72174,
+      "source_body_line": 72138,
+      "source_record": "資料Mock\tzi liao m o c k",
+      "provenance_output_entry": "72142",
+      "source_lines": "doubao-20261215:4704",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 154
+    },
+    {
+      "source_line": 72175,
+      "source_body_line": 72139,
+      "source_record": "數據Mock\tshu ju m o c k",
+      "provenance_output_entry": "72143",
+      "source_lines": "doubao-20261215:4705",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 155
+    },
+    {
+      "source_line": 72420,
+      "source_body_line": 72384,
+      "source_record": "RFM模型\tr f m mo xing",
+      "provenance_output_entry": "72388",
+      "source_lines": "doubao-20261215:4950",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 156
+    },
+    {
+      "source_line": 72467,
+      "source_body_line": 72431,
+      "source_record": "AB測試平臺\ta b ce shi ping tai",
+      "provenance_output_entry": "72435",
+      "source_lines": "doubao-20261215:4997",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 157
+    },
+    {
+      "source_line": 72493,
+      "source_body_line": 72457,
+      "source_record": "AI搜尋\ta i sou xun",
+      "provenance_output_entry": "72461",
+      "source_lines": "doubao-20261215:5024",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 158
+    },
+    {
+      "source_line": 72494,
+      "source_body_line": 72458,
+      "source_record": "AI搜索\ta i sou suo",
+      "provenance_output_entry": "72462",
+      "source_lines": "doubao-20261215:5025",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 159
+    },
+    {
+      "source_line": 72495,
+      "source_body_line": 72459,
+      "source_record": "AI原生應用\ta i yuan sheng ying yong",
+      "provenance_output_entry": "72463",
+      "source_lines": "doubao-20261215:5026",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 160
+    },
+    {
+      "source_line": 72496,
+      "source_body_line": 72460,
+      "source_record": "AI工程化\ta i gong cheng hua",
+      "provenance_output_entry": "72464",
+      "source_lines": "doubao-20261215:5027",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 161
+    },
+    {
+      "source_line": 72497,
+      "source_body_line": 72461,
+      "source_record": "AI生成內容標識\ta i sheng cheng nei rong biao shi",
+      "provenance_output_entry": "72465",
+      "source_lines": "doubao-20261215:5028",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 162
+    },
+    {
+      "source_line": 72498,
+      "source_body_line": 72462,
+      "source_record": "AI程式設計助手\ta i cheng shi she ji zhu shou",
+      "provenance_output_entry": "72466",
+      "source_lines": "doubao-20261215:5029",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 163
+    },
+    {
+      "source_line": 72499,
+      "source_body_line": 72463,
+      "source_record": "AI編程助手\ta i bian cheng zhu shou",
+      "provenance_output_entry": "72467",
+      "source_lines": "doubao-20261215:5030",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 164
+    },
+    {
+      "source_line": 72509,
+      "source_body_line": 72473,
+      "source_record": "AI手機\ta i shou ji",
+      "provenance_output_entry": "72477",
+      "source_lines": "doubao-20261215:5040",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 165
+    },
+    {
+      "source_line": 72515,
+      "source_body_line": 72479,
+      "source_record": "AI翻譯\ta i fan yi",
+      "provenance_output_entry": "72483",
+      "source_lines": "doubao-20261215:5046",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 166
+    },
+    {
+      "source_line": 72516,
+      "source_body_line": 72480,
+      "source_record": "AI客服\ta i ke fu",
+      "provenance_output_entry": "72484",
+      "source_lines": "doubao-20261215:5047",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 167
+    },
+    {
+      "source_line": 72535,
+      "source_body_line": 72499,
+      "source_record": "AI繪畫工具\ta i hui hua gong ju",
+      "provenance_output_entry": "72503",
+      "source_lines": "doubao-20261215:5066",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 168
+    },
+    {
+      "source_line": 72536,
+      "source_body_line": 72500,
+      "source_record": "AI寫作\ta i xie zuo",
+      "provenance_output_entry": "72504",
+      "source_lines": "doubao-20261215:5067",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 169
+    },
+    {
+      "source_line": 72537,
+      "source_body_line": 72501,
+      "source_record": "AI潤色\ta i run se",
+      "provenance_output_entry": "72505",
+      "source_lines": "doubao-20261215:5068",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 170
+    },
+    {
+      "source_line": 72539,
+      "source_body_line": 72503,
+      "source_record": "AI摘要\ta i zhai yao",
+      "provenance_output_entry": "72507",
+      "source_lines": "doubao-20261215:5070",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 171
+    },
+    {
+      "source_line": 72540,
+      "source_body_line": 72504,
+      "source_record": "AI會議紀要\ta i hui yi ji yao",
+      "provenance_output_entry": "72508",
+      "source_lines": "doubao-20261215:5071",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 172
+    },
+    {
+      "source_line": 72541,
+      "source_body_line": 72505,
+      "source_record": "AI PPT\ta i p p t",
+      "provenance_output_entry": "72509",
+      "source_lines": "doubao-20261215:5072",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 173
+    },
+    {
+      "source_line": 72542,
+      "source_body_line": 72506,
+      "source_record": "AI外呼\ta i wai hu",
+      "provenance_output_entry": "72510",
+      "source_lines": "doubao-20261215:5073",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 174
+    },
+    {
+      "source_line": 72543,
+      "source_body_line": 72507,
+      "source_record": "AI質檢\ta i zhi jian",
+      "provenance_output_entry": "72511",
+      "source_lines": "doubao-20261215:5074",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 175
+    },
+    {
+      "source_line": 72544,
+      "source_body_line": 72508,
+      "source_record": "AI營銷\ta i ying xiao",
+      "provenance_output_entry": "72512",
+      "source_lines": "doubao-20261215:5075",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 176
+    },
+    {
+      "source_line": 72545,
+      "source_body_line": 72509,
+      "source_record": "AIGC素材\ta i g c su cai",
+      "provenance_output_entry": "72513",
+      "source_lines": "doubao-20261215:5076",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 177
+    },
+    {
+      "source_line": 72546,
+      "source_body_line": 72510,
+      "source_record": "AI模特\ta i mo te",
+      "provenance_output_entry": "72514",
+      "source_lines": "doubao-20261215:5077",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 178
+    },
+    {
+      "source_line": 72547,
+      "source_body_line": 72511,
+      "source_record": "AI商品圖\ta i shang pin tu",
+      "provenance_output_entry": "72515",
+      "source_lines": "doubao-20261215:5078",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 179
+    },
+    {
+      "source_line": 72548,
+      "source_body_line": 72512,
+      "source_record": "AI配音平臺\ta i pei yin ping tai",
+      "provenance_output_entry": "72516",
+      "source_lines": "doubao-20261215:5079",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 180
+    },
+    {
+      "source_line": 72549,
+      "source_body_line": 72513,
+      "source_record": "AI字幕工具\ta i zi mu gong ju",
+      "provenance_output_entry": "72517",
+      "source_lines": "doubao-20261215:5080",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 181
+    },
+    {
+      "source_line": 72550,
+      "source_body_line": 72514,
+      "source_record": "AI剪輯工具\ta i jian ji gong ju",
+      "provenance_output_entry": "72518",
+      "source_lines": "doubao-20261215:5081",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 182
+    },
+    {
+      "source_line": 72551,
+      "source_body_line": 72515,
+      "source_record": "AI設計助手\ta i she ji zhu shou",
+      "provenance_output_entry": "72519",
+      "source_lines": "doubao-20261215:5082",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 183
+    },
+    {
+      "source_line": 72572,
+      "source_body_line": 72536,
+      "source_record": "AI影片工具\ta i ying pian gong ju",
+      "provenance_output_entry": "72540",
+      "source_lines": "doubao-20261215:5103",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 184
+    },
+    {
+      "source_line": 72573,
+      "source_body_line": 72537,
+      "source_record": "AI視頻工具\ta i shi pin gong ju",
+      "provenance_output_entry": "72541",
+      "source_lines": "doubao-20261215:5104",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 185
+    },
+    {
+      "source_line": 72574,
+      "source_body_line": 72538,
+      "source_record": "AI伴寫\ta i ban xie",
+      "provenance_output_entry": "72542",
+      "source_lines": "doubao-20261215:5105",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 186
+    },
+    {
+      "source_line": 72575,
+      "source_body_line": 72539,
+      "source_record": "AI表格\ta i biao ge",
+      "provenance_output_entry": "72543",
+      "source_lines": "doubao-20261215:5106",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 187
+    },
+    {
+      "source_line": 72579,
+      "source_body_line": 72543,
+      "source_record": "AI瀏覽器\ta i liu lan qi",
+      "provenance_output_entry": "72547",
+      "source_lines": "doubao-20261215:5110",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 188
+    },
+    {
+      "source_line": 72580,
+      "source_body_line": 72544,
+      "source_record": "AI筆記\ta i bi ji",
+      "provenance_output_entry": "72548",
+      "source_lines": "doubao-20261215:5111",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 189
+    },
+    {
+      "source_line": 72581,
+      "source_body_line": 72545,
+      "source_record": "AI換裝\ta i huan zhuang",
+      "provenance_output_entry": "72549",
+      "source_lines": "doubao-20261215:5112",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 190
+    },
+    {
+      "source_line": 72582,
+      "source_body_line": 72546,
+      "source_record": "AI試鏡\ta i shi jing",
+      "provenance_output_entry": "72550",
+      "source_lines": "doubao-20261215:5113",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 191
+    },
+    {
+      "source_line": 72583,
+      "source_body_line": 72547,
+      "source_record": "AI選角\ta i xuan jiao",
+      "provenance_output_entry": "72551",
+      "source_lines": "doubao-20261215:5114",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 192
+    },
+    {
+      "source_line": 72595,
+      "source_body_line": 72559,
+      "source_record": "Copilot模式\tc o p i l o t mo shi",
+      "provenance_output_entry": "72563",
+      "source_lines": "doubao-20261215:5126",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 193
+    },
+    {
+      "source_line": 72611,
+      "source_body_line": 72575,
+      "source_record": "AI工作臺\ta i gong zuo tai",
+      "provenance_output_entry": "72579",
+      "source_lines": "doubao-20261215:5142",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 194
+    },
+    {
+      "source_line": 72741,
+      "source_body_line": 72705,
+      "source_record": "AI設計落地\ta i she ji luo di",
+      "provenance_output_entry": "72709",
+      "source_lines": "doubao-20261215:5272",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 195
+    },
+    {
+      "source_line": 72742,
+      "source_body_line": 72706,
+      "source_record": "AI內容運營\ta i nei rong yun ying",
+      "provenance_output_entry": "72710",
+      "source_lines": "doubao-20261215:5273",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 196
+    },
+    {
+      "source_line": 72743,
+      "source_body_line": 72707,
+      "source_record": "AI招聘\ta i zhao pin",
+      "provenance_output_entry": "72711",
+      "source_lines": "doubao-20261215:5274",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 197
+    },
+    {
+      "source_line": 72747,
+      "source_body_line": 72711,
+      "source_record": "AI教師\ta i jiao shi",
+      "provenance_output_entry": "72715",
+      "source_lines": "doubao-20261215:5278",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 198
+    },
+    {
+      "source_line": 72748,
+      "source_body_line": 72712,
+      "source_record": "AI助教\ta i zhu jiao",
+      "provenance_output_entry": "72716",
+      "source_lines": "doubao-20261215:5279",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 199
+    },
+    {
+      "source_line": 72752,
+      "source_body_line": 72716,
+      "source_record": "AI私域助手\ta i si yu zhu shou",
+      "provenance_output_entry": "72720",
+      "source_lines": "doubao-20261215:5283",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 200
+    },
+    {
+      "source_line": 72754,
+      "source_body_line": 72718,
+      "source_record": "AI培訓\ta i pei xun",
+      "provenance_output_entry": "72722",
+      "source_lines": "doubao-20261215:5285",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 201
+    },
+    {
+      "source_line": 72755,
+      "source_body_line": 72719,
+      "source_record": "AI知識管理\ta i zhi shi guan li",
+      "provenance_output_entry": "72723",
+      "source_lines": "doubao-20261215:5286",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 202
+    },
+    {
+      "source_line": 72756,
+      "source_body_line": 72720,
+      "source_record": "AI合規審查\ta i he gui shen cha",
+      "provenance_output_entry": "72724",
+      "source_lines": "doubao-20261215:5287",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 203
+    },
+    {
+      "source_line": 72826,
+      "source_body_line": 72790,
+      "source_record": "可解釋AI\tke jie shi a i",
+      "provenance_output_entry": "72794",
+      "source_lines": "doubao-20261215:5357",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 204
+    },
+    {
+      "source_line": 72839,
+      "source_body_line": 72803,
+      "source_record": "AI倫理\ta i lun li",
+      "provenance_output_entry": "72807",
+      "source_lines": "doubao-20261215:5370",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 205
+    },
+    {
+      "source_line": 72843,
+      "source_body_line": 72807,
+      "source_record": "AI中臺\ta i zhong tai",
+      "provenance_output_entry": "72811",
+      "source_lines": "doubao-20261215:5374",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 206
+    },
+    {
+      "source_line": 72875,
+      "source_body_line": 72839,
+      "source_record": "AI安全評估\ta i an quan ping gu",
+      "provenance_output_entry": "72843",
+      "source_lines": "doubao-20261215:5406",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 207
+    },
+    {
+      "source_line": 72890,
+      "source_body_line": 72854,
+      "source_record": "AI應用落地\ta i ying yong luo di",
+      "provenance_output_entry": "72858",
+      "source_lines": "doubao-20261215:5421",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 208
+    },
+    {
+      "source_line": 72903,
+      "source_body_line": 72867,
+      "source_record": "AI責任保險\ta i ze ren bao xian",
+      "provenance_output_entry": "72871",
+      "source_lines": "doubao-20261215:5434",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 209
+    },
+    {
+      "source_line": 72904,
+      "source_body_line": 72868,
+      "source_record": "AI監管沙盒\ta i jian guan sha he",
+      "provenance_output_entry": "72872",
+      "source_lines": "doubao-20261215:5435",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 210
+    },
+    {
+      "source_line": 73295,
+      "source_body_line": 73259,
+      "source_record": "API呼叫\ta p i hu jiao",
+      "provenance_output_entry": "73263",
+      "source_lines": "doubao-20261215:5826",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 211
+    },
+    {
+      "source_line": 73296,
+      "source_body_line": 73260,
+      "source_record": "API調用\ta p i diao yong",
+      "provenance_output_entry": "73264",
+      "source_lines": "doubao-20261215:5827",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 212
+    },
+    {
+      "source_line": 73297,
+      "source_body_line": 73261,
+      "source_record": "SDK整合\ts d k zheng he",
+      "provenance_output_entry": "73265",
+      "source_lines": "doubao-20261215:5828",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 213
+    },
+    {
+      "source_line": 73298,
+      "source_body_line": 73262,
+      "source_record": "SDK集成\ts d k ji cheng",
+      "provenance_output_entry": "73266",
+      "source_lines": "doubao-20261215:5829",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 214
+    },
+    {
+      "source_line": 73339,
+      "source_body_line": 73303,
+      "source_record": "NPU\tn p u",
+      "provenance_output_entry": "73307",
+      "source_lines": "doubao-20261215:5870",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 215
+    },
+    {
+      "source_line": 73347,
+      "source_body_line": 73311,
+      "source_record": "AI電腦\ta i dian nao",
+      "provenance_output_entry": "73315",
+      "source_lines": "doubao-20261215:5878",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 216
+    },
+    {
+      "source_line": 73348,
+      "source_body_line": 73312,
+      "source_record": "AI眼鏡\ta i yan jing",
+      "provenance_output_entry": "73316",
+      "source_lines": "doubao-20261215:5879",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 217
+    },
+    {
+      "source_line": 73349,
+      "source_body_line": 73313,
+      "source_record": "AI耳機\ta i er ji",
+      "provenance_output_entry": "73317",
+      "source_lines": "doubao-20261215:5880",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 218
+    },
+    {
+      "source_line": 73350,
+      "source_body_line": 73314,
+      "source_record": "AI玩具\ta i wan ju",
+      "provenance_output_entry": "73318",
+      "source_lines": "doubao-20261215:5881",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 219
+    },
+    {
+      "source_line": 73406,
+      "source_body_line": 73370,
+      "source_record": "AI原生應用程式\ta i yuan sheng ying yong cheng shi",
+      "provenance_output_entry": "73374",
+      "source_lines": "doubao-20261215:5937",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 220
+    },
+    {
+      "source_line": 73407,
+      "source_body_line": 73371,
+      "source_record": "AI生成內容標示\ta i sheng cheng nei rong biao shi",
+      "provenance_output_entry": "73375",
+      "source_lines": "doubao-20261215:5938",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 221
+    },
+    {
+      "source_line": 73408,
+      "source_body_line": 73372,
+      "source_record": "AI程式設計助理\ta i cheng shi she ji zhu li",
+      "provenance_output_entry": "73376",
+      "source_lines": "doubao-20261215:5939",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 222
+    },
+    {
+      "source_line": 73430,
+      "source_body_line": 73394,
+      "source_record": "AI會議紀錄\ta i hui yi ji lu",
+      "provenance_output_entry": "73398",
+      "source_lines": "doubao-20261215:5961",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 223
+    },
+    {
+      "source_line": 73431,
+      "source_body_line": 73395,
+      "source_record": "AI外撥\ta i wai bo",
+      "provenance_output_entry": "73399",
+      "source_lines": "doubao-20261215:5962",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 224
+    },
+    {
+      "source_line": 73432,
+      "source_body_line": 73396,
+      "source_record": "AI品管\ta i pin guan",
+      "provenance_output_entry": "73400",
+      "source_lines": "doubao-20261215:5963",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 225
+    },
+    {
+      "source_line": 73433,
+      "source_body_line": 73397,
+      "source_record": "AI行銷\ta i xing xiao",
+      "provenance_output_entry": "73401",
+      "source_lines": "doubao-20261215:5964",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 226
+    },
+    {
+      "source_line": 73434,
+      "source_body_line": 73398,
+      "source_record": "AI模特兒\ta i mo te er",
+      "provenance_output_entry": "73402",
+      "source_lines": "doubao-20261215:5965",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 227
+    },
+    {
+      "source_line": 73435,
+      "source_body_line": 73399,
+      "source_record": "AI設計助理\ta i she ji zhu li",
+      "provenance_output_entry": "73403",
+      "source_lines": "doubao-20261215:5966",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 228
+    },
+    {
+      "source_line": 73437,
+      "source_body_line": 73401,
+      "source_record": "AI協作寫作\ta i xie zuo xie zuo",
+      "provenance_output_entry": "73405",
+      "source_lines": "doubao-20261215:5968",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 229
+    },
+    {
+      "source_line": 73471,
+      "source_body_line": 73435,
+      "source_record": "AI設計落實\ta i she ji luo shi",
+      "provenance_output_entry": "73439",
+      "source_lines": "doubao-20261215:6002",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 230
+    },
+    {
+      "source_line": 73472,
+      "source_body_line": 73436,
+      "source_record": "AI內容營運\ta i nei rong ying yun",
+      "provenance_output_entry": "73440",
+      "source_lines": "doubao-20261215:6003",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 231
+    },
+    {
+      "source_line": 73473,
+      "source_body_line": 73437,
+      "source_record": "AI徵才\ta i zheng cai",
+      "provenance_output_entry": "73441",
+      "source_lines": "doubao-20261215:6004",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 232
+    },
+    {
+      "source_line": 73479,
+      "source_body_line": 73443,
+      "source_record": "AI私域助理\ta i si yu zhu li",
+      "provenance_output_entry": "73447",
+      "source_lines": "doubao-20261215:6010",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 233
+    },
+    {
+      "source_line": 73480,
+      "source_body_line": 73444,
+      "source_record": "AI法規遵循審查\ta i fa gui zun xun shen cha",
+      "provenance_output_entry": "73448",
+      "source_lines": "doubao-20261215:6011",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 234
+    },
+    {
+      "source_line": 73512,
+      "source_body_line": 73476,
+      "source_record": "AI應用落實\ta i ying yong luo shi",
+      "provenance_output_entry": "73480",
+      "source_lines": "doubao-20261215:6043",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 235
+    },
+    {
+      "source_line": 73639,
+      "source_body_line": 73603,
+      "source_record": "API閘道\ta p i zha dao",
+      "provenance_output_entry": "73607",
+      "source_lines": "doubao-20261215:6170",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 236
+    },
+    {
+      "source_line": 73769,
+      "source_body_line": 73733,
+      "source_record": "追蹤埋點SDK\tzhui zong mai dian s d k",
+      "provenance_output_entry": "73737",
+      "source_lines": "doubao-20261215:6300",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 237
+    },
+    {
+      "source_line": 73907,
+      "source_body_line": 73871,
+      "source_record": "OTA升級\to t a sheng ji",
+      "provenance_output_entry": "73875",
+      "source_lines": "doubao-20261215:6438",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 238
+    },
+    {
+      "source_line": 73910,
+      "source_body_line": 73874,
+      "source_record": "eVTOL\te v t o l",
+      "provenance_output_entry": "73878",
+      "source_lines": "doubao-20261215:6441",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 239
+    },
+    {
+      "source_line": 73948,
+      "source_body_line": 73912,
+      "source_record": "VR一體機\tv r yi ti ji",
+      "provenance_output_entry": "73916",
+      "source_lines": "doubao-20261215:6479",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 240
+    },
+    {
+      "source_line": 73956,
+      "source_body_line": 73920,
+      "source_record": "AR眼鏡\ta r yan jing",
+      "provenance_output_entry": "73924",
+      "source_lines": "doubao-20261215:6487",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 241
+    },
+    {
+      "source_line": 74039,
+      "source_body_line": 74003,
+      "source_record": "ANR\ta n r",
+      "provenance_output_entry": "74007",
+      "source_lines": "doubao-20261215:6571",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 242
+    },
+    {
+      "source_line": 74081,
+      "source_body_line": 74045,
+      "source_record": "GPU虛擬化\tg p u xu ni hua",
+      "provenance_output_entry": "74049",
+      "source_lines": "doubao-20261215:6613",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 243
+    },
+    {
+      "source_line": 74092,
+      "source_body_line": 74056,
+      "source_record": "國產GPU\tguo chan g p u",
+      "provenance_output_entry": "74060",
+      "source_lines": "doubao-20261215:6624",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 244
+    },
+    {
+      "source_line": 74104,
+      "source_body_line": 74068,
+      "source_record": "Web應用防火牆\tw e b ying yong fang huo qiang",
+      "provenance_output_entry": "74072",
+      "source_lines": "doubao-20261215:6636",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 245
+    },
+    {
+      "source_line": 74108,
+      "source_body_line": 74072,
+      "source_record": "SSL憑證\ts s l ping zheng",
+      "provenance_output_entry": "74076",
+      "source_lines": "doubao-20261215:6640",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 246
+    },
+    {
+      "source_line": 74112,
+      "source_body_line": 74076,
+      "source_record": "DNS汙染\td n s wu ran",
+      "provenance_output_entry": "74080",
+      "source_lines": "doubao-20261215:6644",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 247
+    },
+    {
+      "source_line": 74119,
+      "source_body_line": 74083,
+      "source_record": "VPN隧道\tv p n sui dao",
+      "provenance_output_entry": "74087",
+      "source_lines": "doubao-20261215:6651",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 248
+    },
+    {
+      "source_line": 74128,
+      "source_body_line": 74092,
+      "source_record": "抗DDoS\tkang d d o s",
+      "provenance_output_entry": "74096",
+      "source_lines": "doubao-20261215:6660",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 249
+    },
+    {
+      "source_line": 74186,
+      "source_body_line": 74150,
+      "source_record": "SASE\ts a s e",
+      "provenance_output_entry": "74154",
+      "source_lines": "doubao-20261215:6718",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 250
+    },
+    {
+      "source_line": 74200,
+      "source_body_line": 74164,
+      "source_record": "SSL加密\ts s l jia mi",
+      "provenance_output_entry": "74168",
+      "source_lines": "doubao-20261215:6732",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 251
+    },
+    {
+      "source_line": 74201,
+      "source_body_line": 74165,
+      "source_record": "CDN加速\tc d n jia su",
+      "provenance_output_entry": "74169",
+      "source_lines": "doubao-20261215:6733",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 252
+    },
+    {
+      "source_line": 74203,
+      "source_body_line": 74167,
+      "source_record": "ICP備案\ti c p bei an",
+      "provenance_output_entry": "74171",
+      "source_lines": "doubao-20261215:6735",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 253
+    },
+    {
+      "source_line": 74276,
+      "source_body_line": 74240,
+      "source_record": "SLA\ts l a",
+      "provenance_output_entry": "74244",
+      "source_lines": "doubao-20261215:6808",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 254
+    },
+    {
+      "source_line": 74277,
+      "source_body_line": 74241,
+      "source_record": "IT維運\ti t wei yun",
+      "provenance_output_entry": "74245",
+      "source_lines": "doubao-20261215:6809",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 255
+    },
+    {
+      "source_line": 74336,
+      "source_body_line": 74300,
+      "source_record": "AI著作權爭議\ta i zhu zuo quan zheng yi",
+      "provenance_output_entry": "74304",
+      "source_lines": "doubao-20261215:6868",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 256
+    },
+    {
+      "source_line": 74403,
+      "source_body_line": 74367,
+      "source_record": "ICC描述檔\ti c c miao shu dang",
+      "provenance_output_entry": "74371",
+      "source_lines": "doubao-20261215:6935",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 257
+    },
+    {
+      "source_line": 74523,
+      "source_body_line": 74487,
+      "source_record": "iF設計獎\ti f she ji jiang",
+      "provenance_output_entry": "74491",
+      "source_lines": "doubao-20261215:7056",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 258
+    },
+    {
+      "source_line": 74528,
+      "source_body_line": 74492,
+      "source_record": "UI設計師\tu i she ji shi",
+      "provenance_output_entry": "74496",
+      "source_lines": "doubao-20261215:7061",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 259
+    },
+    {
+      "source_line": 74529,
+      "source_body_line": 74493,
+      "source_record": "UX設計師\tu x she ji shi",
+      "provenance_output_entry": "74497",
+      "source_lines": "doubao-20261215:7062",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 260
+    },
+    {
+      "source_line": 74533,
+      "source_body_line": 74497,
+      "source_record": "IDA設計獎\ti d a she ji jiang",
+      "provenance_output_entry": "74501",
+      "source_lines": "doubao-20261215:7066",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 261
+    },
+    {
+      "source_line": 74628,
+      "source_body_line": 74592,
+      "source_record": "設計KPI\tshe ji k p i",
+      "provenance_output_entry": "74596",
+      "source_lines": "doubao-20261215:7161",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 262
+    },
+    {
+      "source_line": 74634,
+      "source_body_line": 74598,
+      "source_record": "設計ROI\tshe ji r o i",
+      "provenance_output_entry": "74602",
+      "source_lines": "doubao-20261215:7167",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 263
+    },
+    {
+      "source_line": 75096,
+      "source_body_line": 75060,
+      "source_record": "CPI上漲\tc p i shang zhang",
+      "provenance_output_entry": "75064",
+      "source_lines": "mixed-admission-from-simplified-20261220:1",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 264
+    },
+    {
+      "source_line": 75097,
+      "source_body_line": 75061,
+      "source_record": "DeepSeek\td e e p s e e k",
+      "provenance_output_entry": "75065",
+      "source_lines": "mixed-admission-from-simplified-20261220:2",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 265
+    },
+    {
+      "source_line": 75098,
+      "source_body_line": 75062,
+      "source_record": "打call\tda c a l l",
+      "provenance_output_entry": "75066",
+      "source_lines": "mixed-admission-from-simplified-20261220:3",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 266
+    },
+    {
+      "source_line": 75099,
+      "source_body_line": 75063,
+      "source_record": "你有freestyle嗎\tni you f r e e s t y l e ma",
+      "provenance_output_entry": "75067",
+      "source_lines": "mixed-admission-from-simplified-20261220:4",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 267
+    },
+    {
+      "source_line": 75100,
+      "source_body_line": 75064,
+      "source_record": "skr\ts k r",
+      "provenance_output_entry": "75068",
+      "source_lines": "mixed-admission-from-simplified-20261220:5",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 268
+    },
+    {
+      "source_line": 75101,
+      "source_body_line": 75065,
+      "source_record": "C位\tc wei",
+      "provenance_output_entry": "75069",
+      "source_lines": "mixed-admission-from-simplified-20261220:6",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 269
+    },
+    {
+      "source_line": 75102,
+      "source_body_line": 75066,
+      "source_record": "YYDS\ty y d s",
+      "provenance_output_entry": "75070",
+      "source_lines": "mixed-admission-from-simplified-20261220:7",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 270
+    },
+    {
+      "source_line": 75103,
+      "source_body_line": 75067,
+      "source_record": "村BA\tcun b a",
+      "provenance_output_entry": "75071",
+      "source_lines": "mixed-admission-from-simplified-20261220:8",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 271
+    },
+    {
+      "source_line": 75104,
+      "source_body_line": 75068,
+      "source_record": "City不City\tc i t y bu c i t y",
+      "provenance_output_entry": "75072",
+      "source_lines": "mixed-admission-from-simplified-20261220:9",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 272
+    },
+    {
+      "source_line": 75105,
+      "source_body_line": 75069,
+      "source_record": "M型社會\tm xing she hui",
+      "provenance_output_entry": "75073",
+      "source_lines": "mixed-admission-from-simplified-20261220:10",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 273
+    },
+    {
+      "source_line": 75106,
+      "source_body_line": 75070,
+      "source_record": "emo\te m o",
+      "provenance_output_entry": "75074",
+      "source_lines": "mixed-admission-from-simplified-20261220:11",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 274
+    },
+    {
+      "source_line": 75107,
+      "source_body_line": 75071,
+      "source_record": "栓Q\tshuan q",
+      "provenance_output_entry": "75075",
+      "source_lines": "mixed-admission-from-simplified-20261220:12",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 275
+    },
+    {
+      "source_line": 75108,
+      "source_body_line": 75072,
+      "source_record": "芭比Q\tba bi q",
+      "provenance_output_entry": "75076",
+      "source_lines": "mixed-admission-from-simplified-20261220:13",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 276
+    },
+    {
+      "source_line": 75109,
+      "source_body_line": 75073,
+      "source_record": "Citywalk\tc i t y w a l k",
+      "provenance_output_entry": "75077",
+      "source_lines": "mixed-admission-from-simplified-20261220:14",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 277
+    },
+    {
+      "source_line": 75110,
+      "source_body_line": 75074,
+      "source_record": "livehouse\tl i v e h o u s e",
+      "provenance_output_entry": "75078",
+      "source_lines": "mixed-admission-from-simplified-20261220:15",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 278
+    },
+    {
+      "source_line": 75111,
+      "source_body_line": 75075,
+      "source_record": "Cityride\tc i t y r i d e",
+      "provenance_output_entry": "75079",
+      "source_lines": "mixed-admission-from-simplified-20261220:16",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 279
+    },
+    {
+      "source_line": 75112,
+      "source_body_line": 75076,
+      "source_record": "職場PUA\tzhi chang p u a",
+      "provenance_output_entry": "75080",
+      "source_lines": "mixed-admission-from-simplified-20261220:17",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 280
+    },
+    {
+      "source_line": 75113,
+      "source_body_line": 75077,
+      "source_record": "精神PUA\tjing shen p u a",
+      "provenance_output_entry": "75081",
+      "source_lines": "mixed-admission-from-simplified-20261220:18",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 281
+    },
+    {
+      "source_line": 75114,
+      "source_body_line": 75078,
+      "source_record": "城市NOA\tcheng shi n o a",
+      "provenance_output_entry": "75082",
+      "source_lines": "mixed-admission-from-simplified-20261220:20",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 282
+    },
+    {
+      "source_line": 75115,
+      "source_body_line": 75079,
+      "source_record": "up主\tu p zhu",
+      "provenance_output_entry": "75083",
+      "source_lines": "mixed-admission-from-simplified-20261220:21",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 283
+    },
+    {
+      "source_line": 75116,
+      "source_body_line": 75080,
+      "source_record": "低GI\tdi g i",
+      "provenance_output_entry": "75084",
+      "source_lines": "mixed-admission-from-simplified-20261220:23",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 284
+    },
+    {
+      "source_line": 75117,
+      "source_body_line": 75081,
+      "source_record": "offer\to f f e r",
+      "provenance_output_entry": "75085",
+      "source_lines": "mixed-admission-from-simplified-20261220:24",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 285
+    },
+    {
+      "source_line": 75118,
+      "source_body_line": 75082,
+      "source_record": "早C晚A\tzao c wan a",
+      "provenance_output_entry": "75086",
+      "source_lines": "mixed-admission-from-simplified-20261220:25",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 286
+    },
+    {
+      "source_line": 75119,
+      "source_body_line": 75083,
+      "source_record": "DevOps\td e v o p s",
+      "provenance_output_entry": "75087",
+      "source_lines": "mixed-admission-from-simplified-20261220:26",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 287
+    },
+    {
+      "source_line": 75120,
+      "source_body_line": 75084,
+      "source_record": "AI生成內容\ta i sheng cheng nei rong",
+      "provenance_output_entry": "75088",
+      "source_lines": "mixed-admission-from-simplified-20261220:29",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 288
+    },
+    {
+      "source_line": 75121,
+      "source_body_line": 75085,
+      "source_record": "AIGC\ta i g c",
+      "provenance_output_entry": "75089",
+      "source_lines": "mixed-admission-from-simplified-20261220:30",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 289
+    },
+    {
+      "source_line": 75122,
+      "source_body_line": 75086,
+      "source_record": "RPA\tr p a",
+      "provenance_output_entry": "75090",
+      "source_lines": "mixed-admission-from-simplified-20261220:31",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 290
+    },
+    {
+      "source_line": 75123,
+      "source_body_line": 75087,
+      "source_record": "RAG\tr a g",
+      "provenance_output_entry": "75091",
+      "source_lines": "mixed-admission-from-simplified-20261220:32",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 291
+    },
+    {
+      "source_line": 75124,
+      "source_body_line": 75088,
+      "source_record": "AB測試\ta b ce shi",
+      "provenance_output_entry": "75092",
+      "source_lines": "mixed-admission-from-simplified-20261220:33",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 292
+    },
+    {
+      "source_line": 75125,
+      "source_body_line": 75089,
+      "source_record": "CCER\tc c e r",
+      "provenance_output_entry": "75093",
+      "source_lines": "mixed-admission-from-simplified-20261220:34",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 293
+    },
+    {
+      "source_line": 75126,
+      "source_body_line": 75090,
+      "source_record": "ESG\te s g",
+      "provenance_output_entry": "75094",
+      "source_lines": "mixed-admission-from-simplified-20261220:35",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 294
+    },
+    {
+      "source_line": 75127,
+      "source_body_line": 75091,
+      "source_record": "ESG報告\te s g bao gao",
+      "provenance_output_entry": "75095",
+      "source_lines": "mixed-admission-from-simplified-20261220:36",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 295
+    },
+    {
+      "source_line": 75128,
+      "source_body_line": 75092,
+      "source_record": "emo文學\te m o wen xue",
+      "provenance_output_entry": "75096",
+      "source_lines": "mixed-admission-from-simplified-20261220:37",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 296
+    },
+    {
+      "source_line": 75129,
+      "source_body_line": 75093,
+      "source_record": "citywalk\tc i t y w a l k",
+      "provenance_output_entry": "75097",
+      "source_lines": "mixed-admission-from-simplified-20261220:38",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 297
+    },
+    {
+      "source_line": 75130,
+      "source_body_line": 75094,
+      "source_record": "cityride\tc i t y r i d e",
+      "provenance_output_entry": "75098",
+      "source_lines": "mixed-admission-from-simplified-20261220:39",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 298
+    },
+    {
+      "source_line": 75131,
+      "source_body_line": 75095,
+      "source_record": "ChinaTravel\tc h i n a t r a v e l",
+      "provenance_output_entry": "75099",
+      "source_lines": "mixed-admission-from-simplified-20261220:40",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 299
+    },
+    {
+      "source_line": 75132,
+      "source_body_line": 75096,
+      "source_record": "ins風\ti n s feng",
+      "provenance_output_entry": "75100",
+      "source_lines": "mixed-admission-from-simplified-20261220:41",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 300
+    },
+    {
+      "source_line": 75133,
+      "source_body_line": 75097,
+      "source_record": "LPR\tl p r",
+      "provenance_output_entry": "75101",
+      "source_lines": "mixed-admission-from-simplified-20261220:42",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 301
+    },
+    {
+      "source_line": 75134,
+      "source_body_line": 75098,
+      "source_record": "VR看房\tv r kan fang",
+      "provenance_output_entry": "75102",
+      "source_lines": "mixed-admission-from-simplified-20261220:43",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 302
+    },
+    {
+      "source_line": 75135,
+      "source_body_line": 75099,
+      "source_record": "IP經濟\ti p jing ji",
+      "provenance_output_entry": "75103",
+      "source_lines": "mixed-admission-from-simplified-20261220:44",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 303
+    },
+    {
+      "source_line": 75136,
+      "source_body_line": 75100,
+      "source_record": "品牌IP化\tpin pai i p hua",
+      "provenance_output_entry": "75104",
+      "source_lines": "mixed-admission-from-simplified-20261220:47",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 304
+    },
+    {
+      "source_line": 75137,
+      "source_body_line": 75101,
+      "source_record": "城市IP\tcheng shi i p",
+      "provenance_output_entry": "75105",
+      "source_lines": "mixed-admission-from-simplified-20261220:48",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 305
+    },
+    {
+      "source_line": 75138,
+      "source_body_line": 75102,
+      "source_record": "文旅IP\twen lv i p",
+      "provenance_output_entry": "75106",
+      "source_lines": "mixed-admission-from-simplified-20261220:49",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 306
+    },
+    {
+      "source_line": 75139,
+      "source_body_line": 75103,
+      "source_record": "文化IP\twen hua i p",
+      "provenance_output_entry": "75107",
+      "source_lines": "mixed-admission-from-simplified-20261220:50",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 307
+    },
+    {
+      "source_line": 75140,
+      "source_body_line": 75104,
+      "source_record": "AIGC設計\ta i g c she ji",
+      "provenance_output_entry": "75108",
+      "source_lines": "mixed-admission-from-simplified-20261220:51",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 308
+    },
+    {
+      "source_line": 75141,
+      "source_body_line": 75105,
+      "source_record": "AI繪畫\ta i hui hua",
+      "provenance_output_entry": "75109",
+      "source_lines": "mixed-admission-from-simplified-20261220:52",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 309
+    },
+    {
+      "source_line": 75142,
+      "source_body_line": 75106,
+      "source_record": "AI設計\ta i she ji",
+      "provenance_output_entry": "75110",
+      "source_lines": "mixed-admission-from-simplified-20261220:53",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 310
+    },
+    {
+      "source_line": 75143,
+      "source_body_line": 75107,
+      "source_record": "AI剪輯\ta i jian ji",
+      "provenance_output_entry": "75111",
+      "source_lines": "mixed-admission-from-simplified-20261220:54",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 311
+    },
+    {
+      "source_line": 75144,
+      "source_body_line": 75108,
+      "source_record": "AI編程\ta i bian cheng",
+      "provenance_output_entry": "75112",
+      "source_lines": "mixed-admission-from-simplified-20261220:58",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 312
+    },
+    {
+      "source_line": 75145,
+      "source_body_line": 75109,
+      "source_record": "AI主播\ta i zhu bo",
+      "provenance_output_entry": "75113",
+      "source_lines": "mixed-admission-from-simplified-20261220:60",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 313
+    },
+    {
+      "source_line": 75146,
+      "source_body_line": 75110,
+      "source_record": "AI面試\ta i mian shi",
+      "provenance_output_entry": "75114",
+      "source_lines": "mixed-admission-from-simplified-20261220:61",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 314
+    },
+    {
+      "source_line": 75147,
+      "source_body_line": 75111,
+      "source_record": "AI閱卷\ta i yue juan",
+      "provenance_output_entry": "75115",
+      "source_lines": "mixed-admission-from-simplified-20261220:62",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 315
+    },
+    {
+      "source_line": 75148,
+      "source_body_line": 75112,
+      "source_record": "AI問診\ta i wen zhen",
+      "provenance_output_entry": "75116",
+      "source_lines": "mixed-admission-from-simplified-20261220:63",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 316
+    },
+    {
+      "source_line": 75149,
+      "source_body_line": 75113,
+      "source_record": "AI製藥\ta i zhi yao",
+      "provenance_output_entry": "75117",
+      "source_lines": "mixed-admission-from-simplified-20261220:64",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 317
+    },
+    {
+      "source_line": 75150,
+      "source_body_line": 75114,
+      "source_record": "AI育種\ta i yu zhong",
+      "provenance_output_entry": "75118",
+      "source_lines": "mixed-admission-from-simplified-20261220:65",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 318
+    },
+    {
+      "source_line": 75151,
+      "source_body_line": 75115,
+      "source_record": "AI氣象\ta i qi xiang",
+      "provenance_output_entry": "75119",
+      "source_lines": "mixed-admission-from-simplified-20261220:66",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 319
+    },
+    {
+      "source_line": 75152,
+      "source_body_line": 75116,
+      "source_record": "AI司南\ta i si nan",
+      "provenance_output_entry": "75120",
+      "source_lines": "mixed-admission-from-simplified-20261220:67",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 320
+    },
+    {
+      "source_line": 75153,
+      "source_body_line": 75117,
+      "source_record": "DRG付費\td r g fu fei",
+      "provenance_output_entry": "75121",
+      "source_lines": "mixed-admission-from-simplified-20261220:68",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 321
+    },
+    {
+      "source_line": 75154,
+      "source_body_line": 75118,
+      "source_record": "GEP覈算\tg e p he suan",
+      "provenance_output_entry": "75122",
+      "source_lines": "mixed-admission-from-simplified-20261220:69",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 322
+    },
+    {
+      "source_line": 75155,
+      "source_body_line": 75119,
+      "source_record": "ESG信息披露\te s g xin xi pi lu",
+      "provenance_output_entry": "75123",
+      "source_lines": "mixed-admission-from-simplified-20261220:70",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 323
+    },
+    {
+      "source_line": 75156,
+      "source_body_line": 75120,
+      "source_record": "CBAM\tc b a m",
+      "provenance_output_entry": "75124",
+      "source_lines": "mixed-admission-from-simplified-20261220:71",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 324
+    },
+    {
+      "source_line": 75157,
+      "source_body_line": 75121,
+      "source_record": "QFII\tq f i i",
+      "provenance_output_entry": "75125",
+      "source_lines": "mixed-admission-from-simplified-20261220:72",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 325
+    },
+    {
+      "source_line": 75158,
+      "source_body_line": 75122,
+      "source_record": "CIPS\tc i p s",
+      "provenance_output_entry": "75126",
+      "source_lines": "mixed-admission-from-simplified-20261220:73",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 326
+    },
+    {
+      "source_line": 75159,
+      "source_body_line": 75123,
+      "source_record": "DAO\td a o",
+      "provenance_output_entry": "75127",
+      "source_lines": "mixed-admission-from-simplified-20261220:75",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 327
+    },
+    {
+      "source_line": 75160,
+      "source_body_line": 75124,
+      "source_record": "LED虛擬拍攝\tl e d xu ni pai she",
+      "provenance_output_entry": "75128",
+      "source_lines": "mixed-admission-from-simplified-20261220:76",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 328
+    },
+    {
+      "source_line": 75161,
+      "source_body_line": 75125,
+      "source_record": "XR影棚\tx r ying peng",
+      "provenance_output_entry": "75129",
+      "source_lines": "mixed-admission-from-simplified-20261220:77",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 329
+    },
+    {
+      "source_line": 75162,
+      "source_body_line": 75126,
+      "source_record": "AI修復\ta i xiu fu",
+      "provenance_output_entry": "75130",
+      "source_lines": "mixed-admission-from-simplified-20261220:78",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 330
+    },
+    {
+      "source_line": 75163,
+      "source_body_line": 75127,
+      "source_record": "IP改編\ti p gai bian",
+      "provenance_output_entry": "75131",
+      "source_lines": "mixed-admission-from-simplified-20261220:79",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 331
+    },
+    {
+      "source_line": 75164,
+      "source_body_line": 75128,
+      "source_record": "Steam\ts t e a m",
+      "provenance_output_entry": "75132",
+      "source_lines": "mixed-admission-from-simplified-20261220:80",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 332
+    },
+    {
+      "source_line": 75165,
+      "source_body_line": 75129,
+      "source_record": "UGC遊戲\tu g c you xi",
+      "provenance_output_entry": "75133",
+      "source_lines": "mixed-admission-from-simplified-20261220:81",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 333
+    },
+    {
+      "source_line": 75166,
+      "source_body_line": 75130,
+      "source_record": "FPS\tf p s",
+      "provenance_output_entry": "75134",
+      "source_lines": "mixed-admission-from-simplified-20261220:82",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 334
+    },
+    {
+      "source_line": 75167,
+      "source_body_line": 75131,
+      "source_record": "MOBA\tm o b a",
+      "provenance_output_entry": "75135",
+      "source_lines": "mixed-admission-from-simplified-20261220:83",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 335
+    },
+    {
+      "source_line": 75168,
+      "source_body_line": 75132,
+      "source_record": "RPG\tr p g",
+      "provenance_output_entry": "75136",
+      "source_lines": "mixed-admission-from-simplified-20261220:84",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 336
+    },
+    {
+      "source_line": 75169,
+      "source_body_line": 75133,
+      "source_record": "MMO\tm m o",
+      "provenance_output_entry": "75137",
+      "source_lines": "mixed-admission-from-simplified-20261220:85",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 337
+    },
+    {
+      "source_line": 75170,
+      "source_body_line": 75134,
+      "source_record": "SLG\ts l g",
+      "provenance_output_entry": "75138",
+      "source_lines": "mixed-admission-from-simplified-20261220:86",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 338
+    },
+    {
+      "source_line": 75171,
+      "source_body_line": 75135,
+      "source_record": "AI數字人\ta i shu zi ren",
+      "provenance_output_entry": "75139",
+      "source_lines": "mixed-admission-from-simplified-20261220:87",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 339
+    },
+    {
+      "source_line": 75172,
+      "source_body_line": 75136,
+      "source_record": "表情包IP\tbiao qing bao i p",
+      "provenance_output_entry": "75140",
+      "source_lines": "mixed-admission-from-simplified-20261220:88",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 340
+    },
+    {
+      "source_line": 75173,
+      "source_body_line": 75137,
+      "source_record": "CBA\tc b a",
+      "provenance_output_entry": "75141",
+      "source_lines": "mixed-admission-from-simplified-20261220:89",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 341
+    },
+    {
+      "source_line": 75174,
+      "source_body_line": 75138,
+      "source_record": "AI歌手\ta i ge shou",
+      "provenance_output_entry": "75142",
+      "source_lines": "mixed-admission-from-simplified-20261220:90",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 342
+    },
+    {
+      "source_line": 75175,
+      "source_body_line": 75139,
+      "source_record": "AI作曲\ta i zuo qu",
+      "provenance_output_entry": "75143",
+      "source_lines": "mixed-admission-from-simplified-20261220:91",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 343
+    },
+    {
+      "source_line": 75176,
+      "source_body_line": 75140,
+      "source_record": "AI劇本\ta i ju ben",
+      "provenance_output_entry": "75144",
+      "source_lines": "mixed-admission-from-simplified-20261220:92",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 344
+    },
+    {
+      "source_line": 75177,
+      "source_body_line": 75141,
+      "source_record": "AI美術\ta i mei shu",
+      "provenance_output_entry": "75145",
+      "source_lines": "mixed-admission-from-simplified-20261220:93",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 345
+    },
+    {
+      "source_line": 75178,
+      "source_body_line": 75142,
+      "source_record": "AI原畫\ta i yuan hua",
+      "provenance_output_entry": "75146",
+      "source_lines": "mixed-admission-from-simplified-20261220:94",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 346
+    },
+    {
+      "source_line": 75179,
+      "source_body_line": 75143,
+      "source_record": "AI動捕\ta i dong bu",
+      "provenance_output_entry": "75147",
+      "source_lines": "mixed-admission-from-simplified-20261220:95",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 347
+    },
+    {
+      "source_line": 75180,
+      "source_body_line": 75144,
+      "source_record": "OKR\to k r",
+      "provenance_output_entry": "75148",
+      "source_lines": "mixed-admission-from-simplified-20261220:96",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 348
+    },
+    {
+      "source_line": 75181,
+      "source_body_line": 75145,
+      "source_record": "KPI\tk p i",
+      "provenance_output_entry": "75149",
+      "source_lines": "mixed-admission-from-simplified-20261220:97",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 349
+    },
+    {
+      "source_line": 75182,
+      "source_body_line": 75146,
+      "source_record": "ROI\tr o i",
+      "provenance_output_entry": "75150",
+      "source_lines": "mixed-admission-from-simplified-20261220:98",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 350
+    },
+    {
+      "source_line": 75183,
+      "source_body_line": 75147,
+      "source_record": "GMV\tg m v",
+      "provenance_output_entry": "75151",
+      "source_lines": "mixed-admission-from-simplified-20261220:99",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 351
+    },
+    {
+      "source_line": 75184,
+      "source_body_line": 75148,
+      "source_record": "SKU\ts k u",
+      "provenance_output_entry": "75152",
+      "source_lines": "mixed-admission-from-simplified-20261220:100",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 352
+    },
+    {
+      "source_line": 75185,
+      "source_body_line": 75149,
+      "source_record": "BP\tb p",
+      "provenance_output_entry": "75153",
+      "source_lines": "mixed-admission-from-simplified-20261220:101",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 353
+    },
+    {
+      "source_line": 75186,
+      "source_body_line": 75150,
+      "source_record": "VC\tv c",
+      "provenance_output_entry": "75154",
+      "source_lines": "mixed-admission-from-simplified-20261220:102",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 354
+    },
+    {
+      "source_line": 75187,
+      "source_body_line": 75151,
+      "source_record": "PE\tp e",
+      "provenance_output_entry": "75155",
+      "source_lines": "mixed-admission-from-simplified-20261220:103",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 355
+    },
+    {
+      "source_line": 75188,
+      "source_body_line": 75152,
+      "source_record": "IPO\ti p o",
+      "provenance_output_entry": "75156",
+      "source_lines": "mixed-admission-from-simplified-20261220:104",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 356
+    },
+    {
+      "source_line": 75189,
+      "source_body_line": 75153,
+      "source_record": "A輪\ta lun",
+      "provenance_output_entry": "75157",
+      "source_lines": "mixed-admission-from-simplified-20261220:105",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 357
+    },
+    {
+      "source_line": 75190,
+      "source_body_line": 75154,
+      "source_record": "B輪\tb lun",
+      "provenance_output_entry": "75158",
+      "source_lines": "mixed-admission-from-simplified-20261220:106",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 358
+    },
+    {
+      "source_line": 75191,
+      "source_body_line": 75155,
+      "source_record": "C輪\tc lun",
+      "provenance_output_entry": "75159",
+      "source_lines": "mixed-admission-from-simplified-20261220:107",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 359
+    },
+    {
+      "source_line": 75192,
+      "source_body_line": 75156,
+      "source_record": "FA\tf a",
+      "provenance_output_entry": "75160",
+      "source_lines": "mixed-admission-from-simplified-20261220:108",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 360
+    },
+    {
+      "source_line": 75193,
+      "source_body_line": 75157,
+      "source_record": "BP路演\tb p lu yan",
+      "provenance_output_entry": "75161",
+      "source_lines": "mixed-admission-from-simplified-20261220:109",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 361
+    },
+    {
+      "source_line": 75194,
+      "source_body_line": 75158,
+      "source_record": "ToB\tt o b",
+      "provenance_output_entry": "75162",
+      "source_lines": "mixed-admission-from-simplified-20261220:110",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 362
+    },
+    {
+      "source_line": 75195,
+      "source_body_line": 75159,
+      "source_record": "ToC\tt o c",
+      "provenance_output_entry": "75163",
+      "source_lines": "mixed-admission-from-simplified-20261220:111",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 363
+    },
+    {
+      "source_line": 75196,
+      "source_body_line": 75160,
+      "source_record": "ToG\tt o g",
+      "provenance_output_entry": "75164",
+      "source_lines": "mixed-admission-from-simplified-20261220:112",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 364
+    },
+    {
+      "source_line": 75197,
+      "source_body_line": 75161,
+      "source_record": "DTC\td t c",
+      "provenance_output_entry": "75165",
+      "source_lines": "mixed-admission-from-simplified-20261220:113",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 365
+    },
+    {
+      "source_line": 75198,
+      "source_body_line": 75162,
+      "source_record": "GTM\tg t m",
+      "provenance_output_entry": "75166",
+      "source_lines": "mixed-admission-from-simplified-20261220:114",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 366
+    },
+    {
+      "source_line": 75199,
+      "source_body_line": 75163,
+      "source_record": "PMF\tp m f",
+      "provenance_output_entry": "75167",
+      "source_lines": "mixed-admission-from-simplified-20261220:115",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 367
+    },
+    {
+      "source_line": 75200,
+      "source_body_line": 75164,
+      "source_record": "MVP\tm v p",
+      "provenance_output_entry": "75168",
+      "source_lines": "mixed-admission-from-simplified-20261220:116",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 368
+    },
+    {
+      "source_line": 75201,
+      "source_body_line": 75165,
+      "source_record": "POC\tp o c",
+      "provenance_output_entry": "75169",
+      "source_lines": "mixed-admission-from-simplified-20261220:117",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 369
+    },
+    {
+      "source_line": 75202,
+      "source_body_line": 75166,
+      "source_record": "CRM\tc r m",
+      "provenance_output_entry": "75170",
+      "source_lines": "mixed-admission-from-simplified-20261220:120",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 370
+    },
+    {
+      "source_line": 75203,
+      "source_body_line": 75167,
+      "source_record": "ERP\te r p",
+      "provenance_output_entry": "75171",
+      "source_lines": "mixed-admission-from-simplified-20261220:121",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 371
+    },
+    {
+      "source_line": 75204,
+      "source_body_line": 75168,
+      "source_record": "CDP\tc d p",
+      "provenance_output_entry": "75172",
+      "source_lines": "mixed-admission-from-simplified-20261220:123",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 372
+    },
+    {
+      "source_line": 75205,
+      "source_body_line": 75169,
+      "source_record": "DAU\td a u",
+      "provenance_output_entry": "75173",
+      "source_lines": "mixed-admission-from-simplified-20261220:125",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 373
+    },
+    {
+      "source_line": 75206,
+      "source_body_line": 75170,
+      "source_record": "MAU\tm a u",
+      "provenance_output_entry": "75174",
+      "source_lines": "mixed-admission-from-simplified-20261220:126",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 374
+    },
+    {
+      "source_line": 75207,
+      "source_body_line": 75171,
+      "source_record": "ARPU\ta r p u",
+      "provenance_output_entry": "75175",
+      "source_lines": "mixed-admission-from-simplified-20261220:127",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 375
+    },
+    {
+      "source_line": 75208,
+      "source_body_line": 75172,
+      "source_record": "LTV\tl t v",
+      "provenance_output_entry": "75176",
+      "source_lines": "mixed-admission-from-simplified-20261220:128",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 376
+    },
+    {
+      "source_line": 75209,
+      "source_body_line": 75173,
+      "source_record": "CAC\tc a c",
+      "provenance_output_entry": "75177",
+      "source_lines": "mixed-admission-from-simplified-20261220:129",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 377
+    },
+    {
+      "source_line": 75210,
+      "source_body_line": 75174,
+      "source_record": "CPM\tc p m",
+      "provenance_output_entry": "75178",
+      "source_lines": "mixed-admission-from-simplified-20261220:130",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 378
+    },
+    {
+      "source_line": 75211,
+      "source_body_line": 75175,
+      "source_record": "CPC\tc p c",
+      "provenance_output_entry": "75179",
+      "source_lines": "mixed-admission-from-simplified-20261220:131",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 379
+    },
+    {
+      "source_line": 75212,
+      "source_body_line": 75176,
+      "source_record": "CPA\tc p a",
+      "provenance_output_entry": "75180",
+      "source_lines": "mixed-admission-from-simplified-20261220:132",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 380
+    },
+    {
+      "source_line": 75213,
+      "source_body_line": 75177,
+      "source_record": "CTR\tc t r",
+      "provenance_output_entry": "75181",
+      "source_lines": "mixed-admission-from-simplified-20261220:133",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 381
+    },
+    {
+      "source_line": 75214,
+      "source_body_line": 75178,
+      "source_record": "CVR\tc v r",
+      "provenance_output_entry": "75182",
+      "source_lines": "mixed-admission-from-simplified-20261220:134",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 382
+    },
+    {
+      "source_line": 75215,
+      "source_body_line": 75179,
+      "source_record": "SEO\ts e o",
+      "provenance_output_entry": "75183",
+      "source_lines": "mixed-admission-from-simplified-20261220:135",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 383
+    },
+    {
+      "source_line": 75216,
+      "source_body_line": 75180,
+      "source_record": "SEM\ts e m",
+      "provenance_output_entry": "75184",
+      "source_lines": "mixed-admission-from-simplified-20261220:136",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 384
+    },
+    {
+      "source_line": 75217,
+      "source_body_line": 75181,
+      "source_record": "ASO\ta s o",
+      "provenance_output_entry": "75185",
+      "source_lines": "mixed-admission-from-simplified-20261220:137",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 385
+    },
+    {
+      "source_line": 75218,
+      "source_body_line": 75182,
+      "source_record": "UGC\tu g c",
+      "provenance_output_entry": "75186",
+      "source_lines": "mixed-admission-from-simplified-20261220:141",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 386
+    },
+    {
+      "source_line": 75219,
+      "source_body_line": 75183,
+      "source_record": "PGC\tp g c",
+      "provenance_output_entry": "75187",
+      "source_lines": "mixed-admission-from-simplified-20261220:142",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 387
+    },
+    {
+      "source_line": 75220,
+      "source_body_line": 75184,
+      "source_record": "PUGC\tp u g c",
+      "provenance_output_entry": "75188",
+      "source_lines": "mixed-admission-from-simplified-20261220:143",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 388
+    },
+    {
+      "source_line": 75221,
+      "source_body_line": 75185,
+      "source_record": "OKR對齊\to k r dui qi",
+      "provenance_output_entry": "75189",
+      "source_lines": "mixed-admission-from-simplified-20261220:144",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 389
+    },
+    {
+      "source_line": 75222,
+      "source_body_line": 75186,
+      "source_record": "AI侵權\ta i qin quan",
+      "provenance_output_entry": "75190",
+      "source_lines": "mixed-admission-from-simplified-20261220:145",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 390
+    },
+    {
+      "source_line": 75223,
+      "source_body_line": 75187,
+      "source_record": "AI洗稿\ta i xi gao",
+      "provenance_output_entry": "75191",
+      "source_lines": "mixed-admission-from-simplified-20261220:146",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 391
+    },
+    {
+      "source_line": 75224,
+      "source_body_line": 75188,
+      "source_record": "vlog\tv l o g",
+      "provenance_output_entry": "75192",
+      "source_lines": "mixed-admission-from-simplified-20261220:147",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 392
+    },
+    {
+      "source_line": 75225,
+      "source_body_line": 75189,
+      "source_record": "plog\tp l o g",
+      "provenance_output_entry": "75193",
+      "source_lines": "mixed-admission-from-simplified-20261220:148",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 393
+    },
+    {
+      "source_line": 75226,
+      "source_body_line": 75190,
+      "source_record": "Vlog博主\tv l o g bo zhu",
+      "provenance_output_entry": "75194",
+      "source_lines": "mixed-admission-from-simplified-20261220:149",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 394
+    },
+    {
+      "source_line": 75227,
+      "source_body_line": 75191,
+      "source_record": "i人\ti ren",
+      "provenance_output_entry": "75195",
+      "source_lines": "mixed-admission-from-simplified-20261220:150",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 395
+    },
+    {
+      "source_line": 75228,
+      "source_body_line": 75192,
+      "source_record": "e人\te ren",
+      "provenance_output_entry": "75196",
+      "source_lines": "mixed-admission-from-simplified-20261220:151",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 396
+    },
+    {
+      "source_line": 75229,
+      "source_body_line": 75193,
+      "source_record": "i人e人\ti ren e ren",
+      "provenance_output_entry": "75197",
+      "source_lines": "mixed-admission-from-simplified-20261220:152",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 397
+    },
+    {
+      "source_line": 75230,
+      "source_body_line": 75194,
+      "source_record": "MBTI\tm b t i",
+      "provenance_output_entry": "75198",
+      "source_lines": "mixed-admission-from-simplified-20261220:153",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 398
+    },
+    {
+      "source_line": 75231,
+      "source_body_line": 75195,
+      "source_record": "Gorpcore\tg o r p c o r e",
+      "provenance_output_entry": "75199",
+      "source_lines": "mixed-admission-from-simplified-20261220:154",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 399
+    },
+    {
+      "source_line": 75232,
+      "source_body_line": 75196,
+      "source_record": "RCEP\tr c e p",
+      "provenance_output_entry": "75200",
+      "source_lines": "mixed-admission-from-simplified-20261220:155",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 400
+    },
+    {
+      "source_line": 75233,
+      "source_body_line": 75197,
+      "source_record": "AI安全\ta i an quan",
+      "provenance_output_entry": "75201",
+      "source_lines": "mixed-admission-from-simplified-20261220:156",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 401
+    },
+    {
+      "source_line": 75234,
+      "source_body_line": 75198,
+      "source_record": "SSL證書\ts s l zheng shu",
+      "provenance_output_entry": "75202",
+      "source_lines": "mixed-admission-from-simplified-20261220:237",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 402
+    },
+    {
+      "source_line": 75235,
+      "source_body_line": 75199,
+      "source_record": "DNS污染\td n s wu ran",
+      "provenance_output_entry": "75203",
+      "source_lines": "mixed-admission-from-simplified-20261220:238",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 403
+    },
+    {
+      "source_line": 75236,
+      "source_body_line": 75200,
+      "source_record": "IT運維\ti t yun wei",
+      "provenance_output_entry": "75204",
+      "source_lines": "mixed-admission-from-simplified-20261220:246",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 404
+    },
+    {
+      "source_line": 75237,
+      "source_body_line": 75201,
+      "source_record": "ICC特性文件\ti c c te xing wen jian",
+      "provenance_output_entry": "75205",
+      "source_lines": "mixed-admission-from-simplified-20261220:261",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 405
+    },
+    {
+      "source_line": 75238,
+      "source_body_line": 75202,
+      "source_record": "Pre-IPO\tp r e i p o",
+      "provenance_output_entry": "75206",
+      "source_lines": "mixed-admission-from-simplified-20261220:279",
+      "runtime_dictionary": "wahoo_traditional_mixed",
+      "runtime_body_line": 406
+    }
+  ],
+  "previous_routing": "metadata/mixed-code-routing-yu-reading-fix-20261221.json",
+  "admission_source_lock": "metadata/mixed-admission-from-simplified-20261220/source.lock.json",
+  "previous_routing_sha256": "685817f09462fb42f54db536e8c2bde32b0351f2433a1be0fff7f30bde943e8c"
+}

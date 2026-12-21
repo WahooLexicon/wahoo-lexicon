@@ -1,0 +1,89 @@
+{
+  "id": "arrow-admission-20261220",
+  "baseline": "simplified",
+  "parent_commit": "844141b42ad01920bcaa9014107c974ab02b69d2",
+  "source": "用户明确要求分别在简繁体系新增 →、←，编码为 jian tou；没有从另一基线转移词条或词频。",
+  "frequency_type": "编辑估值，非语料实测频次",
+  "frequency_basis": "参照本体系 jian tou 的箭头66035、肩头46025、尖头8790，设置两符号介于肩头和尖头之间。",
+  "entries": [
+    {
+      "id": "arrow-admission-20261220:1",
+      "text": "→",
+      "code": "jian tou",
+      "dictionary_weight": "",
+      "frequency": 20000,
+      "dictionary_line": 617166,
+      "essay_line": 614965,
+      "provenance": {
+        "provenance.tsv.gz": {
+          "output_line": "617166",
+          "text": "→",
+          "code": "jian tou",
+          "weight": "",
+          "parent_record_id": "",
+          "parent_reviewed_line": "",
+          "change_id": "arrow-admission-20261220:1",
+          "source_commit": "",
+          "source_path": "metadata/arrow-admission-20261220.json",
+          "source_line": "1",
+          "original_source_code": "jian tou",
+          "comparison_membership": "",
+          "admission_id": "arrow-admission-20261220:1",
+          "admission_package": "arrow-admission-20261220",
+          "admission_source_line": "1"
+        }
+      }
+    },
+    {
+      "id": "arrow-admission-20261220:2",
+      "text": "←",
+      "code": "jian tou",
+      "dictionary_weight": "",
+      "frequency": 19000,
+      "dictionary_line": 617167,
+      "essay_line": 614966,
+      "provenance": {
+        "provenance.tsv.gz": {
+          "output_line": "617167",
+          "text": "←",
+          "code": "jian tou",
+          "weight": "",
+          "parent_record_id": "",
+          "parent_reviewed_line": "",
+          "change_id": "arrow-admission-20261220:2",
+          "source_commit": "",
+          "source_path": "metadata/arrow-admission-20261220.json",
+          "source_line": "2",
+          "original_source_code": "jian tou",
+          "comparison_membership": "",
+          "admission_id": "arrow-admission-20261220:2",
+          "admission_package": "arrow-admission-20261220",
+          "admission_source_line": "2"
+        }
+      }
+    }
+  ],
+  "files": {
+    "wahoo_main.dict.yaml": {
+      "before_sha256": "cb9e6ccd0215c80ac4b2393ac8af23945e1d59c948b0318560d6aeb816f27e10",
+      "before_bytes": 15852795,
+      "after_sha256": "649a9ce0c518e60e573041953d1284e13d5ceb03eba05abe53e79697e0f8545f",
+      "after_bytes": 15852821,
+      "suffix": "→\tjian tou\n←\tjian tou\n"
+    },
+    "wahoo_simplified_essay.txt": {
+      "before_sha256": "7676665f45cfbf506da786a6b28182c9c720d501a18fe3f7271b2e1f7b6f97f8",
+      "before_bytes": 9684163,
+      "after_sha256": "ae122fce64571f028fa8b8c594363e08380017266a76a8c56cef48cbf891c45d",
+      "after_bytes": 9684183,
+      "suffix": "→\t20000\n←\t19000\n"
+    },
+    "provenance.tsv.gz": {
+      "before_sha256": "8cb6afb3d8228db91c6551d5c6c91820443f6cd18a012936756c6485945bcf8f",
+      "before_bytes": 141680582,
+      "after_sha256": "0c1c3c657b0d4b5cbd74b9919eb202aaaa7d6dbb24370a421c014f46750104d7",
+      "after_bytes": 141680894,
+      "suffix": "617166\t→\tjian tou\t\t\t\tarrow-admission-20261220:1\t\tmetadata/arrow-admission-20261220.json\t1\tjian tou\t\tarrow-admission-20261220:1\tarrow-admission-20261220\t1\n617167\t←\tjian tou\t\t\t\tarrow-admission-20261220:2\t\tmetadata/arrow-admission-20261220.json\t2\tjian tou\t\tarrow-admission-20261220:2\tarrow-admission-20261220\t2\n"
+    }
+  }
+}

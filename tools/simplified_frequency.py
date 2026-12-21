@@ -151,7 +151,11 @@ def validate(package):
         historical = simplified_characters.validate(package)
         import simplified_mixed_admission
         if (package / simplified_mixed_admission.METADATA / "source.lock.json").exists():
-            return simplified_mixed_admission.validate(package)
+            current = simplified_mixed_admission.validate(package)
+            import simplified_compaction
+            if (package / simplified_compaction.METADATA / 'source.lock.json').exists():
+                return simplified_compaction.validate(package)
+            return current
         return historical
     return {'records': len(lines), 'words': len(frequency), 'percentage_records': sum(bool(v) for v in readings.values())}
 

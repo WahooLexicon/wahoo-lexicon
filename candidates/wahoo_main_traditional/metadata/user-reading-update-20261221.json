@@ -1,0 +1,459 @@
+{
+  "schema": "wahoo-user-reading-update-v1",
+  "id": "user-reading-update-20261221",
+  "baseline": "traditional",
+  "reason": "按用户表格审核26条读音百分比（23条更新，3条现值相同），另按用户直接指令新增徵 cheng 1.00%。百分比为用户指定值，不宣称语料概率；基础词频不变。",
+  "source_table": {
+    "name": "修改百分比权重2.md",
+    "sha256": "218c503e44d5dd5d97efd265186e1ae9ef5952ffefd6a0c447db325399410d8f"
+  },
+  "records": [
+    {
+      "dictionary_line": 11857,
+      "text": "幹",
+      "code": "han",
+      "before_weight": "0%",
+      "after_weight": "0.00%"
+    },
+    {
+      "dictionary_line": 11850,
+      "text": "幹",
+      "code": "gan",
+      "before_weight": "",
+      "after_weight": "100.00%"
+    },
+    {
+      "dictionary_line": 7771,
+      "text": "價",
+      "code": "ga",
+      "before_weight": "0%",
+      "after_weight": "0.00%"
+    },
+    {
+      "dictionary_line": 7772,
+      "text": "價",
+      "code": "shu",
+      "before_weight": "0%",
+      "after_weight": "0.00%"
+    },
+    {
+      "dictionary_line": 7175,
+      "text": "價",
+      "code": "jia",
+      "before_weight": "",
+      "after_weight": "100.00%"
+    },
+    {
+      "dictionary_line": 6930,
+      "text": "麼",
+      "code": "ma",
+      "before_weight": "0.04%",
+      "after_weight": "0.05%"
+    },
+    {
+      "dictionary_line": 29677,
+      "text": "麼",
+      "code": "mo",
+      "before_weight": "1%",
+      "after_weight": "3.45%"
+    },
+    {
+      "dictionary_line": 6931,
+      "text": "麼",
+      "code": "me",
+      "before_weight": "99.93%",
+      "after_weight": "95.50%"
+    },
+    {
+      "dictionary_line": 29742,
+      "text": "黴",
+      "code": "hui",
+      "before_weight": "0%",
+      "after_weight": "0.00%"
+    },
+    {
+      "dictionary_line": 27831,
+      "text": "黴",
+      "code": "mei",
+      "before_weight": "",
+      "after_weight": "100.00%"
+    },
+    {
+      "dictionary_line": 23315,
+      "text": "蘋",
+      "code": "pin",
+      "before_weight": "1%",
+      "after_weight": "1.00%"
+    },
+    {
+      "dictionary_line": 22432,
+      "text": "蘋",
+      "code": "ping",
+      "before_weight": "",
+      "after_weight": "99.00%"
+    },
+    {
+      "dictionary_line": 26179,
+      "text": "適",
+      "code": "di",
+      "before_weight": "0.12%",
+      "after_weight": "0.12%"
+    },
+    {
+      "dictionary_line": 26070,
+      "text": "適",
+      "code": "shi",
+      "before_weight": "",
+      "after_weight": "99.88%"
+    },
+    {
+      "dictionary_line": 23998,
+      "text": "術",
+      "code": "sui",
+      "before_weight": "0%",
+      "after_weight": "0.02%"
+    },
+    {
+      "dictionary_line": 14524,
+      "text": "術",
+      "code": "shu",
+      "before_weight": "",
+      "after_weight": "99.98%"
+    },
+    {
+      "dictionary_line": 22817,
+      "text": "葉",
+      "code": "she",
+      "before_weight": "1%",
+      "after_weight": "1.00%"
+    },
+    {
+      "dictionary_line": 8655,
+      "text": "葉",
+      "code": "ye",
+      "before_weight": "",
+      "after_weight": "99.00%"
+    },
+    {
+      "dictionary_line": 15183,
+      "text": "業",
+      "code": "nie",
+      "before_weight": "0%",
+      "after_weight": "0.00%"
+    },
+    {
+      "dictionary_line": 6873,
+      "text": "業",
+      "code": "ye",
+      "before_weight": "",
+      "after_weight": "100.00%"
+    },
+    {
+      "dictionary_line": 7300,
+      "text": "余",
+      "code": "tu",
+      "before_weight": "0.02%",
+      "after_weight": "0.02%"
+    },
+    {
+      "dictionary_line": 7301,
+      "text": "余",
+      "code": "xu",
+      "before_weight": "99.98%",
+      "after_weight": "99.98%"
+    },
+    {
+      "dictionary_line": 14089,
+      "text": "於",
+      "code": "wu",
+      "before_weight": "0%",
+      "after_weight": "0.00%"
+    },
+    {
+      "dictionary_line": 7023,
+      "text": "於",
+      "code": "yu",
+      "before_weight": "",
+      "after_weight": "100.00%"
+    },
+    {
+      "dictionary_line": 12213,
+      "text": "徵",
+      "code": "zhi",
+      "before_weight": "4%",
+      "after_weight": "4.00%"
+    },
+    {
+      "dictionary_line": 12151,
+      "text": "徵",
+      "code": "zheng",
+      "before_weight": "",
+      "after_weight": "95.00%"
+    }
+  ],
+  "addition": {
+    "text": "徵",
+    "code": "cheng",
+    "weight": "1.00%",
+    "dictionary_line": 75241,
+    "source": "用户本会话明确指定",
+    "provenance": {
+      "output_entry": "75209",
+      "source_lines": "user-reading-update-20261221:cheng",
+      "selected_source_text": "徵",
+      "output_text": "徵",
+      "code": "cheng",
+      "selected_weight": "1.00%",
+      "output_line": "75241",
+      "parent_output_lines": "",
+      "change_ids": "user-reading-update-20261221:cheng"
+    }
+  },
+  "unchanged_essay_sha256": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a",
+  "files": {
+    "wahoo_main_traditional.dict.yaml": {
+      "before_sha256": "7c9605d8ed05fe5950acf6e85dd24c66d495d67c7a19f10eda19b9e6b4f2a92b",
+      "after_sha256": "17a8b165c91357679b8acdc18ff0a7f1af79ee47c46005a81f06fb06c8d7823a",
+      "changes": [
+        {
+          "line": 11857,
+          "before": "幹\than\t0%\n",
+          "after": "幹\than\t0.00%\n"
+        },
+        {
+          "line": 11850,
+          "before": "幹\tgan\n",
+          "after": "幹\tgan\t100.00%\n"
+        },
+        {
+          "line": 7771,
+          "before": "價\tga\t0%\n",
+          "after": "價\tga\t0.00%\n"
+        },
+        {
+          "line": 7772,
+          "before": "價\tshu\t0%\n",
+          "after": "價\tshu\t0.00%\n"
+        },
+        {
+          "line": 7175,
+          "before": "價\tjia\n",
+          "after": "價\tjia\t100.00%\n"
+        },
+        {
+          "line": 6930,
+          "before": "麼\tma\t0.04%\n",
+          "after": "麼\tma\t0.05%\n"
+        },
+        {
+          "line": 29677,
+          "before": "麼\tmo\t1%\n",
+          "after": "麼\tmo\t3.45%\n"
+        },
+        {
+          "line": 6931,
+          "before": "麼\tme\t99.93%\n",
+          "after": "麼\tme\t95.50%\n"
+        },
+        {
+          "line": 29742,
+          "before": "黴\thui\t0%\n",
+          "after": "黴\thui\t0.00%\n"
+        },
+        {
+          "line": 27831,
+          "before": "黴\tmei\n",
+          "after": "黴\tmei\t100.00%\n"
+        },
+        {
+          "line": 23315,
+          "before": "蘋\tpin\t1%\n",
+          "after": "蘋\tpin\t1.00%\n"
+        },
+        {
+          "line": 22432,
+          "before": "蘋\tping\n",
+          "after": "蘋\tping\t99.00%\n"
+        },
+        {
+          "line": 26070,
+          "before": "適\tshi\n",
+          "after": "適\tshi\t99.88%\n"
+        },
+        {
+          "line": 23998,
+          "before": "術\tsui\t0%\n",
+          "after": "術\tsui\t0.02%\n"
+        },
+        {
+          "line": 14524,
+          "before": "術\tshu\n",
+          "after": "術\tshu\t99.98%\n"
+        },
+        {
+          "line": 22817,
+          "before": "葉\tshe\t1%\n",
+          "after": "葉\tshe\t1.00%\n"
+        },
+        {
+          "line": 8655,
+          "before": "葉\tye\n",
+          "after": "葉\tye\t99.00%\n"
+        },
+        {
+          "line": 15183,
+          "before": "業\tnie\t0%\n",
+          "after": "業\tnie\t0.00%\n"
+        },
+        {
+          "line": 6873,
+          "before": "業\tye\n",
+          "after": "業\tye\t100.00%\n"
+        },
+        {
+          "line": 14089,
+          "before": "於\twu\t0%\n",
+          "after": "於\twu\t0.00%\n"
+        },
+        {
+          "line": 7023,
+          "before": "於\tyu\n",
+          "after": "於\tyu\t100.00%\n"
+        },
+        {
+          "line": 12213,
+          "before": "徵\tzhi\t4%\n",
+          "after": "徵\tzhi\t4.00%\n"
+        },
+        {
+          "line": 12151,
+          "before": "徵\tzheng\n",
+          "after": "徵\tzheng\t95.00%\n"
+        }
+      ],
+      "appended": "徵\tcheng\t1.00%\n"
+    },
+    "provenance.tsv": {
+      "before_sha256": "a1ef9d0098722f86ecf77b7ed1e70be6403cf456c5e2ac82a28ad8182e92cf51",
+      "after_sha256": "5d96a2db40a69ca8fd8b8c43d2a0473516fce46a476d7fe8af07e095232c4556",
+      "changes": [
+        {
+          "line": 11822,
+          "before": "11824\t12262\t幹\t幹\than\t0%\t11857\t11867\t\n",
+          "after": "11824\t12262\t幹\t幹\than\t0.00%\t11857\t11867\t\n"
+        },
+        {
+          "line": 11815,
+          "before": "11817\t12253,12261\t幹\t幹\tgan\t\t11850\t11860\t\n",
+          "after": "11817\t12253,12261\t幹\t幹\tgan\t100.00%\t11850\t11860\t\n"
+        },
+        {
+          "line": 7736,
+          "before": "7736\t7842\t價\t價\tga\t0%\t7771\t7773\t\n",
+          "after": "7736\t7842\t價\t價\tga\t0.00%\t7771\t7773\t\n"
+        },
+        {
+          "line": 7737,
+          "before": "7737\t7845\t價\t價\tshu\t0%\t7772\t7774\t\n",
+          "after": "7737\t7845\t價\t價\tshu\t0.00%\t7772\t7774\t\n"
+        },
+        {
+          "line": 7140,
+          "before": "7140\t7203,7843\t價\t價\tjia\t\t7175\t7177\t\n",
+          "after": "7140\t7203,7843\t價\t價\tjia\t100.00%\t7175\t7177\t\n"
+        },
+        {
+          "line": 6895,
+          "before": "6895\t6953,32509,32512\t麼\t麼\tma\t0.04%\t6930\t6932\t\n",
+          "after": "6895\t6953,32509,32512\t麼\t麼\tma\t0.05%\t6930\t6932\t\n"
+        },
+        {
+          "line": 29642,
+          "before": "29645\t32511,32514\t麼\t麼\tmo\t1%\t29677\t29703\t\n",
+          "after": "29645\t32511,32514\t麼\t麼\tmo\t3.45%\t29677\t29703\t\n"
+        },
+        {
+          "line": 6896,
+          "before": "6896\t6954,32510,32513\t麼\t麼\tme\t99.93%\t6931\t6933\t\n",
+          "after": "6896\t6954,32510,32513\t麼\t麼\tme\t95.50%\t6931\t6933\t\n"
+        },
+        {
+          "line": 29707,
+          "before": "29710\t32584\t黴\t黴\thui\t0%\t29742\t29768\t\n",
+          "after": "29710\t32584\t黴\t黴\thui\t0.00%\t29742\t29768\t\n"
+        },
+        {
+          "line": 27796,
+          "before": "27799\t30211,32585\t黴\t黴\tmei\t\t27831\t27855\t\n",
+          "after": "27799\t30211,32585\t黴\t黴\tmei\t100.00%\t27831\t27855\t\n"
+        },
+        {
+          "line": 23280,
+          "before": "23283\t24833\t蘋\t蘋\tpin\t1%\t23315\t23335\t\n",
+          "after": "23283\t24833\t蘋\t蘋\tpin\t1.00%\t23315\t23335\t\n"
+        },
+        {
+          "line": 22397,
+          "before": "22400\t23860,24834\t蘋\t蘋\tping\t\t22432\t22449\t\n",
+          "after": "22400\t23860,24834\t蘋\t蘋\tping\t99.00%\t22432\t22449\t\n"
+        },
+        {
+          "line": 26035,
+          "before": "26038\t28044,28169\t適\t適\tshi\t\t26070\t26093\t\n",
+          "after": "26038\t28044,28169\t適\t適\tshi\t99.88%\t26070\t26093\t\n"
+        },
+        {
+          "line": 23963,
+          "before": "23966\t25573\t術\t術\tsui\t0%\t23998\t24018\t\n",
+          "after": "23966\t25573\t術\t術\tsui\t0.02%\t23998\t24018\t\n"
+        },
+        {
+          "line": 14489,
+          "before": "14491\t15162,25572\t術\t術\tshu\t\t14524\t14535\t\n",
+          "after": "14491\t15162,25572\t術\t術\tshu\t99.98%\t14524\t14535\t\n"
+        },
+        {
+          "line": 22782,
+          "before": "22785\t24270\t葉\t葉\tshe\t1%\t22817\t22834\t\n",
+          "after": "22785\t24270\t葉\t葉\tshe\t1.00%\t22817\t22834\t\n"
+        },
+        {
+          "line": 8620,
+          "before": "8621\t8818,24271\t葉\t葉\tye\t\t8655\t8659\t\n",
+          "after": "8621\t8818,24271\t葉\t葉\tye\t99.00%\t8655\t8659\t\n"
+        },
+        {
+          "line": 15148,
+          "before": "15150\t15848\t業\t業\tnie\t0%\t15183\t15195\t\n",
+          "after": "15150\t15848\t業\t業\tnie\t0.00%\t15183\t15195\t\n"
+        },
+        {
+          "line": 6838,
+          "before": "6838\t6895,15849\t業\t業\tye\t\t6873\t6875\t\n",
+          "after": "6838\t6895,15849\t業\t業\tye\t100.00%\t6873\t6875\t\n"
+        },
+        {
+          "line": 14054,
+          "before": "14056\t14707\t於\t於\twu\t0%\t14089\t14100\t\n",
+          "after": "14056\t14707\t於\t於\twu\t0.00%\t14089\t14100\t\n"
+        },
+        {
+          "line": 6988,
+          "before": "6988\t7048,14708\t於\t於\tyu\t\t7023\t7025\t\n",
+          "after": "6988\t7048,14708\t於\t於\tyu\t100.00%\t7023\t7025\t\n"
+        },
+        {
+          "line": 12178,
+          "before": "12180\t12658\t徵\t徵\tzhi\t4%\t12213\t12224\t\n",
+          "after": "12180\t12658\t徵\t徵\tzhi\t4.00%\t12213\t12224\t\n"
+        },
+        {
+          "line": 12116,
+          "before": "12118\t12588,12657\t徵\t徵\tzheng\t\t12151\t12162\t\n",
+          "after": "12118\t12588,12657\t徵\t徵\tzheng\t95.00%\t12151\t12162\t\n"
+        }
+      ],
+      "appended": "75209\tuser-reading-update-20261221:cheng\t徵\t徵\tcheng\t1.00%\t75241\t\tuser-reading-update-20261221:cheng\n"
+    }
+  }
+}
