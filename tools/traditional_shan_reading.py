@@ -1,6 +1,7 @@
 """用户指定膻 tan 改 shan 的精确修订与历史还原。"""
 import hashlib
 import json
+import traditional_compaction
 
 METADATA = 'metadata/user-shan-reading-fix-20261221.json'
 
@@ -10,6 +11,7 @@ def sha(data):
 
 
 def restore_parent(package, name, data):
+    data = traditional_compaction.restore_parent(package, name, data)
     path = package / METADATA
     if not path.exists():
         return data
@@ -34,7 +36,7 @@ def validate(package):
     if revision['baseline'] != 'traditional' or set(revision['files']) != {dictionary, 'provenance.tsv'}:
         raise ValueError('膻读音修订范围不正确')
     for name, spec in revision['files'].items():
-        data = (package / name).read_bytes()
+        data = traditional_compaction.restore_parent(package, name, (package / name).read_bytes())
         if sha(data) != spec['after_sha256'] or len(spec['changes']) != 1:
             raise ValueError('膻读音修订文件不匹配：' + name)
         restore_parent(package, name, data)
@@ -51,7 +53,7 @@ def validate(package):
     expected[8] = ';'.join(filter(None, [before[8], 'user-shan-reading-fix-20261221']))
     if after != expected:
         raise ValueError('膻来源更新超出指定范围')
-    lines = (package / dictionary).read_text(encoding='utf-8').splitlines()
+    lines = traditional_compaction.restore_parent(package, dictionary, (package / dictionary).read_bytes()).decode('utf-8').splitlines()
     if [x for x in lines if x.startswith('膻\t')] != ['膻\tdan\t0.00%', '膻\tshan\t100.00%']:
         raise ValueError('膻的其他读音或权重发生变化')
     if sha((package / 'wahoo_traditional_essay.txt').read_bytes()) != revision['unchanged_essay_sha256']:

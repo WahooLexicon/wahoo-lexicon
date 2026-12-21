@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "equivalent-compaction-20261221",
+  "baseline": "traditional",
+  "operation": "普通词条改由本体系词频编译生成；保留基础编码、特定读音权重、混合词及排序保护记录。",
+  "dictionary": {
+    "before_sha256": "39c06750a496c1e524811f0f4e5e0021822e23872b736680e8b6fe8a42d194ac",
+    "after_sha256": "d6905207e31f13f684e88b106f8bea040d3debed097b2a8c7dc1bd28eb001390"
+  },
+  "parent_header": "# Wahoo reviewed traditional copy; exact source decisions recorded in review_changes.json.\n# OpenCC 1.4.2 s2t; see metadata/sources.lock.json and changes.json.\n# Rime dictionary\n# encoding: utf-8\n#\n# Luna Pinyin - 明月拼音\n#\n#   Rime Developers <rime-devel@googlegroups.com>\n#\n# Thanks to the following works:\n#\n# * CC-CEDICT\n#   http://cc-cedict.org/\n#\n# * Android open source project\n#   http://android.git.kernel.org/?p=platform/packages/inputmethods/PinyinIME.git\n#\n# * Chewing - 新酷音\n#   http://chewing.csie.net/\n#\n# * 三拼簡繁詞庫 0.9\n#   http://www.pkucn.com/viewthread.php?tid=245448\n#\n# * opencc - 開放中文轉換\n#   http://code.google.com/p/opencc/\n#\n# * 萌典\n#   http://www.moedict.tw/\n#\n\n---\nname: wahoo_main_traditional\nversion: \"2024.02.10\"\nsort: by_weight\nvocabulary: wahoo_traditional_essay\n...\n",
+  "records_sha256": "7cbd82aec31c79622e0f5e5a13106c5a9cdfd9db6ce6a1528d8b6e3a622272cd",
+  "counts": {
+    "explicit_records": 68750,
+    "preset_records": 6554,
+    "preset_texts": 6349,
+    "frequency_texts": 445187
+  },
+  "unchanged_files": {
+    "wahoo_traditional_essay.txt": "adc2c1424c2f39566016bd10a14c38b033ed0943f70f5a16638963b60428f81a",
+    "provenance.tsv": "c5336527f07d9d14f975a7641289b7b56e066f23544cb2a8a278a8b7cac1fb14",
+    "essay.provenance.tsv": "f7ba402343fddf5c5390f8144ca541bcdbbc1b318b0afeea1838aee53767edc2",
+    "changes.json": "ecce2b4be78c43c2b57afa498697076b4332078fad4350f88c7332f00a725642",
+    "review_changes.json": "9b66b65ccee6245dc17fde14fc7db55a11e04afcc4aa2f61fc13874e2b807a13"
+  },
+  "provenance_mapping": {
+    "historical_file": "provenance.tsv",
+    "historical_line_column": "output_line",
+    "ledger_parent_column": "parent_line",
+    "ledger_current_column": "current_line",
+    "preset_current_line": "无显式行；原词形、完整读音及词频保留"
+  }
+}

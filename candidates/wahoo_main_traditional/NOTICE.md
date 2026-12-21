@@ -84,3 +84,9 @@ The subsequent user-supplied supplement from 補充.txt (original filename: 补�
 2026年12月21日依据教育部《重編國語辭典修訂本》同词形检索列表拼音，为公里、游泳、批准、皇后等74个已有词频但未编入的词补入75条显式整词编码。「辟邪」保留bi xie、pi xie两音，不编造读音比例；全部新增行权重留空，原基础词频及单字记录不变。逐条既有词形来源、整词拼音事实、官方地址、页面指纹和可逆追加记录见 `metadata/missing-word-readings-20261221.json`。完整页面不作为公开构建依赖，未复制辞典释义；上述拼音依据不表示穷尽所有地域或义项读音。当前混合词分流见 `metadata/mixed-code-routing-missing-words-20261221.json`。
 
 2026年12月21日按用户明确修订，将「膻 tan 100.00%」改为「膻 shan 100.00%」；dan 0.00%及基础词频文件不变。精确前后记录见 `metadata/user-shan-reading-fix-20261221.json`，当前分流清单为 `metadata/mixed-code-routing-shan-reading-20261221.json`。
+
+## v0.10.0 显式主表等价精简
+
+本次将6,554条可等价生成的读音记录移出显式主表，保留68,750条记录及全部445,187条基础词频。原词形、读音、特定读音权重和来源归属保留，完整原记录及当前行号映射位于 `metadata/equivalent-compaction-20261221/records.tsv.gz`，同目录来源锁固定精简前后文件，公开工具支持精确还原。
+
+历史 `provenance.tsv` 的 `output_line` 对应精简前主表，须通过映射的 `parent_line/current_line` 定位当前记录；`changes.json`、`review_changes.json`与词频来源保持原字节。406条混合词继续显式维护，当前分流清单为 `metadata/mixed-code-routing-compaction-20261221.json`。源码精简不改变许可，也不减少编译后的收录范围。

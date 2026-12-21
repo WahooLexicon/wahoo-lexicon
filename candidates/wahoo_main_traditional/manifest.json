@@ -1,6 +1,6 @@
 {
   "package": "wahoo_main_traditional",
-  "version": "2026.12.20",
+  "version": "2026.12.21",
   "status": "working_copy_unreleased",
   "baseline": "traditional",
   "source": "luna",
@@ -26,10 +26,10 @@
     "metadata/reviewed-parent.lock.json": "94787e8df62e505b2f83f258dedd95879c759216cde11b67ca778cfaf55d7c7d",
     "metadata/routed-current-records.json": "4140d63c6138696fdc4c4c00b8df3a365d8e606f1013532861ce47db47c99309",
     "metadata/sources.lock.json": "7c5c507ddcc6e19667f451cba443f1cc482078952e85999aa235b1fa85090000",
-    "NOTICE.md": "2c79a45826526a6c7d46930d4080143cd9a955a64df77756ee88f8bba0b0932b",
+    "NOTICE.md": "606eaff6ce046f46f21d340877aec1d94974414f82137036e41e1800a1eef2d1",
     "provenance.tsv": "c5336527f07d9d14f975a7641289b7b56e066f23544cb2a8a278a8b7cac1fb14",
     "review_changes.json": "9b66b65ccee6245dc17fde14fc7db55a11e04afcc4aa2f61fc13874e2b807a13",
-    "wahoo_main_traditional.dict.yaml": "39c06750a496c1e524811f0f4e5e0021822e23872b736680e8b6fe8a42d194ac",
+    "wahoo_main_traditional.dict.yaml": "d6905207e31f13f684e88b106f8bea040d3debed097b2a8c7dc1bd28eb001390",
     "wahoo_main_traditional.schema.yaml": "b92a1a71ca17106f71e73e8ff15d2242162a6fd998160fced6c819d8952845f1",
     "metadata/doubao-20261215/entries.tsv": "1edecdabd33fa7666ae3ed5b6436bb9dc471711aa678bde562be42aff7c1440e",
     "metadata/doubao-20261215/provenance.jsonl": "8ca309417fe7215c3da926f17a1a05ba07818283727960f828727bef1eaab7a7",
@@ -77,7 +77,10 @@
     "metadata/missing-word-readings-20261221.json": "63b9f5bd639e554126f5288eaa5971296d443f870a682723baca94b794c192a5",
     "metadata/mixed-code-routing-missing-words-20261221.json": "d96351b8307447874789fb0be790493c8cfa9ddf3a06edf58861fe7739a83dfb",
     "metadata/user-shan-reading-fix-20261221.json": "017e928494a4c7e6599697bc18bacfb42dfc10a4343e3312cf1f4fb0ff7f0ed9",
-    "metadata/mixed-code-routing-shan-reading-20261221.json": "bcd323e9c60f38ecadb48892a5e03d1fb6944a3f3dc4739d5ce177bee78b42d6"
+    "metadata/mixed-code-routing-shan-reading-20261221.json": "bcd323e9c60f38ecadb48892a5e03d1fb6944a3f3dc4739d5ce177bee78b42d6",
+    "metadata/equivalent-compaction-20261221/records.tsv.gz": "7cbd82aec31c79622e0f5e5a13106c5a9cdfd9db6ce6a1528d8b6e3a622272cd",
+    "metadata/equivalent-compaction-20261221/source.lock.json": "ef6c29d32c334d901d62c2bd850413ece49d497cec3d26640d38e49ee33604fc",
+    "metadata/mixed-code-routing-compaction-20261221.json": "22aa7ea4e39b109e7211d32c32a124a8b50840317ac00f56e6477b60747ef441"
   },
   "mixed_admission": "metadata/mixed-admission-from-simplified-20261220/source.lock.json",
   "symbol_admission": "metadata/arrow-admission-20261220.json",
@@ -90,5 +93,7 @@
   "explicit_word_readings": "metadata/explicit-word-readings-20261221.json",
   "official_word_readings": "metadata/official-word-readings-20261221.json",
   "missing_word_readings": "metadata/missing-word-readings-20261221.json",
-  "user_shan_reading_fix": "metadata/user-shan-reading-fix-20261221.json"
+  "user_shan_reading_fix": "metadata/user-shan-reading-fix-20261221.json",
+  "equivalent_compaction": "metadata/equivalent-compaction-20261221/source.lock.json",
+  "mixed_routing": "metadata/mixed-code-routing-compaction-20261221.json"
 }

@@ -1,6 +1,6 @@
 # 简体英文与混合词加载规则
 
-v0.9.0 发布构建将简体405条英文与中英混合词分流到 `wahoo_simplified_mixed.dict.yaml`；中文表仍为 `wahoo_main.dict.yaml`，中文入口只导入中文表。该发布标签的完整源主表为617,155条读音记录；当前未发布工作副本已精简为136,679条显式记录，另由词频生成480,478条读音。
+v0.9.0 发布构建将简体405条英文与中英混合词分流到 `wahoo_simplified_mixed.dict.yaml`；中文表仍为 `wahoo_main.dict.yaml`，中文入口只导入中文表。该发布标签的完整源主表为617,155条读音记录；v0.10.0的当前主表已精简为136,679条显式记录，另由词频生成480,478条读音。
 
 源主表 `candidates/wahoo_main/wahoo_main.dict.yaml` 保留全部405条英文／混合词、必要中文显式编码和原有百分比；其余中文记录的原编码及来源按[精简维护说明](simplified-compaction.md)保留。发布构建按简体自己的精确分流清单生成中文拼音表和英文／中英混合词表；两者均引用 `vocabulary: wahoo_simplified_essay`，基础词频来自 `wahoo_simplified_essay.txt`，普通词条权重留空，不另填固定权重。
 
@@ -18,4 +18,4 @@ v0.9.0 发布构建将简体405条英文与中英混合词分流到 `wahoo_simpl
 
 当前分流清单为 `candidates/wahoo_main/metadata/mixed-code-routing-compaction-20261221.json`，旧清单保留。中文表与混合表的正文必须能逐字节还原当前显式源表；中文“呣 m”仍在中文表。安装时须复制全部 `rime/` 文件并重新部署，不加载完整维护源表，不重复导入旧8105表。
 
-当前源码构建的最小方案新增 `librime-lua` 依赖，需支持模块自动加载及 `Component.ScriptTranslator`。完整复制 `rime/` 目录即可加载模块，无需覆盖已有 `rime.lua`。受测引擎为本机固定的 librime 1.13.1、1.18.0（均有Lua扩展），不保证任意旧版兼容。仅设置 `script_translator/enable_sentence: false` 无法实现拦截；包装器不阻止底层组句计算，也不禁止人工逐段选择。这是尚未发布的源码修订，不追溯改写旧v0.9.0附件。
+当前源码构建的最小方案新增 `librime-lua` 依赖，需支持模块自动加载及 `Component.ScriptTranslator`。完整复制 `rime/` 目录即可加载模块，无需覆盖已有 `rime.lua`。受测引擎为本机固定的 librime 1.13.1、1.18.0（均有Lua扩展），不保证任意旧版兼容。仅设置 `script_translator/enable_sentence: false` 无法实现拦截；包装器不阻止底层组句计算，也不禁止人工逐段选择。此修订自v0.10.0起随包提供，旧v0.9.0附件保持原样。

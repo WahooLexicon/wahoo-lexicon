@@ -24,6 +24,7 @@ import traditional_word_readings
 import traditional_official_readings
 import traditional_missing_readings
 import traditional_shan_reading
+import traditional_compaction
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGES = {'traditional': ['luna'], 'simplified': ['wahoo_main']}
@@ -189,6 +190,9 @@ def copy_main(folder, lock):
 
 # Explicit asset allowlist: analysis reports are never release inputs.
 TRADITIONAL_METADATA = (
+    'metadata/equivalent-compaction-20261221/source.lock.json',
+    'metadata/equivalent-compaction-20261221/records.tsv.gz',
+    'metadata/mixed-code-routing-shan-reading-20261221.json',
     traditional_shan_reading.METADATA,
     "metadata/mixed-code-routing-missing-words-20261221.json",
     traditional_missing_readings.METADATA,
@@ -267,6 +271,7 @@ def copy_traditional(folder, lock):
     check_numeric_text_policy(source/'wahoo_main_traditional.dict.yaml', dictionary=True)
     check_numeric_text_policy(source/'wahoo_traditional_essay.txt')
     symbol_admission.validate(source)
+    traditional_compaction.validate(source)
     traditional_shan_reading.validate(source)
     traditional_missing_readings.validate(source)
     traditional_official_readings.validate(source)
@@ -401,6 +406,9 @@ def build(destination, *, archives=True):
                            f'中文表以空行保留未分流记录的来源行号，混合词来源映射见 metadata/wahoo_main_traditional/{traditional_runtime.ROUTING_METADATA}。\n\n'
                            'v0.5.0 新增繁体词汇由豆包大模型从公开网页资料分批收集整理，经人工审核、整理，并由 CODEX 协助添加词条、调整权重。\n\n'
                            'v0.7.0 清空普通补充词的字典固定权重，基础词频改由 essay 提供；原词频值保留，缺失词补充分档初始估值，并非实测频次。v0.8.0 调整 19 个词的基础词频，并排除文本含阿拉伯数字的词条。\n\n'
+                           '当前繁体主表保留68,750条显式记录，另有6,554条原显式读音由完整配套词频编译生成，基础词频不变。'
+                           '历史provenance.tsv的output_line对应精简前快照，当前行号及自动生成记录映射见 metadata/wahoo_main_traditional/metadata/equivalent-compaction-20261221/；'
+                           '同目录来源锁与公开工具支持精确还原原主表。'
                            '逐条来源和改动见 metadata/wahoo_main_traditional/ 的 provenance.tsv、'
                            'essay.provenance.tsv、changes.json、review_changes.json 及 metadata/ 下各补充批次。'
                            '其中 metadata/ 保存历史来源锁和转换记录，历史路径及哈希指向当时快照；'
