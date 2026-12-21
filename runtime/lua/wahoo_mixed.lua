@@ -1,5 +1,7 @@
 -- Wahoo Lexicon：仅拦截独立混合词翻译器生成的组句候选。
--- 沿用本仓库根许可证；运行需要支持自动加载模块的 librime-lua。
+-- Copyright (c) 2026 Wahoo Lexicon contributors.
+-- 采用 GNU LGPL 第3版；全文见仓库 LICENSE，发行包 licenses/wahoo-runtime/LICENSE。
+-- 运行需要支持自动加载模块的 librime-lua。
 local M = {}
 
 function M.init(env)

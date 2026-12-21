@@ -38,6 +38,10 @@ python tools/build_release.py --output-dir reports/release-build
 
 当前源码的随包方案新增 `librime-lua` 运行依赖，用 `lua/wahoo_mixed.lua` 只拦截混合词翻译器产生的组句候选；中文组句及已有混合词编码保留。请完整复制 `rime/` 目录，模块会自动加载，无需覆盖已有 `rime.lua`。此修订自v0.10.0起随包提供，旧版附件保持原样。仅验证构建目录时可运行 `python tools/build_release.py --output-dir reports/runtime-check --no-archives`，不生成 ZIP。
 
+**配套词频是完整部署所必需的文件。** 请将同一发行包的主表、入口字典、混合词表和 `wahoo_simplified_essay.txt` 或 `wahoo_traditional_essay.txt` 一起复制并重新部署。遗漏、改名或错配词频文件，可能在重新编译时导致自动生成词缺失，并改变显式空权重／百分比记录的基础值；部署结束或旧编译缓存仍可使用，都不代表新词库完整。混合表的 `vocabulary` 同样用于读取基础词频，应保留。
+
+Lua 模块采用 GNU LGPL 第3版，发行包提供 `licenses/wahoo-runtime/LICENSE`、`licenses/wahoo-runtime/NOTICE.md` 及模块源码；模块许可不替代简体数据的 GPL-3.0-only 声明。各包的 `docs/` 目录随附对应体系的精简维护说明。
+
 每个包包括带版本号的词典、最小 Rime 测试配置、逐记录映射、许可及构建文件哈希。请分别使用独立测试用户目录；不合并简繁、运行时不自动转字形、不跨体系转移权重。繁体词典及 essay 已按批准方案完成 OpenCC s2t 字形整理与本体系内去重，词典保留精确字形例外并接入历史审校决定；发布构建核验固定工作副本并按精确记录分流加载，无需安装 OpenCC。未启用间隔号补充。数据源包含的不可编码记录可能产生继承警告。
 
 [版本锁](release.json)、[修正配置](quality/wahoo-release-overrides-v0.2.0.json)与[用户排除配置](quality/wahoo-user-exclusions-v1.json)可复现发布内容。仅两个词库 ZIP 及 `SHA256SUMS` 属于下载资产。

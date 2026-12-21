@@ -13,6 +13,12 @@ Wahoo Lexicon 的初始版本创建于 2026-12-13。
 
 2026-12-20 补充以上范围说明，明确正式简体主库与词频的既有 GPL-3.0-only 许可，不改变第三方授权或已发布版本的许可。
 
+## 后续版本的修改记录
+
+v0.8.0 起的逐项来源与修改记录见[简体主库声明](candidates/wahoo_main/NOTICE.md)、[繁体主库声明](candidates/wahoo_main_traditional/NOTICE.md)及各版本 Release 说明。v0.10.0 的显式主表精简保留可逆来源映射，原来源归属和数据许可不变。
+
+随包 `rime/lua/wahoo_mixed.lua` 为本项目原创模块，采用 GNU LGPL 第3版；来源与许可见 [runtime/NOTICE.md](runtime/NOTICE.md)。两个发行包均提供 `licenses/wahoo-runtime/LICENSE`、`licenses/wahoo-runtime/NOTICE.md` 和模块源码，简体包根 GPL 文本仍用于简体数据。
+
 ## 上游数据
 
 | 内容 | 上游 | 固定提交 | 上游根许可 |

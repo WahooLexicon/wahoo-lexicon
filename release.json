@@ -11,7 +11,11 @@
     "data/upstream/rime-ice-chars/NOTICE.md": "4724e178c674528bc3fc89a144d741911f732e5f1b21b71c1574c77b769f2c81",
     "candidates/wahoo_main/manifest.json": "14dc257d20d02d7ed4b6e8efb299ae76e3dbe755a6f14769c6862f38a6f40ab4",
     "candidates/wahoo_main_traditional/manifest.json": "0990a83da961d305e3f5a9f19b71a1b3620706b2937446a92e763871e1109c9e",
-    "runtime/lua/wahoo_mixed.lua": "16936341fcfebc5645189df8c171e7f9e868fec05b445692e0bec503b1913a49"
+    "runtime/lua/wahoo_mixed.lua": "59e74d5628ff6603eb7b1de1a929bfc4a5f5c762512ea7e2213ab06b69117a60",
+    "LICENSE": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+    "runtime/NOTICE.md": "e131b31074aa248afcdf7cfce9b157520096dec513d2b9657f45e7061c728be6",
+    "docs/simplified-compaction.md": "777e40b7b646949226f60b5da526d6e064cea75c9f41f4779ebcce38f815c3e3",
+    "docs/traditional-compaction.md": "b60da35bd1f693877aaf8bc5d4db00ff287f84bb1045ef74129b47a83762cfa8"
   },
   "dictionary_payload_sha256": {
     "luna": "016fcc8df25cb7f1572cb4ccb2fec8f3bba0b5a44fd3dfaeac2c81188a8262ea",

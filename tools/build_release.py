@@ -100,6 +100,21 @@ def copy_runtime(folder, lock):
     copy(ROOT/name, folder/'rime/lua/wahoo_mixed.lua')
 
 
+def copy_package_support(folder, baseline, lock):
+    """随包提供锁定的模块许可与本体系维护说明。"""
+    if baseline not in PACKAGES:
+        raise ValueError('Unknown package baseline: ' + baseline)
+    assets = {
+        'LICENSE': 'licenses/wahoo-runtime/LICENSE',
+        'runtime/NOTICE.md': 'licenses/wahoo-runtime/NOTICE.md',
+        f'docs/{baseline}-compaction.md': f'docs/{baseline}-compaction.md',
+    }
+    for name in assets:
+        trial.check_file(ROOT, name, lock['inputs'][name])
+    for name, destination in assets.items():
+        copy(ROOT/name, folder/destination)
+
+
 def zip_tree(folder, archive):
     # Fixed timestamps and mode make archives independent of build time and host.
     with zipfile.ZipFile(archive, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
@@ -364,6 +379,7 @@ def build(destination, *, archives=True):
                       'vocabulary: wahoo_simplified_essay\nimport_tables:\n'+
                       ''.join('  - '+NAMES[p]+'\n' for p in packages)+'...\n')
             copy_runtime(folder, lock)
+            copy_package_support(folder, baseline, lock)
             write(folder/'rime'/f'wahoo_{baseline}.schema.yaml', schema(baseline, version))
             write(folder/'rime/default.custom.yaml',
                   'patch:\n  schema_list:\n    - schema: wahoo_'+baseline+'\n')
@@ -422,6 +438,10 @@ def build(destination, *, archives=True):
                 '许可全文见本包 LICENSE，GPL 第3版全文见 licenses/GPL-3.0.txt；'
                 '其他第三方材料保留各自许可和署名。'
             )
+            license_scope += ('\n\n运行模块 rime/lua/wahoo_mixed.lua 为 Wahoo Lexicon 项目原创，采用 GNU LGPL 第3版。'
+                              '模块源码随包提供，许可全文与署名见 licenses/wahoo-runtime/LICENSE 和 '
+                              'licenses/wahoo-runtime/NOTICE.md；引用的 GPL 全文见 licenses/GPL-3.0.txt。'
+                              '模块许可不替代本包词库数据及其他第三方材料的许可。')
             write(folder/'README.md', f'''# Wahoo Lexicon v{version} · {label}
 
 {license_scope}
@@ -430,6 +450,10 @@ def build(destination, *, archives=True):
 随包方案需要支持模块自动加载及 Component.ScriptTranslator 的 librime-lua。请连同 lua/wahoo_mixed.lua 复制完整 rime/ 目录；该模块自动加载，无需覆盖或修改已有 rime.lua。它仅拦截独立混合翻译器生成的组句候选，保留已有词条、部分匹配及中文组句；不保证底层不执行组句计算。缺少 Lua 支持时请先补齐运行依赖，不能退回无效的 enable_sentence: false 来宣称已阻止混合组句。
 
 本包使用独立词频文件 wahoo_{baseline}_essay.txt。请勿覆盖日常使用的 default.custom.yaml。随包的最小测试方案关闭了用户学习和补全。
+
+配套词频是完整部署所必需的文件。请将同一发行包的主表、入口字典、混合词表与 wahoo_{baseline}_essay.txt 一起复制。遗漏、改名或错配词频，在重新编译时可能使自动生成词缺失，并改变显式空权重／百分比记录的基础值。部署结束不等于词库完整，旧编译缓存也可能掩盖文件缺失；应完整替换配套文件后重新部署。混合表的 vocabulary 同样用于读取基础词频，须保留。
+
+精简机制、来源映射及维护方法见本包 [维护说明](docs/{baseline}-compaction.md)。
 
 {details}
 
